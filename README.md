@@ -287,3 +287,4 @@ All 226 formal specification documents are indexed in `docs/`:
 - **SIH Presentation Deck:** [docs/SIH_FINAL_PRESENTATION_CONTENT.md](file:///Users/nishantprajapati/Documents/antigravity/aero%20piston%20fault%20prediction%20/docs/SIH_FINAL_PRESENTATION_CONTENT.md)
 - **SIH Demonstration Runbook:** [docs/SIH_FINAL_DEMONSTRATION_PLAN.md](file:///Users/nishantprajapati/Documents/antigravity/aero%20piston%20fault%20prediction%20/docs/SIH_FINAL_DEMONSTRATION_PLAN.md)
 - **Phase 14 Final Delivery Report (`SPEC-DOC-226`):** [docs/PHASE_14_FINAL_DELIVERY_REPORT.md](file:///Users/nishantprajapati/Documents/antigravity/aero%20piston%20fault%20prediction%20/docs/PHASE_14_FINAL_DELIVERY_REPORT.md)
+# SPECTAR
