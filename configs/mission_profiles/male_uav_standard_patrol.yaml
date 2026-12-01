@@ -1,0 +1,134 @@
+# PROJECT SPECTAR - Mission Profile: MALE UAV Standard Patrol
+# Baseline operational profile for long-endurance surveillance mission.
+# NOTE: Aircraft-specific fields are demonstration configurations for the Diamond DA42 / MALE UAV proxy.
+
+mission_id: "MISSION_PATROL_001"
+name: "MALE UAV Border & Maritime Patrol"
+platform_id: "MALE_UAV_PROXY_AE330"
+engine_config_id: "CONFIG_AE330_BASELINE"
+version: "1.0.0"
+fuel_capacity_l: 180.0                # Total usable fuel volume in liters
+fuel_type: "Jet A-1"
+cruise_speed_kmh: 240.0              # True Airspeed during cruise
+total_planned_duration_s: 14400.0    # 4.0 hours total planned mission
+
+segments:
+  - segment_id: "SEG_01_PREP"
+    name: "Ground Preparation & Diagnostics"
+    segment_type: "GROUND_PREPARATION"
+    expected_duration_s: 600.0        # 10 minutes
+    expected_engine_speed_rpm: 0.0
+    expected_power_kw: 0.0
+    expected_fuel_rate_lph: 0.0
+    target_altitude_m: 0.0
+    ambient_temperature_c: 20.0
+    critical_sensors: ["coolant_temperature_c", "oil_temperature_c", "oil_pressure_bar"]
+    max_allowable_residuals:
+      coolant_temperature_c: 5.0
+      oil_pressure_bar: 0.5
+
+  - segment_id: "SEG_02_START"
+    name: "Engine Start & Warmup Idle"
+    segment_type: "ENGINE_START"
+    expected_duration_s: 300.0        # 5 minutes
+    expected_engine_speed_rpm: 890.0
+    expected_power_kw: 5.0
+    expected_fuel_rate_lph: 2.8
+    target_altitude_m: 0.0
+    ambient_temperature_c: 20.0
+    critical_sensors: ["engine_speed_rpm", "oil_pressure_bar", "coolant_temperature_c"]
+    max_allowable_residuals:
+      oil_pressure_bar: 0.60
+
+  - segment_id: "SEG_03_TAKEOFF"
+    name: "Runway Acceleration & Takeoff Roll"
+    segment_type: "TAKEOFF"
+    expected_duration_s: 120.0        # 2 minutes
+    expected_engine_speed_rpm: 3880.0
+    expected_power_kw: 132.0          # Max takeoff rating (EASA TCDS E.200)
+    expected_fuel_rate_lph: 36.0
+    target_altitude_m: 100.0
+    ambient_temperature_c: 20.0
+    critical_sensors: ["engine_speed_rpm", "manifold_pressure_bar", "oil_pressure_bar", "coolant_temperature_c"]
+    max_allowable_residuals:
+      manifold_pressure_bar: 0.20
+      oil_pressure_bar: 0.40
+
+  - segment_id: "SEG_04_CLIMB"
+    name: "Climb to Transit Altitude"
+    segment_type: "CLIMB"
+    expected_duration_s: 1200.0       # 20 minutes
+    expected_engine_speed_rpm: 3600.0
+    expected_power_kw: 115.0
+    expected_fuel_rate_lph: 28.0
+    target_altitude_m: 3000.0
+    ambient_temperature_c: 5.0
+    critical_sensors: ["engine_speed_rpm", "manifold_pressure_bar", "oil_temperature_c", "coolant_temperature_c"]
+    max_allowable_residuals:
+      coolant_temperature_c: 7.0
+      oil_temperature_c: 8.0
+
+  - segment_id: "SEG_05_CRUISE"
+    name: "Transit Cruise Outbound"
+    segment_type: "CRUISE"
+    expected_duration_s: 3600.0       # 60 minutes
+    expected_engine_speed_rpm: 2300.0
+    expected_power_kw: 85.0
+    expected_fuel_rate_lph: 18.5
+    target_altitude_m: 3500.0
+    ambient_temperature_c: 2.0
+    critical_sensors: ["engine_speed_rpm", "fuel_flow_lph", "manifold_pressure_bar"]
+    max_allowable_residuals:
+      fuel_flow_lph: 1.80
+      manifold_pressure_bar: 0.25
+
+  - segment_id: "SEG_06_LOITER"
+    name: "On-Station Surveillance Loiter"
+    segment_type: "LOITER"
+    expected_duration_s: 6000.0       # 100 minutes
+    expected_engine_speed_rpm: 2000.0
+    expected_power_kw: 65.0
+    expected_fuel_rate_lph: 13.5
+    target_altitude_m: 3500.0
+    ambient_temperature_c: 2.0
+    critical_sensors: ["engine_speed_rpm", "oil_pressure_bar", "fuel_flow_lph"]
+    max_allowable_residuals:
+      engine_speed_rpm: 50.0
+
+  - segment_id: "SEG_07_DESCENT"
+    name: "Return & Approach Descent"
+    segment_type: "DESCENT"
+    expected_duration_s: 1800.0       # 30 minutes
+    expected_engine_speed_rpm: 1600.0
+    expected_power_kw: 35.0
+    expected_fuel_rate_lph: 7.5
+    target_altitude_m: 500.0
+    ambient_temperature_c: 15.0
+    critical_sensors: ["oil_temperature_c", "coolant_temperature_c"]
+    max_allowable_residuals:
+      coolant_temperature_c: 8.0
+
+  - segment_id: "SEG_08_LANDING"
+    name: "Pattern, Approach & Landing Roll"
+    segment_type: "LANDING"
+    expected_duration_s: 480.0        # 8 minutes
+    expected_engine_speed_rpm: 1800.0
+    expected_power_kw: 45.0
+    expected_fuel_rate_lph: 10.0
+    target_altitude_m: 0.0
+    ambient_temperature_c: 20.0
+    critical_sensors: ["engine_speed_rpm", "oil_pressure_bar"]
+    max_allowable_residuals:
+      oil_pressure_bar: 0.50
+
+  - segment_id: "SEG_09_POST"
+    name: "Engine Shutdown & Post-Flight"
+    segment_type: "POST_FLIGHT"
+    expected_duration_s: 300.0        # 5 minutes
+    expected_engine_speed_rpm: 890.0
+    expected_power_kw: 0.0
+    expected_fuel_rate_lph: 2.5
+    target_altitude_m: 0.0
+    ambient_temperature_c: 20.0
+    critical_sensors: []
+    max_allowable_residuals: {}

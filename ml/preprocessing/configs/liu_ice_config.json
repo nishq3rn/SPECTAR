@@ -1,0 +1,45 @@
+{
+  "dataset_id": "liu_ice",
+  "dataset_name": "Linkoping University IC Engine Benchmark",
+  "evidentiary_tier": "TIER_2_GROUND_TEST_BENCH",
+  "timestamp_column": "time",
+  "timestamp_unit": "seconds",
+  "nominal_sampling_rate_hz": 20.0,
+  "grouping_key": "cycle_run_id",
+  "monitored_channels": {
+    "engine_speed": {"standard_name": "engine_rpm", "original_unit": "rad/s", "target_unit": "RPM", "conversion": "x * 60 / (2 * 3.1415926535)"},
+    "intake_manifold_pressure": {"standard_name": "manifold_pressure_bar", "original_unit": "Pa", "target_unit": "bar", "conversion": "x / 100000.0"},
+    "Intercooler_pressure": {"standard_name": "boost_pressure_bar", "original_unit": "Pa", "target_unit": "bar", "conversion": "x / 100000.0"},
+    "intercooler_temperature": {"standard_name": "intercooler_temp_c", "original_unit": "K", "target_unit": "degC", "conversion": "x - 273.15"},
+    "air_mass_flow": {"standard_name": "mass_air_flow_kg_s", "original_unit": "kg/s", "target_unit": "kg/s", "conversion": "none"},
+    "throttle_position": {"standard_name": "throttle_percent", "original_unit": "%", "target_unit": "%", "conversion": "none"},
+    "wastegate_position": {"standard_name": "wastegate_ratio", "original_unit": "0-1", "target_unit": "0-1", "conversion": "none"},
+    "injected_fuel_mass": {"standard_name": "fuel_mass_kg_cycle", "original_unit": "kg/cycle", "target_unit": "kg/cycle", "conversion": "none"},
+    "ambient_pressure": {"standard_name": "ambient_pressure_bar", "original_unit": "Pa", "target_unit": "bar", "conversion": "x / 100000.0"},
+    "ambient_temperature": {"standard_name": "ambient_temp_c", "original_unit": "K", "target_unit": "degC", "conversion": "x - 273.15"}
+  },
+  "plausibility_bounds": {
+    "engine_rpm": {"min": 500.0, "max": 4000.0, "hard_max": 4500.0},
+    "manifold_pressure_bar": {"min": 0.1, "max": 2.5, "hard_max": 3.0},
+    "boost_pressure_bar": {"min": 0.8, "max": 2.5, "hard_max": 3.0},
+    "intercooler_temp_c": {"min": 10.0, "max": 65.0, "hard_max": 80.0},
+    "mass_air_flow_kg_s": {"min": 0.0005, "max": 0.10, "hard_max": 0.15}
+  },
+  "derived_features": [
+    "pressure_ratio_boost",
+    "pressure_ratio_manifold",
+    "intercooler_pressure_drop_bar"
+  ],
+  "missingness_policy": {
+    "max_interpolation_gap_seconds": 0.2,
+    "interpolation_method": "linear",
+    "create_indicator_columns": false
+  },
+  "split_policy": {
+    "strategy": "grouped_cycle_run_id",
+    "train_ratio": 0.70,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+    "random_seed": 42
+  }
+}

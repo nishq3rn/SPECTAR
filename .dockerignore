@@ -1,0 +1,49 @@
+# Version control
+.git
+.gitignore
+.gitattributes
+
+# Python artifacts
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Node & Frontend artifacts
+frontend/node_modules/
+frontend/.vite/
+frontend/dist/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Unneeded raw archives
+*.tar.gz
+*.zip
+Marine_Engine_Fault_Data/
+ALFA dataset/
+C-MAPSS-main/
+EngineFaultDB-main/
+Diesel Engine Faults Features Dataset (3500-DEFault)/
+rq-4-dragonfly-main/
+all_flights/
+testdata/
+trainingdata/

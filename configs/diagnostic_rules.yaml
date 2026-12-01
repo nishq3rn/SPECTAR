@@ -1,0 +1,149 @@
+# PROJECT SPECTAR - Phase 9 Diagnostic Rules Configuration
+# Physical residual criteria, cross-channel correlation gating, and operating envelope filters.
+
+version: "1.0.0"
+
+general_settings:
+  min_persistence_frames: 3           # Must persist for at least 3 consecutive frames to confirm hypothesis
+  time_persistence_seconds: 1.5       # Alternative time-based persistence threshold
+  hysteresis_ratio: 0.8               # Clear threshold = trigger_threshold * 0.8 to prevent alert chattering
+  transient_suppression_duration_s: 2.0 # Suppress thermal/pressure alerts during sharp throttle transients
+
+rules:
+  - rule_id: "RULE_OIL_PRESSURE_COLLAPSE"
+    target_fault: "FAULT_OIL_PRESS_LOSS"
+    subsystem: "LUBRICATION"
+    priority: 1
+    condition_logic: "AND"
+    conditions:
+      - parameter: "oil_pressure_bar"
+        operator: "LESS_THAN"
+        threshold: 1.50
+      - parameter: "engine_speed_rpm"
+        operator: "GREATER_THAN"
+        threshold: 1500.0
+    quality_gate_prerequisites:
+      - channel: "oil_pressure_bar"
+        required_status: "HEALTHY"
+    escalation_severity: "EMERGENCY"
+    confidence_contribution: 0.95
+
+  - rule_id: "RULE_COOLANT_OVERHEAT"
+    target_fault: "FAULT_RAD_FOULING"
+    subsystem: "COOLING"
+    priority: 2
+    condition_logic: "AND"
+    conditions:
+      - parameter: "coolant_temperature_c"
+        operator: "GREATER_THAN"
+        threshold: 103.0
+      - parameter: "residual_coolant_temperature_c"
+        operator: "GREATER_THAN"
+        threshold: 8.0
+    quality_gate_prerequisites:
+      - channel: "coolant_temperature_c"
+        required_status: "HEALTHY"
+    escalation_severity: "WARNING"
+    confidence_contribution: 0.85
+
+  - rule_id: "RULE_OIL_OVERHEAT"
+    target_fault: "FAULT_OIL_OVERHEAT"
+    subsystem: "LUBRICATION"
+    priority: 2
+    condition_logic: "AND"
+    conditions:
+      - parameter: "oil_temperature_c"
+        operator: "GREATER_THAN"
+        threshold: 135.0
+      - parameter: "residual_oil_temperature_c"
+        operator: "GREATER_THAN"
+        threshold: 10.0
+    quality_gate_prerequisites:
+      - channel: "oil_temperature_c"
+        required_status: "HEALTHY"
+    escalation_severity: "WARNING"
+    confidence_contribution: 0.85
+
+  - rule_id: "RULE_INTAKE_RESTRICTION"
+    target_fault: "FAULT_INTAKE_RESTRICTION"
+    subsystem: "INDUCTION"
+    priority: 3
+    condition_logic: "AND"
+    conditions:
+      - parameter: "residual_manifold_pressure_bar"
+        operator: "LESS_THAN"
+        threshold: -0.25
+      - parameter: "engine_speed_rpm"
+        operator: "GREATER_THAN"
+        threshold: 2000.0
+    quality_gate_prerequisites:
+      - channel: "manifold_pressure_bar"
+        required_status: "HEALTHY"
+    escalation_severity: "CAUTION"
+    confidence_contribution: 0.80
+
+  - rule_id: "RULE_INJECTOR_COKING"
+    target_fault: "FAULT_INJECTOR_COKING"
+    subsystem: "FUEL"
+    priority: 3
+    condition_logic: "AND"
+    conditions:
+      - parameter: "residual_fuel_flow_lph"
+        operator: "GREATER_THAN"
+        threshold: 1.80
+      - parameter: "engine_speed_rpm"
+        operator: "GREATER_THAN"
+        threshold: 1800.0
+    quality_gate_prerequisites:
+      - channel: "fuel_flow_lph"
+        required_status: "HEALTHY"
+    escalation_severity: "WARNING"
+    confidence_contribution: 0.75
+
+  - rule_id: "RULE_CYLINDER_MISFIRE"
+    target_fault: "FAULT_CYLINDER_MISFIRE"
+    subsystem: "MECHANICAL"
+    priority: 1
+    condition_logic: "OR"
+    conditions:
+      - parameter: "residual_indicated_torque_nm"
+        operator: "LESS_THAN"
+        threshold: -35.0
+      - parameter: "residual_exhaust_gas_temperature_c"
+        operator: "LESS_THAN"
+        threshold: -80.0
+    quality_gate_prerequisites:
+      - channel: "engine_speed_rpm"
+        required_status: "HEALTHY"
+    escalation_severity: "CRITICAL"
+    confidence_contribution: 0.90
+
+  - rule_id: "RULE_GOVERNOR_HUNTING"
+    target_fault: "FAULT_GOVERNOR_HUNTING"
+    subsystem: "MECHANICAL"
+    priority: 4
+    condition_logic: "AND"
+    conditions:
+      - parameter: "rpm_cv_percent"
+        operator: "GREATER_THAN"
+        threshold: 2.2
+      - parameter: "engine_speed_rpm"
+        operator: "GREATER_THAN"
+        threshold: 2100.0
+    quality_gate_prerequisites:
+      - channel: "engine_speed_rpm"
+        required_status: "HEALTHY"
+    escalation_severity: "CAUTION"
+    confidence_contribution: 0.70
+
+  - rule_id: "RULE_SENSOR_DEGRADATION"
+    target_fault: "FAULT_SENSOR_DROPOUT_OR_STUCK"
+    subsystem: "INSTRUMENTATION"
+    priority: 1
+    condition_logic: "OR"
+    conditions:
+      - parameter: "sensor_quality_degraded"
+        operator: "EQUALS"
+        threshold: 1
+    escalation_severity: "CAUTION"
+    confidence_contribution: 0.95

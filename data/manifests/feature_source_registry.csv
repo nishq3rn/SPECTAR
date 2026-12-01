@@ -1,0 +1,296 @@
+dataset_id,column_name,origin,dtype
+root_engine_dataset,timestamp,raw,str
+root_engine_dataset,rpm,raw,float64
+root_engine_dataset,throttle_percent,raw,float64
+root_engine_dataset,engine_load_percent,raw,float64
+root_engine_dataset,cht_c,raw,float64
+root_engine_dataset,egt_c,raw,float64
+root_engine_dataset,oil_pressure_bar,raw,float64
+root_engine_dataset,oil_temperature_c,raw,float64
+root_engine_dataset,fuel_flow_l_h,raw,float64
+root_engine_dataset,fuel_pressure_bar,raw,float64
+root_engine_dataset,vibration_g,raw,float64
+root_engine_dataset,voltage_v,raw,float64
+root_engine_dataset,ambient_temperature_c,raw,float64
+root_engine_dataset,ambient_pressure_hpa,raw,float64
+root_engine_dataset,operating_condition,raw,str
+root_engine_dataset,fault_type,raw,str
+root_engine_dataset,fault_severity,raw,float64
+root_engine_dataset,time_elapsed_sec,derived_standardized,float64
+root_engine_dataset,engine_rpm,derived_standardized,float64
+root_engine_dataset,fuel_flow_lph,derived_standardized,float64
+root_engine_dataset,engine_rpm_outlier_flag,derived_standardized,int64
+root_engine_dataset,cht_c_outlier_flag,derived_standardized,int64
+root_engine_dataset,egt_c_outlier_flag,derived_standardized,int64
+root_engine_dataset,oil_pressure_bar_outlier_flag,derived_standardized,int64
+root_engine_dataset,cht_c_filtered,derived_standardized,float64
+root_engine_dataset,egt_c_filtered,derived_standardized,float64
+root_engine_dataset,oil_pressure_bar_filtered,derived_standardized,float64
+root_engine_dataset,load_regime,derived_standardized,str
+root_engine_dataset,flight_phase,derived_standardized,str
+root_engine_dataset,raw_label,derived_standardized,str
+root_engine_dataset,fault_category,derived_standardized,str
+root_engine_dataset,is_anomaly,derived_standardized,int64
+root_engine_dataset,split_partition,derived_standardized,str
+liu_ice,time,raw,float64
+liu_ice,Intercooler_pressure,raw,float64
+liu_ice,intercooler_temperature,raw,float64
+liu_ice,intake_manifold_pressure,raw,float64
+liu_ice,air_mass_flow,raw,float64
+liu_ice,engine_speed,raw,float64
+liu_ice,throttle_position,raw,float64
+liu_ice,wastegate_position,raw,float64
+liu_ice,injected_fuel_mass,raw,float64
+liu_ice,ambient_pressure,raw,float64
+liu_ice,ambient_temperature,raw,float64
+liu_ice,cycle_run_id,raw,str
+liu_ice,load_regime,derived_standardized,str
+liu_ice,split_partition,derived_standardized,str
+engine_fault_db,Fault,raw,int64
+engine_fault_db,MAP,raw,float64
+engine_fault_db,TPS,raw,float64
+engine_fault_db,Force,raw,float64
+engine_fault_db,Power,raw,float64
+engine_fault_db,RPM,raw,float64
+engine_fault_db,Consumption L/H,raw,float64
+engine_fault_db,Consumption L/100KM,raw,float64
+engine_fault_db,Speed,raw,float64
+engine_fault_db,CO,raw,float64
+engine_fault_db,HC,raw,float64
+engine_fault_db,CO2,raw,float64
+engine_fault_db,O2,raw,float64
+engine_fault_db,Lambda,raw,float64
+engine_fault_db,AFR,raw,float64
+engine_fault_db,tps_pct,derived_standardized,float64
+engine_fault_db,manifold_pressure_bar,derived_standardized,float64
+engine_fault_db,engine_rpm,derived_standardized,float64
+engine_fault_db,engine_power_hp,derived_standardized,float64
+engine_fault_db,engine_force_n,derived_standardized,float64
+engine_fault_db,raw_fault_code,derived_standardized,int64
+engine_fault_db,raw_label,derived_standardized,str
+engine_fault_db,fault_category,derived_standardized,str
+engine_fault_db,is_anomaly,derived_standardized,int64
+engine_fault_db,engine_rpm_outlier_flag,derived_standardized,int64
+engine_fault_db,split_partition,derived_standardized,str
+marine_engine,Time,raw,float64
+marine_engine,Engine Speed,raw,float64
+marine_engine,Max. In-Cylinder Press. No.1,raw,float64
+marine_engine,Min. In-Cylinder Press. No.1,raw,float64
+marine_engine,Max. In-Cylinder Press. No.2,raw,float64
+marine_engine,Min. In-Cylinder Press. No.2,raw,float64
+marine_engine,Max. In-Cylinder Press. No.3,raw,float64
+marine_engine,Min. In-Cylinder Press. No.3,raw,float64
+marine_engine,Compressor Filter Loss,raw,float64
+marine_engine,Charge Air Press.,raw,float64
+marine_engine,Water Brake Weight,raw,float64
+marine_engine,Fuel Flow,raw,float64
+marine_engine,No.1 Exh.Gas Temp.,raw,float64
+marine_engine,No.2 Exh.Gas Temp.,raw,float64
+marine_engine,No.3 Exh.Gas Temp.,raw,float64
+marine_engine,Exh.Gas Temp. Turbine In,raw,float64
+marine_engine,Exh.Gas Temp. Turbine Out,raw,float64
+marine_engine,Cooling Water Temp. Engine In,raw,float64
+marine_engine,Cooling Water Temp. Engine Out I,raw,float64
+marine_engine,Cooling Water Temp. Engine Out II,raw,float64
+marine_engine,Cooling Water Temp. Engine Out III,raw,float64
+marine_engine,LO Temp. Engine In,raw,float64
+marine_engine,LO Temp. Engine Out,raw,float64
+marine_engine,LO Cooling Water Temp. In,raw,float64
+marine_engine,LO Cooling Water Temp. Out,raw,float64
+marine_engine,Charge Air IC Air Temp. In,raw,float64
+marine_engine,Charge Air IC Air Temp. Out,raw,float64
+marine_engine,Charge Air IC Cooling Water Temp. In,raw,float64
+marine_engine,Charge Air IC Cooling Water Temp. Out,raw,float64
+marine_engine,Fuel Temp.,raw,float64
+marine_engine,LO Temp. TCH In,raw,float64
+marine_engine,LO Temp. TCH Out,raw,float64
+marine_engine,Fuel Oil Temp. Flow meter In,raw,float64
+marine_engine,Engine room Temp.,raw,float64
+marine_engine,LO Circulating Pump Press.,raw,float64
+marine_engine,Fuel transfer pump Press.,raw,float64
+marine_engine,Fresh Cooling Water Press.,raw,float64
+marine_engine,Sea Cooling Water Press.,raw,float64
+marine_engine,TCH LO pump Press.,raw,float64
+marine_engine,Fuel Injector Cooling Oil Press.,raw,float64
+marine_engine,Engine Cooling water flow,raw,float64
+marine_engine,LO Cooling water flow,raw,float64
+marine_engine,Charge Air IC Cooling water flow,raw,float64
+marine_engine,TCH LO Cooling water flow,raw,float64
+marine_engine,Total Input Energy,raw,float64
+marine_engine,Indicated Work No.1,raw,float64
+marine_engine,Indicated Work No.2,raw,float64
+marine_engine,Indicated Work No.3,raw,float64
+marine_engine,Total Indicated work,raw,float64
+marine_engine,Effective Work No.1,raw,float64
+marine_engine,Effective Work No.2,raw,float64
+marine_engine,Effective Work No.3,raw,float64
+marine_engine,Total Effective Work,raw,float64
+marine_engine,Shaft Torque,raw,float64
+marine_engine,Shaft Power,raw,float64
+marine_engine,Mechanical Loss,raw,float64
+marine_engine,Loss with cooling water,raw,float64
+marine_engine,Loss with LO,raw,float64
+marine_engine,Loss in Charge Air IC,raw,float64
+marine_engine,Loss with TCH LO,raw,int64
+marine_engine,Total Heat Loss in Heat Exchangers,raw,float64
+marine_engine,Exh.Gas Vol. Flow (From Engine Speed),raw,float64
+marine_engine,Exh. Gas Mass Flow,raw,float64
+marine_engine,Exh.Gas Total Power,raw,float64
+marine_engine,TCH Power,raw,float64
+marine_engine,Exh.Gas Power,raw,float64
+marine_engine,Other Loss,raw,int64
+marine_engine,Mechanical Efficiency,raw,float64
+marine_engine,Indicated Efficiency,raw,float64
+marine_engine,Effective Efficiency,raw,float64
+marine_engine,scenario_file,raw,str
+marine_engine,is_anomaly,raw,int64
+marine_engine,fault_category,raw,str
+marine_engine,Time_abs,raw,float64
+marine_engine,Time_rel,raw,float64
+marine_engine,Anomaly State,raw,float64
+marine_engine,Turbine Back Pressure,raw,float64
+marine_engine,cyl_1_pmax_bar,derived_standardized,float64
+marine_engine,cyl_2_pmax_bar,derived_standardized,float64
+marine_engine,cyl_3_pmax_bar,derived_standardized,float64
+marine_engine,engine_rpm,derived_standardized,float64
+marine_engine,cyl_1_pmax_bar_outlier_flag,derived_standardized,int64
+marine_engine,engine_rpm_outlier_flag,derived_standardized,int64
+marine_engine,split_partition,derived_standardized,str
+nasa_cmapss,unit_number,raw,int64
+nasa_cmapss,time_cycles,raw,int64
+nasa_cmapss,setting_1,raw,float64
+nasa_cmapss,setting_2,raw,float64
+nasa_cmapss,setting_3,raw,float64
+nasa_cmapss,s1,raw,float64
+nasa_cmapss,s2,raw,float64
+nasa_cmapss,s3,raw,float64
+nasa_cmapss,s4,raw,float64
+nasa_cmapss,s5,raw,float64
+nasa_cmapss,s6,raw,float64
+nasa_cmapss,s7,raw,float64
+nasa_cmapss,s8,raw,float64
+nasa_cmapss,s9,raw,float64
+nasa_cmapss,s10,raw,float64
+nasa_cmapss,s11,raw,float64
+nasa_cmapss,s12,raw,float64
+nasa_cmapss,s13,raw,float64
+nasa_cmapss,s14,raw,float64
+nasa_cmapss,s15,raw,float64
+nasa_cmapss,s16,raw,float64
+nasa_cmapss,s17,raw,int64
+nasa_cmapss,s18,raw,int64
+nasa_cmapss,s19,raw,float64
+nasa_cmapss,s20,raw,float64
+nasa_cmapss,s21,raw,float64
+nasa_cmapss,t24_c,derived_standardized,float64
+nasa_cmapss,t30_c,derived_standardized,float64
+nasa_cmapss,t50_c,derived_standardized,float64
+nasa_cmapss,p30_bar,derived_standardized,float64
+nasa_cmapss,fan_rpm,derived_standardized,float64
+nasa_cmapss,core_rpm,derived_standardized,float64
+nasa_cmapss,rul_cycles,derived_standardized,float64
+nasa_cmapss,is_anomaly,derived_standardized,int64
+nasa_cmapss,fault_category,derived_standardized,str
+nasa_cmapss,t24_c_outlier_flag,derived_standardized,int64
+nasa_cmapss,p30_bar_outlier_flag,derived_standardized,int64
+nasa_cmapss,split_partition,derived_standardized,str
+alfa_uav,%time,raw,int64
+alfa_uav,field.header.seq,raw,int64
+alfa_uav,field.header.stamp,raw,int64
+alfa_uav,field.header.frame_id,raw,str
+alfa_uav,field.orientation.x,raw,float64
+alfa_uav,field.orientation.y,raw,float64
+alfa_uav,field.orientation.z,raw,float64
+alfa_uav,field.orientation.w,raw,float64
+alfa_uav,field.orientation_covariance0,raw,float64
+alfa_uav,field.orientation_covariance1,raw,float64
+alfa_uav,field.orientation_covariance2,raw,float64
+alfa_uav,field.orientation_covariance3,raw,float64
+alfa_uav,field.orientation_covariance4,raw,float64
+alfa_uav,field.orientation_covariance5,raw,float64
+alfa_uav,field.orientation_covariance6,raw,float64
+alfa_uav,field.orientation_covariance7,raw,float64
+alfa_uav,field.orientation_covariance8,raw,float64
+alfa_uav,field.angular_velocity.x,raw,float64
+alfa_uav,field.angular_velocity.y,raw,float64
+alfa_uav,field.angular_velocity.z,raw,float64
+alfa_uav,field.angular_velocity_covariance0,raw,float64
+alfa_uav,field.angular_velocity_covariance1,raw,float64
+alfa_uav,field.angular_velocity_covariance2,raw,float64
+alfa_uav,field.angular_velocity_covariance3,raw,float64
+alfa_uav,field.angular_velocity_covariance4,raw,float64
+alfa_uav,field.angular_velocity_covariance5,raw,float64
+alfa_uav,field.angular_velocity_covariance6,raw,float64
+alfa_uav,field.angular_velocity_covariance7,raw,float64
+alfa_uav,field.angular_velocity_covariance8,raw,float64
+alfa_uav,field.linear_acceleration.x,raw,float64
+alfa_uav,field.linear_acceleration.y,raw,float64
+alfa_uav,field.linear_acceleration.z,raw,float64
+alfa_uav,field.linear_acceleration_covariance0,raw,float64
+alfa_uav,field.linear_acceleration_covariance1,raw,float64
+alfa_uav,field.linear_acceleration_covariance2,raw,float64
+alfa_uav,field.linear_acceleration_covariance3,raw,float64
+alfa_uav,field.linear_acceleration_covariance4,raw,float64
+alfa_uav,field.linear_acceleration_covariance5,raw,float64
+alfa_uav,field.linear_acceleration_covariance6,raw,float64
+alfa_uav,field.linear_acceleration_covariance7,raw,float64
+alfa_uav,field.linear_acceleration_covariance8,raw,float64
+alfa_uav,flight_sequence_id,raw,str
+alfa_uav,is_anomaly,raw,int64
+alfa_uav,fault_category,raw,str
+alfa_uav,imu_accel_norm_g,derived_standardized,float64
+alfa_uav,time_elapsed_sec,derived_standardized,float64
+alfa_uav,flight_phase,derived_standardized,str
+alfa_uav,imu_accel_norm_g_outlier_flag,derived_standardized,int64
+alfa_uav,split_partition,derived_standardized,str
+ngafid_fleet,volt1,raw,float64
+ngafid_fleet,volt2,raw,float64
+ngafid_fleet,amp1,raw,float64
+ngafid_fleet,amp2,raw,float64
+ngafid_fleet,FQtyL,raw,float64
+ngafid_fleet,FQtyR,raw,float64
+ngafid_fleet,E1 FFlow,raw,float64
+ngafid_fleet,E1 OilT,raw,float64
+ngafid_fleet,E1 OilP,raw,float64
+ngafid_fleet,E1 RPM,raw,float64
+ngafid_fleet,E1 CHT1,raw,float64
+ngafid_fleet,E1 CHT2,raw,float64
+ngafid_fleet,E1 CHT3,raw,float64
+ngafid_fleet,E1 CHT4,raw,float64
+ngafid_fleet,E1 EGT1,raw,float64
+ngafid_fleet,E1 EGT2,raw,float64
+ngafid_fleet,E1 EGT3,raw,float64
+ngafid_fleet,E1 EGT4,raw,float64
+ngafid_fleet,OAT,raw,float64
+ngafid_fleet,IAS,raw,float64
+ngafid_fleet,VSpd,raw,float64
+ngafid_fleet,NormAc,raw,float64
+ngafid_fleet,AltMSL,raw,float64
+ngafid_fleet,timestep,raw,int64
+ngafid_fleet,cluster,raw,str
+ngafid_fleet,flight_id,raw,str
+ngafid_fleet,cht_1_c,derived_standardized,float64
+ngafid_fleet,egt_1_c,derived_standardized,float64
+ngafid_fleet,cht_2_c,derived_standardized,float64
+ngafid_fleet,egt_2_c,derived_standardized,float64
+ngafid_fleet,cht_3_c,derived_standardized,float64
+ngafid_fleet,egt_3_c,derived_standardized,float64
+ngafid_fleet,cht_4_c,derived_standardized,float64
+ngafid_fleet,egt_4_c,derived_standardized,float64
+ngafid_fleet,oil_pressure_bar,derived_standardized,float64
+ngafid_fleet,oil_temperature_c,derived_standardized,float64
+ngafid_fleet,fuel_flow_lph,derived_standardized,float64
+ngafid_fleet,engine_rpm,derived_standardized,float64
+ngafid_fleet,engine_rpm_isna,derived_standardized,int64
+ngafid_fleet,cht_1_c_isna,derived_standardized,int64
+ngafid_fleet,oil_pressure_bar_isna,derived_standardized,int64
+ngafid_fleet,oil_temperature_c_isna,derived_standardized,int64
+ngafid_fleet,engine_rpm_outlier_flag,derived_standardized,int64
+ngafid_fleet,cht_1_c_outlier_flag,derived_standardized,int64
+ngafid_fleet,oil_pressure_bar_outlier_flag,derived_standardized,int64
+ngafid_fleet,oil_pressure_bar_filtered,derived_standardized,float64
+ngafid_fleet,load_regime,derived_standardized,str
+ngafid_fleet,flight_phase,derived_standardized,str
+ngafid_fleet,is_anomaly,derived_standardized,int64
+ngafid_fleet,fault_category,derived_standardized,str
+ngafid_fleet,split_partition,derived_standardized,str

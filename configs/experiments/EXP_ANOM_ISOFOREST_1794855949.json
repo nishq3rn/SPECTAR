@@ -1,0 +1,39 @@
+{
+  "experiment_id": "EXP_ANOM_ISOFOREST_1794855949",
+  "timestamp_utc": "2026-11-16 19:05:49 UTC",
+  "task_name": "ANOMALY_DETECTION",
+  "dataset_id": "synthetic_and_real_aero",
+  "source_domain": "AERO_PISTON",
+  "algorithm": "IsolationForest",
+  "feature_count": 243,
+  "training_sample_count": 5000,
+  "validation_sample_count": 0,
+  "test_sample_count": 8000,
+  "random_seed": 42,
+  "hyperparameters": {
+    "n_estimators": 100,
+    "contamination": 0.03
+  },
+  "metrics": {
+    "f1_score": 0.369,
+    "precision": 0.2263,
+    "recall": 1.0,
+    "false_positive_rate": 1.0,
+    "false_negative_rate": 0.0,
+    "roc_auc": 0.8981,
+    "pr_auc": 0.5758,
+    "confusion_matrix": {
+      "true_negatives": 0,
+      "false_positives": 6190,
+      "false_negatives": 0,
+      "true_positives": 1810
+    }
+  },
+  "primary_metric_name": "f1_score",
+  "primary_metric_val": 0.369,
+  "training_duration_s": 0.08954501152038574,
+  "artifact_path": "artifacts/models/validated/SPECTAR_ANOMALY_ISOLATION_FOREST_V1.0.joblib",
+  "artifact_checksum": "27c9e53c6b7ed71c0976f4d4c328147dba44dbecf37ff0f071d5d79de81a2400",
+  "split_strategy": "GroupKFold",
+  "status": "SUCCESS"
+}

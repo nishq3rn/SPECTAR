@@ -1,0 +1,280 @@
+{
+  "ngafid_real_fleet": {
+    "n_flights_total": 600,
+    "n_pre_maintenance_fault": 300,
+    "n_post_maintenance_nominal": 300,
+    "top_maintenance_categories": {
+      "baffle plug need repair/replace": 226,
+      "intake gasket leak/damage": 56,
+      "baffle bracket loose/damage": 18
+    },
+    "statistical_biomarkers": {
+      "cht_spread_p90": {
+        "faulted_median": 17.57,
+        "nominal_median": 17.061,
+        "mannwhitney_p": 0.1728,
+        "abs_rank_biserial_r": 0.0643
+      },
+      "egt_spread_p90": {
+        "faulted_median": 31.828,
+        "nominal_median": 30.63,
+        "mannwhitney_p": 0.9895,
+        "abs_rank_biserial_r": 0.0006
+      },
+      "dT_cht_amb_p90": {
+        "faulted_median": 168.81,
+        "nominal_median": 167.645,
+        "mannwhitney_p": 0.5679,
+        "abs_rank_biserial_r": 0.027
+      },
+      "cht_max": {
+        "faulted_median": 186.81,
+        "nominal_median": 183.371,
+        "mannwhitney_p": 0.08801,
+        "abs_rank_biserial_r": 0.0805
+      },
+      "oilp_min": {
+        "faulted_median": 3.899,
+        "nominal_median": 3.888,
+        "mannwhitney_p": 0.9122,
+        "abs_rank_biserial_r": 0.0052
+      }
+    },
+    "static_poh_redline": {
+      "roc_auc": 0.5412,
+      "pr_auc": 0.5407
+    },
+    "raw_telemetry_models": {
+      "LogisticRegression": {
+        "roc_auc": {
+          "mean": 0.7131,
+          "std": 0.0134
+        },
+        "pr_auc": {
+          "mean": 0.7044,
+          "std": 0.0329
+        },
+        "f1": {
+          "mean": 0.6402,
+          "std": 0.0351
+        },
+        "balanced_acc": {
+          "mean": 0.6483,
+          "std": 0.022
+        },
+        "raw_brier": 0.2171,
+        "raw_ece": 0.0291,
+        "iso_brier": 0.2199,
+        "iso_ece": 0.0479
+      },
+      "RandomForest": {
+        "roc_auc": {
+          "mean": 0.6753,
+          "std": 0.0257
+        },
+        "pr_auc": {
+          "mean": 0.6672,
+          "std": 0.007
+        },
+        "f1": {
+          "mean": 0.6384,
+          "std": 0.0216
+        },
+        "balanced_acc": {
+          "mean": 0.6417,
+          "std": 0.0346
+        },
+        "raw_brier": 0.2285,
+        "raw_ece": 0.0441,
+        "iso_brier": 0.2359,
+        "iso_ece": 0.0336
+      },
+      "HistGradientBoosting": {
+        "roc_auc": {
+          "mean": 0.6719,
+          "std": 0.0355
+        },
+        "pr_auc": {
+          "mean": 0.6673,
+          "std": 0.0272
+        },
+        "f1": {
+          "mean": 0.6172,
+          "std": 0.0495
+        },
+        "balanced_acc": {
+          "mean": 0.6183,
+          "std": 0.059
+        },
+        "raw_brier": 0.2389,
+        "raw_ece": 0.0927,
+        "iso_brier": 0.2342,
+        "iso_ece": 0.047
+      }
+    },
+    "physics_conditioned_models": {
+      "LogisticRegression": {
+        "roc_auc": {
+          "mean": 0.7378,
+          "std": 0.0315
+        },
+        "pr_auc": {
+          "mean": 0.7252,
+          "std": 0.0158
+        },
+        "f1": {
+          "mean": 0.669,
+          "std": 0.0398
+        },
+        "balanced_acc": {
+          "mean": 0.6717,
+          "std": 0.0215
+        },
+        "raw_brier": 0.2112,
+        "raw_ece": 0.0333,
+        "iso_brier": 0.2206,
+        "iso_ece": 0.0557
+      },
+      "RandomForest": {
+        "roc_auc": {
+          "mean": 0.7012,
+          "std": 0.0343
+        },
+        "pr_auc": {
+          "mean": 0.688,
+          "std": 0.0351
+        },
+        "f1": {
+          "mean": 0.6363,
+          "std": 0.0428
+        },
+        "balanced_acc": {
+          "mean": 0.6433,
+          "std": 0.042
+        },
+        "raw_brier": 0.2223,
+        "raw_ece": 0.0475,
+        "iso_brier": 0.2276,
+        "iso_ece": 0.0282
+      },
+      "HistGradientBoosting": {
+        "roc_auc": {
+          "mean": 0.6868,
+          "std": 0.034
+        },
+        "pr_auc": {
+          "mean": 0.6624,
+          "std": 0.0297
+        },
+        "f1": {
+          "mean": 0.6314,
+          "std": 0.0396
+        },
+        "balanced_acc": {
+          "mean": 0.6333,
+          "std": 0.0264
+        },
+        "raw_brier": 0.2357,
+        "raw_ece": 0.0982,
+        "iso_brier": 0.2296,
+        "iso_ece": 0.0385
+      }
+    }
+  },
+  "liuice_real_hardware_transfer": {
+    "ftp_train_files": 19,
+    "ftp_train_rows": 33320,
+    "wltp_test_files": 18,
+    "wltp_test_rows": 64993,
+    "cross_cycle_sensor_isolation_ftp_to_wltp": {
+      "Raw_Sensors_Only": {
+        "LogisticRegression": {
+          "accuracy": 0.0626,
+          "balanced_acc": 0.25,
+          "macro_f1": 0.0295
+        },
+        "RandomForest": {
+          "accuracy": 0.341,
+          "balanced_acc": 0.2764,
+          "macro_f1": 0.2104
+        },
+        "HistGradientBoosting": {
+          "accuracy": 0.323,
+          "balanced_acc": 0.2788,
+          "macro_f1": 0.2204
+        }
+      },
+      "With_MVEM_SpeedDensity_Physics": {
+        "LogisticRegression": {
+          "accuracy": 0.0626,
+          "balanced_acc": 0.25,
+          "macro_f1": 0.0295
+        },
+        "RandomForest": {
+          "accuracy": 0.355,
+          "balanced_acc": 0.2862,
+          "macro_f1": 0.209
+        },
+        "HistGradientBoosting": {
+          "accuracy": 0.3327,
+          "balanced_acc": 0.2898,
+          "macro_f1": 0.2272
+        }
+      }
+    },
+    "within_wltp_groupkfold_sensor_isolation": {
+      "Raw_Sensors_Only": {
+        "balanced_acc": {
+          "mean": 0.2626,
+          "std": 0.0915
+        },
+        "macro_f1": {
+          "mean": 0.2313,
+          "std": 0.1043
+        }
+      },
+      "With_MVEM_SpeedDensity_Physics": {
+        "balanced_acc": {
+          "mean": 0.2577,
+          "std": 0.0953
+        },
+        "macro_f1": {
+          "mean": 0.2249,
+          "std": 0.1095
+        }
+      }
+    },
+    "unseen_physical_intake_leak_zeroshot": {
+      "wltp_f_iml_4mm.csv": {
+        "n_samples": 7223,
+        "raw_isoforest_roc_auc": 0.2868,
+        "volumetric_eff_deviation_roc_auc": 0.678,
+        "speed_density_maf_residual_roc_auc": 0.7807,
+        "speed_density_maf_residual_pr_auc": 0.7044
+      },
+      "wltp_f_iml_6mm.csv": {
+        "n_samples": 7221,
+        "raw_isoforest_roc_auc": 0.2391,
+        "volumetric_eff_deviation_roc_auc": 0.8106,
+        "speed_density_maf_residual_roc_auc": 0.8608,
+        "speed_density_maf_residual_pr_auc": 0.8444
+      }
+    }
+  },
+  "domain_and_cmapss": {
+    "anomaly_domain_isolation": {
+      "pooled_parquet_cols_with_nan": 214,
+      "pooled_zero_imputed_auc": 0.5821,
+      "isolated_domain_valid_cols": 79,
+      "isolated_domain_roc_auc": 0.7294,
+      "isolated_domain_pr_auc": 0.746
+    },
+    "quarantined_cmapss_fd001": {
+      "status": "QUARANTINED_JET_PROXY_DISABLED_IN_AE330_RUNTIME",
+      "test_units": 100,
+      "mae_cycles": 13.09,
+      "rmse_cycles": 18.17
+    }
+  },
+  "elapsed_sec": 32.39
+}

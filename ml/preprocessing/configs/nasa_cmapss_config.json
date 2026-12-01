@@ -1,0 +1,45 @@
+{
+  "dataset_id": "nasa_cmapss",
+  "dataset_name": "NASA C-MAPSS Turbofan Degradation Simulation",
+  "evidentiary_tier": "TIER_3_SIMULATION_EVIDENCE",
+  "timestamp_column": "time_cycles",
+  "timestamp_unit": "flight_cycles",
+  "nominal_sampling_rate_hz": 1.0,
+  "grouping_key": "unit_number",
+  "monitored_channels": {
+    "setting_1": {"standard_name": "operational_setting_1", "original_unit": "normalized", "target_unit": "normalized", "conversion": "none"},
+    "setting_2": {"standard_name": "operational_setting_2", "original_unit": "normalized", "target_unit": "normalized", "conversion": "none"},
+    "setting_3": {"standard_name": "operational_setting_3", "original_unit": "normalized", "target_unit": "normalized", "conversion": "none"},
+    "s_2": {"standard_name": "lpc_outlet_temp_r", "original_unit": "degR", "target_unit": "degC", "conversion": "(x - 491.67) * 5 / 9"},
+    "s_3": {"standard_name": "hpc_outlet_temp_r", "original_unit": "degR", "target_unit": "degC", "conversion": "(x - 491.67) * 5 / 9"},
+    "s_4": {"standard_name": "lpt_outlet_temp_r", "original_unit": "degR", "target_unit": "degC", "conversion": "(x - 491.67) * 5 / 9"},
+    "s_7": {"standard_name": "hpc_outlet_press_psia", "original_unit": "psia", "target_unit": "bar", "conversion": "x * 0.0689476"},
+    "s_8": {"standard_name": "physical_fan_speed_rpm", "original_unit": "RPM", "target_unit": "RPM", "conversion": "none"},
+    "s_9": {"standard_name": "physical_core_speed_rpm", "original_unit": "RPM", "target_unit": "RPM", "conversion": "none"},
+    "s_11": {"standard_name": "hpc_static_press_psia", "original_unit": "psia", "target_unit": "bar", "conversion": "x * 0.0689476"},
+    "s_12": {"standard_name": "fuel_flow_ratio_pps_psi", "original_unit": "pps/psi", "target_unit": "pps/psi", "conversion": "none"},
+    "s_13": {"standard_name": "corrected_fan_speed_rpm", "original_unit": "RPM", "target_unit": "RPM", "conversion": "none"},
+    "s_14": {"standard_name": "corrected_core_speed_rpm", "original_unit": "RPM", "target_unit": "RPM", "conversion": "none"},
+    "s_15": {"standard_name": "bypass_ratio", "original_unit": "ratio", "target_unit": "ratio", "conversion": "none"},
+    "s_17": {"standard_name": "bleed_enthalpy", "original_unit": "BTU/lbm", "target_unit": "kJ/kg", "conversion": "x * 2.326"}
+  },
+  "constant_channels_excluded": ["s_1", "s_5", "s_6", "s_10", "s_16", "s_18", "s_19"],
+  "derived_features": [
+    "piecewise_linear_rul_target"
+  ],
+  "rul_target_config": {
+    "max_clipped_rul": 125
+  },
+  "missingness_policy": {
+    "max_interpolation_gap_seconds": 0.0,
+    "interpolation_method": "none",
+    "create_indicator_columns": false
+  },
+  "split_policy": {
+    "strategy": "grouped_unit_number",
+    "train_ratio": 0.70,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+    "random_seed": 42
+  }
+}

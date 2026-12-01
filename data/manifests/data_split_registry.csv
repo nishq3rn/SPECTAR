@@ -1,0 +1,8 @@
+dataset_id,train_count,val_count,test_count,leakage_free
+root_engine_dataset,6344,1360,1356,True
+liu_ice,338085,52495,52708,True
+engine_fault_db,39200,8400,8399,True
+marine_engine,47299,6354,6819,True
+nasa_cmapss,14316,3170,3145,True
+alfa_uav,183,33,36,True
+ngafid_fleet,208278,63113,60554,True

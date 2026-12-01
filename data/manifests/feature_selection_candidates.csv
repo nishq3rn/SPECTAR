@@ -1,0 +1,447 @@
+dataset_id,feature_name,selection_tier,screening_reason,redundant_with,redundancy_correlation,is_recommended_for_training
+root_engine_dataset,timestamp,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+root_engine_dataset,rpm,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,throttle_percent,PRUNED_COLLINEAR,Redundant with rpm (r=0.9921),rpm,0.9921,0
+root_engine_dataset,engine_load_percent,PRUNED_COLLINEAR,Redundant with rpm (r=0.9901),rpm,0.9901,0
+root_engine_dataset,cht_c,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,egt_c,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,oil_pressure_bar,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,oil_temperature_c,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,fuel_flow_l_h,PRUNED_COLLINEAR,Redundant with rpm (r=0.9897),rpm,0.9897,0
+root_engine_dataset,fuel_pressure_bar,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,vibration_g,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,voltage_v,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,ambient_temperature_c,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+root_engine_dataset,ambient_pressure_hpa,PRUNED_COLLINEAR,Redundant with ambient_temperature_c (r=0.9973),ambient_temperature_c,0.9973,0
+root_engine_dataset,operating_condition,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+root_engine_dataset,fault_type,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+root_engine_dataset,fault_severity,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+root_engine_dataset,time_elapsed_sec,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,engine_rpm,PRUNED_COLLINEAR,Redundant with rpm (r=1.0),rpm,1.0,0
+root_engine_dataset,fuel_flow_lph,PRUNED_COLLINEAR,Redundant with rpm (r=0.9897),rpm,0.9897,0
+root_engine_dataset,engine_rpm_outlier_flag,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+root_engine_dataset,cht_c_outlier_flag,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+root_engine_dataset,egt_c_outlier_flag,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+root_engine_dataset,oil_pressure_bar_outlier_flag,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+root_engine_dataset,cht_c_filtered,PRUNED_COLLINEAR,Redundant with cht_c (r=0.9966),cht_c,0.9966,0
+root_engine_dataset,egt_c_filtered,PRUNED_COLLINEAR,Redundant with egt_c (r=0.9972),egt_c,0.9972,0
+root_engine_dataset,oil_pressure_bar_filtered,PRUNED_COLLINEAR,Redundant with oil_pressure_bar (r=0.999),oil_pressure_bar,0.999,0
+root_engine_dataset,load_regime,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+root_engine_dataset,flight_phase,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+root_engine_dataset,raw_label,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+root_engine_dataset,fault_category,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+root_engine_dataset,is_anomaly,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,split_partition,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+root_engine_dataset,engine_speed_rpm,PRUNED_COLLINEAR,Redundant with rpm (r=1.0),rpm,1.0,0
+root_engine_dataset,throttle_pct,PRUNED_COLLINEAR,Redundant with rpm (r=0.9921),rpm,0.9921,0
+root_engine_dataset,engine_load_pct,PRUNED_COLLINEAR,Redundant with rpm (r=0.9901),rpm,0.9901,0
+root_engine_dataset,cht_avg_c,PRUNED_COLLINEAR,Redundant with cht_c (r=1.0),cht_c,1.0,0
+root_engine_dataset,egt_avg_c,PRUNED_COLLINEAR,Redundant with egt_c (r=1.0),egt_c,1.0,0
+root_engine_dataset,ambient_pressure_bar,PRUNED_COLLINEAR,Redundant with ambient_pressure_hpa (r=1.0),ambient_pressure_hpa,1.0,0
+root_engine_dataset,egt_to_cht_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,rpm_stability_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,rpm_hunting_range_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,rotational_accel_rad_s2,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,vibration_rms_10,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+root_engine_dataset,oil_pressure_stability_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,oil_pressure_to_rpm_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,fuel_flow_stability_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,fuel_flow_diff_1,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,fuel_per_krpm,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,operating_regime,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+root_engine_dataset,is_transient_operating_condition,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,cht_avg_c_regime_expected,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,cht_avg_c_cond_residual,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,egt_avg_c_regime_expected,PRUNED_COLLINEAR,Redundant with cht_avg_c_regime_expected (r=0.9894),cht_avg_c_regime_expected,0.9894,0
+root_engine_dataset,egt_avg_c_cond_residual,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,oil_temperature_c_regime_expected,PRUNED_COLLINEAR,Redundant with cht_avg_c_regime_expected (r=0.9854),cht_avg_c_regime_expected,0.9854,0
+root_engine_dataset,oil_temperature_c_cond_residual,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,oil_pressure_bar_regime_expected,PRUNED_COLLINEAR,Redundant with cht_avg_c_regime_expected (r=0.9821),cht_avg_c_regime_expected,0.9821,0
+root_engine_dataset,oil_pressure_bar_cond_residual,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,fuel_flow_lph_regime_expected,PRUNED_COLLINEAR,Redundant with cht_avg_c_regime_expected (r=0.9992),cht_avg_c_regime_expected,0.9992,0
+root_engine_dataset,fuel_flow_lph_cond_residual,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,vibration_to_krpm_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,vibration_g_rms,PRUNED_COLLINEAR,Redundant with vibration_rms_10 (r=1.0),vibration_rms_10,1.0,0
+root_engine_dataset,vibration_g_peak,PRUNED_COLLINEAR,Redundant with vibration_rms_10 (r=0.9955),vibration_rms_10,0.9955,0
+root_engine_dataset,vibration_g_crest_factor,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,vibration_g_shape_factor,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,vibration_g_impulse_factor,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,vibration_g_kurtosis,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,is_reference_model_compatible,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+root_engine_dataset,rpm_model_residual,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+root_engine_dataset,rpm_model_res_abs,PRUNED_COLLINEAR,Redundant with rpm_model_residual (r=1.0),rpm_model_residual,1.0,0
+root_engine_dataset,rpm_model_res_roll_mean_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,map_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+root_engine_dataset,fuel_flow_model_residual,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+root_engine_dataset,fuel_flow_model_res_abs,PRUNED_COLLINEAR,Redundant with fuel_flow_model_residual (r=1.0),fuel_flow_model_residual,1.0,0
+root_engine_dataset,oil_pressure_model_residual,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,oil_pressure_model_res_abs,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,engine_speed_rpm_roll_mean_10,PRUNED_COLLINEAR,Redundant with rpm (r=0.9945),rpm,0.9945,0
+root_engine_dataset,engine_speed_rpm_roll_std_10,PRUNED_COLLINEAR,Redundant with rpm_hunting_range_10 (r=0.9991),rpm_hunting_range_10,0.9991,0
+root_engine_dataset,engine_speed_rpm_roll_range_10,PRUNED_COLLINEAR,Redundant with rpm_hunting_range_10 (r=1.0),rpm_hunting_range_10,1.0,0
+root_engine_dataset,engine_speed_rpm_roll_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,cht_avg_c_roll_mean_10,PRUNED_COLLINEAR,Redundant with cht_c (r=0.9897),cht_c,0.9897,0
+root_engine_dataset,cht_avg_c_roll_std_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,cht_avg_c_roll_range_10,PRUNED_COLLINEAR,Redundant with cht_avg_c_roll_std_10 (r=0.9839),cht_avg_c_roll_std_10,0.9839,0
+root_engine_dataset,cht_avg_c_roll_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,oil_pressure_bar_roll_mean_10,PRUNED_COLLINEAR,Redundant with oil_pressure_bar (r=0.9964),oil_pressure_bar,0.9964,0
+root_engine_dataset,oil_pressure_bar_roll_std_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+root_engine_dataset,oil_pressure_bar_roll_range_10,PRUNED_COLLINEAR,Redundant with oil_pressure_bar_roll_std_10 (r=0.9915),oil_pressure_bar_roll_std_10,0.9915,0
+root_engine_dataset,oil_pressure_bar_roll_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,time,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,Intercooler_pressure,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,intercooler_temperature,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,intake_manifold_pressure,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+liu_ice,air_mass_flow,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,engine_speed,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,throttle_position,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+liu_ice,wastegate_position,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,injected_fuel_mass,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+liu_ice,ambient_pressure,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,ambient_temperature,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,cycle_run_id,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+liu_ice,load_regime,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+liu_ice,split_partition,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+liu_ice,engine_speed_rpm,PRUNED_COLLINEAR,Redundant with engine_speed (r=1.0),engine_speed,1.0,0
+liu_ice,throttle_pct,PRUNED_COLLINEAR,Redundant with throttle_position (r=1.0),throttle_position,1.0,0
+liu_ice,manifold_pressure_bar,PRUNED_COLLINEAR,Redundant with intake_manifold_pressure (r=1.0),intake_manifold_pressure,1.0,0
+liu_ice,mass_air_flow_kg_s,PRUNED_COLLINEAR,Redundant with air_mass_flow (r=1.0),air_mass_flow,1.0,0
+liu_ice,fuel_mass_per_cycle_mg,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+liu_ice,ambient_pressure_bar,PRUNED_COLLINEAR,Redundant with ambient_pressure (r=1.0),ambient_pressure,1.0,0
+liu_ice,ambient_temperature_c,PRUNED_COLLINEAR,Redundant with ambient_temperature (r=1.0),ambient_temperature,1.0,0
+liu_ice,rpm_stability_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,rpm_hunting_range_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,rotational_accel_rad_s2,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,map_stability_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,boost_pressure_ratio,PRUNED_COLLINEAR,Redundant with manifold_pressure_bar (r=1.0),manifold_pressure_bar,1.0,0
+liu_ice,operating_regime,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+liu_ice,is_transient_operating_condition,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,map_to_throttle_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,is_reference_model_compatible,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+liu_ice,rpm_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+liu_ice,map_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+liu_ice,fuel_flow_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+liu_ice,oil_pressure_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+liu_ice,engine_speed_rpm_roll_mean_10,PRUNED_COLLINEAR,Redundant with engine_speed (r=0.9978),engine_speed,0.9978,0
+liu_ice,engine_speed_rpm_roll_std_10,PRUNED_COLLINEAR,Redundant with rpm_hunting_range_10 (r=0.9991),rpm_hunting_range_10,0.9991,0
+liu_ice,engine_speed_rpm_roll_range_10,PRUNED_COLLINEAR,Redundant with rpm_hunting_range_10 (r=1.0),rpm_hunting_range_10,1.0,0
+liu_ice,engine_speed_rpm_roll_cv_10,PRUNED_COLLINEAR,Redundant with rpm_stability_cv_10 (r=0.9992),rpm_stability_cv_10,0.9992,0
+liu_ice,manifold_pressure_bar_roll_mean_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,manifold_pressure_bar_roll_std_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+liu_ice,manifold_pressure_bar_roll_range_10,PRUNED_COLLINEAR,Redundant with manifold_pressure_bar_roll_std_10 (r=0.9887),manifold_pressure_bar_roll_std_10,0.9887,0
+liu_ice,manifold_pressure_bar_roll_cv_10,PRUNED_COLLINEAR,Redundant with map_stability_cv_10 (r=1.0),map_stability_cv_10,1.0,0
+engine_fault_db,Fault,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+engine_fault_db,MAP,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,TPS,PRUNED_COLLINEAR,Redundant with MAP (r=0.9865),MAP,0.9865,0
+engine_fault_db,Force,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,Power,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,RPM,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,Consumption L/H,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+engine_fault_db,Consumption L/100KM,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+engine_fault_db,Speed,PRUNED_COLLINEAR,Redundant with RPM (r=0.9886),RPM,0.9886,0
+engine_fault_db,CO,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,HC,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,CO2,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,O2,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,Lambda,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+engine_fault_db,AFR,PRUNED_COLLINEAR,Redundant with Lambda (r=1.0),Lambda,1.0,0
+engine_fault_db,tps_pct,PRUNED_COLLINEAR,Redundant with MAP (r=0.9865),MAP,0.9865,0
+engine_fault_db,manifold_pressure_bar,PRUNED_COLLINEAR,Redundant with MAP (r=1.0),MAP,1.0,0
+engine_fault_db,engine_rpm,PRUNED_COLLINEAR,Redundant with RPM (r=1.0),RPM,1.0,0
+engine_fault_db,engine_power_hp,PRUNED_COLLINEAR,Redundant with Power (r=1.0),Power,1.0,0
+engine_fault_db,engine_force_n,PRUNED_COLLINEAR,Redundant with Force (r=1.0),Force,1.0,0
+engine_fault_db,raw_fault_code,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+engine_fault_db,raw_label,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+engine_fault_db,fault_category,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+engine_fault_db,is_anomaly,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+engine_fault_db,engine_rpm_outlier_flag,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+engine_fault_db,split_partition,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+engine_fault_db,engine_speed_rpm,PRUNED_COLLINEAR,Redundant with RPM (r=1.0),RPM,1.0,0
+engine_fault_db,throttle_pct,PRUNED_COLLINEAR,Redundant with MAP (r=0.9865),MAP,0.9865,0
+engine_fault_db,brake_power_kw,PRUNED_COLLINEAR,Redundant with Power (r=1.0),Power,1.0,0
+engine_fault_db,fuel_flow_lph,PRUNED_COLLINEAR,Redundant with Consumption L/H (r=1.0),Consumption L/H,1.0,0
+engine_fault_db,lambda_ratio,PRUNED_COLLINEAR,Redundant with Lambda (r=1.0),Lambda,1.0,0
+engine_fault_db,rpm_stability_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,rpm_hunting_range_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,rotational_accel_rad_s2,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,map_stability_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,fuel_flow_stability_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,fuel_flow_diff_1,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,fuel_per_krpm,PRUNED_COLLINEAR,Redundant with Consumption L/100KM (r=0.9801),Consumption L/100KM,0.9801,0
+engine_fault_db,fuel_flow_to_power_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,operating_regime,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+engine_fault_db,is_transient_operating_condition,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,fuel_flow_lph_regime_expected,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+engine_fault_db,fuel_flow_lph_cond_residual,PRUNED_COLLINEAR,Redundant with Consumption L/H (r=1.0),Consumption L/H,1.0,0
+engine_fault_db,map_to_throttle_ratio,PRUNED_COLLINEAR,Redundant with MAP (r=1.0),MAP,1.0,0
+engine_fault_db,fuel_to_map_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,is_reference_model_compatible,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+engine_fault_db,rpm_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+engine_fault_db,map_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+engine_fault_db,fuel_flow_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+engine_fault_db,oil_pressure_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+engine_fault_db,engine_speed_rpm_roll_mean_10,PRUNED_COLLINEAR,Redundant with RPM (r=0.9928),RPM,0.9928,0
+engine_fault_db,engine_speed_rpm_roll_std_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,engine_speed_rpm_roll_range_10,PRUNED_COLLINEAR,Redundant with rpm_hunting_range_10 (r=1.0),rpm_hunting_range_10,1.0,0
+engine_fault_db,engine_speed_rpm_roll_cv_10,PRUNED_COLLINEAR,Redundant with rpm_stability_cv_10 (r=1.0),rpm_stability_cv_10,1.0,0
+engine_fault_db,manifold_pressure_bar_roll_mean_10,PRUNED_COLLINEAR,Redundant with MAP (r=0.9952),MAP,0.9952,0
+engine_fault_db,manifold_pressure_bar_roll_std_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,manifold_pressure_bar_roll_range_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+engine_fault_db,manifold_pressure_bar_roll_cv_10,PRUNED_COLLINEAR,Redundant with map_stability_cv_10 (r=1.0),map_stability_cv_10,1.0,0
+marine_engine,Time,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Engine Speed,PRUNED_COLLINEAR,Redundant with Time (r=0.982),Time,0.982,0
+marine_engine,Max. In-Cylinder Press. No.1,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+marine_engine,Min. In-Cylinder Press. No.1,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,Max. In-Cylinder Press. No.2,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+marine_engine,Min. In-Cylinder Press. No.2,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,Max. In-Cylinder Press. No.3,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+marine_engine,Min. In-Cylinder Press. No.3,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,Compressor Filter Loss,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+marine_engine,Charge Air Press.,PRUNED_COLLINEAR,Redundant with Compressor Filter Loss (r=0.9913),Compressor Filter Loss,0.9913,0
+marine_engine,Water Brake Weight,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+marine_engine,Fuel Flow,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,No.1 Exh.Gas Temp.,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+marine_engine,No.2 Exh.Gas Temp.,PRUNED_COLLINEAR,Redundant with Water Brake Weight (r=0.9887),Water Brake Weight,0.9887,0
+marine_engine,No.3 Exh.Gas Temp.,PRUNED_COLLINEAR,Redundant with Water Brake Weight (r=0.9916),Water Brake Weight,0.9916,0
+marine_engine,Exh.Gas Temp. Turbine In,PRUNED_COLLINEAR,Redundant with Water Brake Weight (r=0.9827),Water Brake Weight,0.9827,0
+marine_engine,Exh.Gas Temp. Turbine Out,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Cooling Water Temp. Engine In,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Cooling Water Temp. Engine Out I,PRUNED_COLLINEAR,Redundant with Cooling Water Temp. Engine In (r=0.9968),Cooling Water Temp. Engine In,0.9968,0
+marine_engine,Cooling Water Temp. Engine Out II,PRUNED_COLLINEAR,Redundant with Cooling Water Temp. Engine In (r=0.9923),Cooling Water Temp. Engine In,0.9923,0
+marine_engine,Cooling Water Temp. Engine Out III,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,LO Temp. Engine In,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,LO Temp. Engine Out,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,LO Cooling Water Temp. In,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,LO Cooling Water Temp. Out,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Charge Air IC Air Temp. In,PRUNED_COLLINEAR,Redundant with Charge Air Press. (r=0.9845),Charge Air Press.,0.9845,0
+marine_engine,Charge Air IC Air Temp. Out,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Charge Air IC Cooling Water Temp. In,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Charge Air IC Cooling Water Temp. Out,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Fuel Temp.,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,LO Temp. TCH In,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,LO Temp. TCH Out,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Fuel Oil Temp. Flow meter In,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Engine room Temp.,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,LO Circulating Pump Press.,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Fuel transfer pump Press.,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Fresh Cooling Water Press.,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Sea Cooling Water Press.,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,TCH LO pump Press.,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Fuel Injector Cooling Oil Press.,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Engine Cooling water flow,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,LO Cooling water flow,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Charge Air IC Cooling water flow,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,TCH LO Cooling water flow,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Total Input Energy,PRUNED_COLLINEAR,Redundant with Fuel Flow (r=1.0),Fuel Flow,1.0,0
+marine_engine,Indicated Work No.1,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Indicated Work No.2,PRUNED_COLLINEAR,Redundant with Water Brake Weight (r=0.9906),Water Brake Weight,0.9906,0
+marine_engine,Indicated Work No.3,PRUNED_COLLINEAR,Redundant with Water Brake Weight (r=0.9877),Water Brake Weight,0.9877,0
+marine_engine,Total Indicated work,PRUNED_COLLINEAR,Redundant with Water Brake Weight (r=0.9929),Water Brake Weight,0.9929,0
+marine_engine,Effective Work No.1,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+marine_engine,Effective Work No.2,PRUNED_COLLINEAR,Redundant with Charge Air Press. (r=0.9908),Charge Air Press.,0.9908,0
+marine_engine,Effective Work No.3,PRUNED_COLLINEAR,Redundant with Charge Air Press. (r=0.9884),Charge Air Press.,0.9884,0
+marine_engine,Total Effective Work,PRUNED_COLLINEAR,Redundant with Charge Air Press. (r=0.9919),Charge Air Press.,0.9919,0
+marine_engine,Shaft Torque,PRUNED_COLLINEAR,Redundant with Water Brake Weight (r=1.0),Water Brake Weight,1.0,0
+marine_engine,Shaft Power,PRUNED_COLLINEAR,Redundant with Effective Work No.1 (r=0.9832),Effective Work No.1,0.9832,0
+marine_engine,Mechanical Loss,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Loss with cooling water,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Loss with LO,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Loss in Charge Air IC,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Loss with TCH LO,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,Total Heat Loss in Heat Exchangers,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Exh.Gas Vol. Flow (From Engine Speed),METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+marine_engine,Exh. Gas Mass Flow,PRUNED_COLLINEAR,Redundant with Exh.Gas Vol. Flow (From Engine Speed) (r=1.0),Exh.Gas Vol. Flow (From Engine Speed),1.0,0
+marine_engine,Exh.Gas Total Power,PRUNED_COLLINEAR,Redundant with Charge Air Press. (r=0.9969),Charge Air Press.,0.9969,0
+marine_engine,TCH Power,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Exh.Gas Power,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Other Loss,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,Mechanical Efficiency,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Indicated Efficiency,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,Effective Efficiency,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,scenario_file,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+marine_engine,is_anomaly,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,fault_category,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+marine_engine,Time_abs,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,Time_rel,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,Anomaly State,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,Turbine Back Pressure,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,cyl_1_pmax_bar,PRUNED_COLLINEAR,Redundant with Max. In-Cylinder Press. No.1 (r=1.0),Max. In-Cylinder Press. No.1,1.0,0
+marine_engine,cyl_2_pmax_bar,PRUNED_COLLINEAR,Redundant with Max. In-Cylinder Press. No.2 (r=1.0),Max. In-Cylinder Press. No.2,1.0,0
+marine_engine,cyl_3_pmax_bar,PRUNED_COLLINEAR,Redundant with Max. In-Cylinder Press. No.3 (r=1.0),Max. In-Cylinder Press. No.3,1.0,0
+marine_engine,engine_rpm,PRUNED_COLLINEAR,Redundant with Time (r=0.982),Time,0.982,0
+marine_engine,cyl_1_pmax_bar_outlier_flag,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,engine_rpm_outlier_flag,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,split_partition,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+marine_engine,engine_speed_rpm,PRUNED_COLLINEAR,Redundant with Time (r=0.982),Time,0.982,0
+marine_engine,manifold_pressure_bar,PRUNED_COLLINEAR,Redundant with Charge Air Press. (r=1.0),Charge Air Press.,1.0,0
+marine_engine,fuel_flow_lph,PRUNED_COLLINEAR,Redundant with Fuel Flow (r=1.0),Fuel Flow,1.0,0
+marine_engine,egt_1_c,PRUNED_COLLINEAR,Redundant with No.1 Exh.Gas Temp. (r=1.0),No.1 Exh.Gas Temp.,1.0,0
+marine_engine,egt_2_c,PRUNED_COLLINEAR,Redundant with egt_1_c (r=0.9873),egt_1_c,0.9873,0
+marine_engine,egt_3_c,PRUNED_COLLINEAR,Redundant with egt_1_c (r=0.9842),egt_1_c,0.9842,0
+marine_engine,egt_spread_c,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,egt_1_c_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,egt_2_c_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,egt_3_c_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,No.1 Exh.Gas Temp._dev_from_mean,PRUNED_COLLINEAR,Redundant with egt_1_c_dev_from_mean (r=1.0),egt_1_c_dev_from_mean,1.0,0
+marine_engine,No.2 Exh.Gas Temp._dev_from_mean,PRUNED_COLLINEAR,Redundant with egt_2_c_dev_from_mean (r=1.0),egt_2_c_dev_from_mean,1.0,0
+marine_engine,No.3 Exh.Gas Temp._dev_from_mean,PRUNED_COLLINEAR,Redundant with egt_3_c_dev_from_mean (r=1.0),egt_3_c_dev_from_mean,1.0,0
+marine_engine,rpm_stability_cv_10,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,rpm_hunting_range_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,rotational_accel_rad_s2,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,map_stability_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,fuel_flow_stability_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,fuel_flow_diff_1,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,fuel_per_krpm,PRUNED_COLLINEAR,Redundant with Fuel Flow (r=1.0),Fuel Flow,1.0,0
+marine_engine,operating_regime,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+marine_engine,is_transient_operating_condition,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,fuel_flow_lph_regime_expected,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,fuel_flow_lph_cond_residual,PRUNED_COLLINEAR,Redundant with Fuel Flow (r=1.0),Fuel Flow,1.0,0
+marine_engine,fuel_to_map_ratio,PRUNED_COLLINEAR,Redundant with Fuel Flow (r=1.0),Fuel Flow,1.0,0
+marine_engine,egt_1_c_balance_ratio,PRUNED_COLLINEAR,Redundant with egt_1_c_dev_from_mean (r=0.9831),egt_1_c_dev_from_mean,0.9831,0
+marine_engine,egt_2_c_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,egt_3_c_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,is_reference_model_compatible,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,rpm_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,map_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,fuel_flow_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,oil_pressure_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,engine_speed_rpm_roll_mean_10,PRUNED_COLLINEAR,Redundant with Time (r=0.9823),Time,0.9823,0
+marine_engine,engine_speed_rpm_roll_std_10,PRUNED_COLLINEAR,Redundant with rpm_hunting_range_10 (r=0.9891),rpm_hunting_range_10,0.9891,0
+marine_engine,engine_speed_rpm_roll_range_10,PRUNED_COLLINEAR,Redundant with rpm_hunting_range_10 (r=1.0),rpm_hunting_range_10,1.0,0
+marine_engine,engine_speed_rpm_roll_cv_10,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,manifold_pressure_bar_roll_mean_10,PRUNED_COLLINEAR,Redundant with Compressor Filter Loss (r=0.9913),Compressor Filter Loss,0.9913,0
+marine_engine,manifold_pressure_bar_roll_std_10,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+marine_engine,manifold_pressure_bar_roll_range_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+marine_engine,manifold_pressure_bar_roll_cv_10,PRUNED_COLLINEAR,Redundant with map_stability_cv_10 (r=0.9925),map_stability_cv_10,0.9925,0
+ngafid_fleet,volt1,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,volt2,PRUNED_COLLINEAR,Redundant with volt1 (r=0.9925),volt1,0.9925,0
+ngafid_fleet,amp1,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,amp2,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,FQtyL,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,FQtyR,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 FFlow,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 OilT,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 OilP,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 RPM,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 CHT1,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 CHT2,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 CHT3,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 CHT4,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 EGT1,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 EGT2,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 EGT3,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 EGT4,PRUNED_COLLINEAR,Redundant with E1 EGT1 (r=0.9852),E1 EGT1,0.9852,0
+ngafid_fleet,OAT,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,IAS,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,VSpd,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,NormAc,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,AltMSL,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,timestep,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,cluster,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+ngafid_fleet,flight_id,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+ngafid_fleet,cht_1_c,PRUNED_COLLINEAR,Redundant with E1 CHT1 (r=1.0),E1 CHT1,1.0,0
+ngafid_fleet,egt_1_c,PRUNED_COLLINEAR,Redundant with E1 EGT1 (r=1.0),E1 EGT1,1.0,0
+ngafid_fleet,cht_2_c,PRUNED_COLLINEAR,Redundant with E1 CHT2 (r=1.0),E1 CHT2,1.0,0
+ngafid_fleet,egt_2_c,PRUNED_COLLINEAR,Redundant with E1 EGT2 (r=1.0),E1 EGT2,1.0,0
+ngafid_fleet,cht_3_c,PRUNED_COLLINEAR,Redundant with E1 CHT3 (r=1.0),E1 CHT3,1.0,0
+ngafid_fleet,egt_3_c,PRUNED_COLLINEAR,Redundant with E1 EGT3 (r=1.0),E1 EGT3,1.0,0
+ngafid_fleet,cht_4_c,PRUNED_COLLINEAR,Redundant with E1 CHT4 (r=1.0),E1 CHT4,1.0,0
+ngafid_fleet,egt_4_c,PRUNED_COLLINEAR,Redundant with E1 EGT1 (r=0.9852),E1 EGT1,0.9852,0
+ngafid_fleet,oil_pressure_bar,PRUNED_COLLINEAR,Redundant with E1 OilP (r=1.0),E1 OilP,1.0,0
+ngafid_fleet,oil_temperature_c,PRUNED_COLLINEAR,Redundant with E1 OilT (r=1.0),E1 OilT,1.0,0
+ngafid_fleet,fuel_flow_lph,PRUNED_COLLINEAR,Redundant with E1 FFlow (r=1.0),E1 FFlow,1.0,0
+ngafid_fleet,engine_rpm,PRUNED_COLLINEAR,Redundant with E1 RPM (r=1.0),E1 RPM,1.0,0
+ngafid_fleet,engine_rpm_isna,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+ngafid_fleet,cht_1_c_isna,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+ngafid_fleet,oil_pressure_bar_isna,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+ngafid_fleet,oil_temperature_c_isna,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+ngafid_fleet,engine_rpm_outlier_flag,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+ngafid_fleet,cht_1_c_outlier_flag,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+ngafid_fleet,oil_pressure_bar_outlier_flag,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+ngafid_fleet,oil_pressure_bar_filtered,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,load_regime,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+ngafid_fleet,flight_phase,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+ngafid_fleet,is_anomaly,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+ngafid_fleet,fault_category,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+ngafid_fleet,split_partition,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+ngafid_fleet,engine_speed_rpm,PRUNED_COLLINEAR,Redundant with E1 RPM (r=1.0),E1 RPM,1.0,0
+ngafid_fleet,altitude_m,PRUNED_COLLINEAR,Redundant with AltMSL (r=1.0),AltMSL,1.0,0
+ngafid_fleet,indicated_airspeed_mps,PRUNED_COLLINEAR,Redundant with IAS (r=1.0),IAS,1.0,0
+ngafid_fleet,ambient_temperature_c,PRUNED_COLLINEAR,Redundant with OAT (r=1.0),OAT,1.0,0
+ngafid_fleet,cht_spread_c,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 CHT1_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 CHT2_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 CHT3_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 CHT4_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,cht_1_c_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,cht_2_c_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,cht_3_c_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,cht_4_c_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,egt_spread_c,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 EGT1_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 EGT2_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 EGT3_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 EGT4_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,egt_1_c_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,egt_2_c_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,egt_3_c_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,egt_4_c_dev_from_mean,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,egt_to_cht_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,rpm_stability_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,rpm_hunting_range_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,rotational_accel_rad_s2,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,vibration_rms_10,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+ngafid_fleet,oil_pressure_stability_cv_10,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+ngafid_fleet,oil_pressure_to_rpm_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,fuel_flow_stability_cv_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,fuel_flow_diff_1,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,fuel_per_krpm,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,operating_regime,METADATA_PASS_THROUGH,Non-numeric identifier or label column,,0.0,0
+ngafid_fleet,is_transient_operating_condition,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,cht_avg_c_regime_expected,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,cht_avg_c_cond_residual,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,egt_avg_c_regime_expected,PRUNED_COLLINEAR,Redundant with cht_avg_c_regime_expected (r=0.9908),cht_avg_c_regime_expected,0.9908,0
+ngafid_fleet,egt_avg_c_cond_residual,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,oil_temperature_c_regime_expected,PRUNED_COLLINEAR,Redundant with cht_avg_c_regime_expected (r=0.9917),cht_avg_c_regime_expected,0.9917,0
+ngafid_fleet,oil_temperature_c_cond_residual,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,oil_pressure_bar_regime_expected,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,oil_pressure_bar_cond_residual,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,fuel_flow_lph_regime_expected,PRUNED_COLLINEAR,Redundant with cht_avg_c_regime_expected (r=0.999),cht_avg_c_regime_expected,0.999,0
+ngafid_fleet,fuel_flow_lph_cond_residual,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,vibration_to_krpm_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 EGT1_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 EGT2_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 EGT3_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 EGT4_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,egt_1_c_balance_ratio,PRUNED_COLLINEAR,Redundant with E1 EGT1_balance_ratio (r=0.9893),E1 EGT1_balance_ratio,0.9893,0
+ngafid_fleet,egt_2_c_balance_ratio,PRUNED_COLLINEAR,Redundant with E1 EGT2_balance_ratio (r=0.9944),E1 EGT2_balance_ratio,0.9944,0
+ngafid_fleet,egt_3_c_balance_ratio,PRUNED_COLLINEAR,Redundant with E1 EGT3_balance_ratio (r=0.9833),E1 EGT3_balance_ratio,0.9833,0
+ngafid_fleet,egt_4_c_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 CHT1_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 CHT2_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 CHT3_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,E1 CHT4_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,cht_1_c_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,cht_2_c_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,cht_3_c_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,cht_4_c_balance_ratio,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,NormAc_rms,PRUNED_COLLINEAR,Redundant with vibration_rms_10 (r=1.0),vibration_rms_10,1.0,0
+ngafid_fleet,NormAc_peak,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,NormAc_crest_factor,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,NormAc_shape_factor,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,NormAc_impulse_factor,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,NormAc_kurtosis,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,is_reference_model_compatible,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+ngafid_fleet,rpm_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+ngafid_fleet,map_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+ngafid_fleet,fuel_flow_model_residual,REJECTED_LOW_VARIANCE,Sample variance below 1e-5 threshold,,0.0,0
+ngafid_fleet,oil_pressure_model_residual,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,oil_pressure_model_res_abs,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,engine_speed_rpm_roll_mean_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,engine_speed_rpm_roll_std_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,engine_speed_rpm_roll_range_10,PRUNED_COLLINEAR,Redundant with rpm_hunting_range_10 (r=1.0),rpm_hunting_range_10,1.0,0
+ngafid_fleet,engine_speed_rpm_roll_cv_10,PRUNED_COLLINEAR,Redundant with rpm_stability_cv_10 (r=0.9942),rpm_stability_cv_10,0.9942,0
+ngafid_fleet,oil_pressure_bar_roll_mean_10,PRUNED_COLLINEAR,Redundant with oil_pressure_bar_filtered (r=0.9857),oil_pressure_bar_filtered,0.9857,0
+ngafid_fleet,oil_pressure_bar_roll_std_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,oil_pressure_bar_roll_range_10,SELECTED_CANDIDATE,Passed variance and non-redundancy screening,,0.0,1
+ngafid_fleet,oil_pressure_bar_roll_cv_10,PRUNED_COLLINEAR,Redundant with oil_pressure_stability_cv_10 (r=1.0),oil_pressure_stability_cv_10,1.0,0

@@ -1,0 +1,28 @@
+{
+  "experiment_id": "EXP_RUL_CMAPSS_PROXY_1794856238",
+  "timestamp_utc": "2026-11-16 19:10:38 UTC",
+  "task_name": "RUL_PROGNOSTICS",
+  "dataset_id": "nasa_cmapss",
+  "source_domain": "TURBOFAN_PROXY",
+  "algorithm": "HistGradientBoostingRegressor",
+  "feature_count": 33,
+  "training_sample_count": 16511,
+  "validation_sample_count": 0,
+  "test_sample_count": 4120,
+  "random_seed": 42,
+  "hyperparameters": {
+    "max_iter": 80,
+    "rul_cap": 125.0
+  },
+  "metrics": {
+    "mae": 12.2784,
+    "rmse": 17.4843
+  },
+  "primary_metric_name": "rmse",
+  "primary_metric_val": 17.4842884311025,
+  "training_duration_s": 0.31899285316467285,
+  "artifact_path": "artifacts/models/validated/SPECTAR_RUL_GBM_REGRESSOR_V1.0.joblib",
+  "artifact_checksum": "b3cf2941aceee82915a55e806d391062faea64f8dc6aa41ff153cbfb8882278f",
+  "split_strategy": "GroupKFold_By_Unit",
+  "status": "SUCCESS"
+}

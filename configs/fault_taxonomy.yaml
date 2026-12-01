@@ -1,0 +1,189 @@
+# PROJECT SPECTAR - Phase 9 Verified Fault Taxonomy
+# Authoritative specification of aero-piston failure modes, subsystem assignments,
+# physical signatures, verification status, and cross-domain compatibility boundaries.
+
+version: "1.0.0"
+target_powerplant: "Austro Engine E4P / AE330"
+certification_basis: "EASA TCDS E.200 Issue 12"
+
+fault_categories:
+  - id: "THERMAL_SYSTEM"
+    name: "Thermal & Cooling System Degradation"
+    subsystem: "COOLING"
+    description: "Failure modes affecting liquid coolant circulation, radiator heat rejection, and cylinder head thermal management."
+    fault_modes:
+      - code: "FAULT_RAD_FOULING"
+        name: "Radiator Heat Exchanger Fouling / Airflow Blockage"
+        severity: "WARNING"
+        criticality_level: 3
+        verification_status: "VERIFIED_AERO_PISTON"
+        physical_signature:
+          primary_indicators: ["coolant_temperature_c", "oil_temperature_c"]
+          residual_pattern:
+            coolant_temperature_c: "POSITIVE_DRIFT"
+            cylinder_head_temperature_c: "MODERATE_POSITIVE"
+          cross_sensor_gradient: "Oil-to-coolant temperature divergence narrows"
+        recommended_action: "Increase airspeed to enhance ram-air cooling; reduce climb angle; monitor coolant margin."
+
+      - code: "FAULT_COOLANT_LEAK"
+        name: "Coolant Fluid Loss / Pressure Boundary Breach"
+        severity: "CRITICAL"
+        criticality_level: 5
+        verification_status: "VERIFIED_AERO_PISTON"
+        physical_signature:
+          primary_indicators: ["coolant_temperature_c", "cylinder_head_temperature_c"]
+          residual_pattern:
+            coolant_temperature_c: "RAPID_POSITIVE_SPIKE_FOLLOWED_BY_ERRATIC"
+            cylinder_head_temperature_c: "RAPID_POSITIVE_RUNAWAY"
+        recommended_action: "Execute immediate precautionary descent; throttle to minimum continuous; prepare forced landing."
+
+  - id: "LUBRICATION_SYSTEM"
+    name: "Lubrication & Hydraulic Pressure System"
+    subsystem: "LUBRICATION"
+    description: "Failure modes in engine oil delivery, pressure relief valve, scavenge/feed pump, and hydrodynamic film maintenance."
+    fault_modes:
+      - code: "FAULT_OIL_PRESS_LOSS"
+        name: "Oil Delivery Pressure Loss / Relief Valve Bypass"
+        severity: "EMERGENCY"
+        criticality_level: 5
+        verification_status: "VERIFIED_AERO_PISTON"
+        physical_signature:
+          primary_indicators: ["oil_pressure_bar", "oil_temperature_c", "engine_speed_rpm"]
+          residual_pattern:
+            oil_pressure_bar: "SEVERE_NEGATIVE"
+            oil_temperature_c: "SECONDARY_POSITIVE_CREEP"
+          delivery_index_threshold: 2.0  # bar per 1000 RPM
+        recommended_action: "Reduce engine power immediately to minimum flight power; execute emergency landing checklist."
+
+      - code: "FAULT_OIL_OVERHEAT"
+        name: "Oil Cooler Restriction / Thermal Breakdown"
+        severity: "WARNING"
+        criticality_level: 4
+        verification_status: "VERIFIED_AERO_PISTON"
+        physical_signature:
+          primary_indicators: ["oil_temperature_c", "oil_pressure_bar"]
+          residual_pattern:
+            oil_temperature_c: "POSITIVE_EXCEEDANCE"
+            oil_pressure_bar: "VISCOSITY_INDUCED_DEPRESSION"
+        recommended_action: "Limit engine torque; verify oil cooler duct flap position; divert to alternate airfield."
+
+  - id: "INDUCTION_AIR_SYSTEM"
+    name: "Turbocharger & Induction Air System"
+    subsystem: "INDUCTION"
+    description: "Failures in air filtration, compressor efficiency, intercooler ducting, wastegate actuation, and manifold sealing."
+    fault_modes:
+      - code: "FAULT_INTAKE_RESTRICTION"
+        name: "Intake Air Filter Clogging / Duct Debris Restriction"
+        severity: "CAUTION"
+        criticality_level: 3
+        verification_status: "VERIFIED_AERO_PISTON"
+        physical_signature:
+          primary_indicators: ["manifold_pressure_bar", "air_mass_flow_kg_s", "turbo_spool_ratio"]
+          residual_pattern:
+            manifold_pressure_bar: "NEGATIVE_DEFICIT"
+            turbo_spool_ratio: "COMPENSATORY_POSITIVE"
+        recommended_action: "Switch to alternate air door; verify manifold pressure response; adjust mission altitude profile."
+
+      - code: "FAULT_TURBO_WASTEGATE"
+        name: "Wastegate Actuator Stiction / Boost Control Fault"
+        severity: "WARNING"
+        criticality_level: 4
+        verification_status: "VERIFIED_AERO_PISTON"
+        physical_signature:
+          primary_indicators: ["manifold_pressure_bar", "exhaust_gas_temperature_c"]
+          residual_pattern:
+            manifold_pressure_bar: "OVERBOOST_OR_UNDERBOOST"
+        recommended_action: "Throttle back to prevent overboost trip; cycle throttle gently; land at destination."
+
+  - id: "FUEL_INJECTION_SYSTEM"
+    name: "Common-Rail Direct Injection System"
+    subsystem: "FUEL"
+    description: "Fuel high-pressure pump degradation, injector nozzle deposit coking, solenoid timing error, and fuel delivery imbalance."
+    fault_modes:
+      - code: "FAULT_INJECTOR_COKING"
+        name: "Cylinder Fuel Injector Nozzle Deposit Coking"
+        severity: "WARNING"
+        criticality_level: 3
+        verification_status: "VERIFIED_AERO_PISTON"
+        physical_signature:
+          primary_indicators: ["fuel_flow_lph", "exhaust_gas_temperature_c", "cylinder_head_temperature_c"]
+          residual_pattern:
+            fuel_flow_lph: "ERRATIC_OR_ELEVATED_FOR_POWER"
+            exhaust_gas_temperature_c: "CYLINDER_TO_CYLINDER_DISPERSION"
+        recommended_action: "Avoid aggressive thermal cycles; maintain continuous cruise rating; schedule injector overhaul."
+
+      - code: "FAULT_FUEL_PRESSURE_DROP"
+        name: "High-Pressure Rail Pump Degradation / Fuel Filter Restriction"
+        severity: "CRITICAL"
+        criticality_level: 5
+        verification_status: "VERIFIED_AERO_PISTON"
+        physical_signature:
+          primary_indicators: ["fuel_flow_lph", "engine_speed_rpm"]
+          residual_pattern:
+            fuel_flow_lph: "FLOW_STARVATION_DEFICIT"
+            engine_speed_rpm: "UNCOMMANDED_POWER_LOSS"
+        recommended_action: "Select electric auxiliary fuel pump ON; declare pan-pan / emergency; divert immediately."
+
+  - id: "MECHANICAL_STRUCTURAL_SYSTEM"
+    name: "Cranktrain, Valvetrain & Propeller Governor"
+    subsystem: "MECHANICAL"
+    description: "Mechanical assembly integrity, vibration dynamics, constant-speed governor stiction, and bearing wear."
+    fault_modes:
+      - code: "FAULT_HIGH_VIBRATION"
+        name: "Excessive Rotational / Combustion Vibration Spike"
+        severity: "WARNING"
+        criticality_level: 4
+        verification_status: "VERIFIED_AERO_PISTON"
+        physical_signature:
+          primary_indicators: ["engine_speed_rpm", "indicated_torque_nm"]
+          residual_pattern:
+            engine_speed_rpm: "HIGH_RPM_COEFFICIENT_OF_VARIATION"
+        recommended_action: "Inspect for prop blade balance or mount deterioration; avoid specific harmonic RPM ranges."
+
+      - code: "FAULT_GOVERNOR_HUNTING"
+        name: "Propeller Governor Hydraulic Hunting / Stiction"
+        severity: "CAUTION"
+        criticality_level: 2
+        verification_status: "VERIFIED_AERO_PISTON"
+        physical_signature:
+          primary_indicators: ["engine_speed_rpm", "manifold_pressure_bar"]
+          residual_pattern:
+            engine_speed_rpm: "PERIODIC_OSCILLATION_1_TO_3_HZ"
+        recommended_action: "Exercise propeller control lever smoothly; adjust cruise RPM setpoint outside deadband."
+
+      - code: "FAULT_CYLINDER_MISFIRE"
+        name: "Partial or Total Single-Cylinder Combustion Misfire"
+        severity: "CRITICAL"
+        criticality_level: 5
+        verification_status: "VERIFIED_AERO_PISTON"
+        physical_signature:
+          primary_indicators: ["indicated_torque_nm", "exhaust_gas_temperature_c", "engine_speed_rpm"]
+          residual_pattern:
+            indicated_torque_nm: "PULSE_DEFICIT_25_PERCENT"
+            exhaust_gas_temperature_c: "RAPID_PLUNGE"
+        recommended_action: "Check FADEC channel status; reduce load; plan nearest suitable precautionary landing."
+
+  - id: "INSTRUMENTATION_SENSOR_SYSTEM"
+    name: "Transducer & Telemetry Channel Integrity"
+    subsystem: "INSTRUMENTATION"
+    description: "Sensor electrical faults, wiring harness intermittent contacts, calibration drifts, and telemetry dropouts."
+    fault_modes:
+      - code: "FAULT_SENSOR_DRIFT"
+        name: "Transducer Calibration Bias / Calibration Drift"
+        severity: "ADVISORY"
+        criticality_level: 2
+        verification_status: "VERIFIED_AERO_PISTON"
+        physical_signature:
+          primary_indicators: ["sensor_residual"]
+          isolation_property: "Single channel residual without multi-state thermodynamic or acoustic coupling"
+        recommended_action: "Flag sensor for post-flight recalibration; degrade confidence weighting in fusion engine."
+
+      - code: "FAULT_SENSOR_DROPOUT_OR_STUCK"
+        name: "Sensor Signal Loss, Open Circuit, or Frozen Value"
+        severity: "CAUTION"
+        criticality_level: 3
+        verification_status: "VERIFIED_AERO_PISTON"
+        physical_signature:
+          primary_indicators: ["variance", "stuck_count", "out_of_bounds"]
+          isolation_property: "Sensor quality gating flags channel as INVALID; zero variance or physical bounds violation"
+        recommended_action: "Quarantine channel; failover to analytical observer estimate from digital twin."

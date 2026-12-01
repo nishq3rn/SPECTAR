@@ -1,0 +1,19 @@
+{
+  "scenario_id": "SCENARIO_06_RADIATOR_FOULING",
+  "scenario_name": "Cooling Radiator Aerodynamic Blockage",
+  "description": "60% aerodynamic blockage of radiator cowl at t=50s leading to coolant temperature runaway towards redline.",
+  "duration_sec": 180.0,
+  "time_step_sec": 0.1,
+  "delta_t_isa_k": 0.0,
+  "has_fault": true,
+  "faults": [
+    {
+      "fault_id": "RADIATOR_FOULING",
+      "fault_type": "PHYSICAL_ENGINE_FAULT",
+      "target_component": "radiator",
+      "onset_time_sec": 50.0,
+      "progression_type": "LINEAR_RAMP",
+      "target_severity": 1.0
+    }
+  ]
+}

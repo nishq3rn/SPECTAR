@@ -1,0 +1,78 @@
+# PROJECT SPECTAR - Phase 8 Standard Telemetry Message Schema
+# Canonical schema governing ingestion, transport, validation, and storage across all telemetry modes.
+schema_version: "1.0.0"
+
+header:
+  required_fields:
+    - name: "message_id"
+      type: "string"
+      description: "Globally unique identifier for telemetry packet (UUIDv4 or prefixed counter)"
+    - name: "source_id"
+      type: "string"
+      description: "Identifier of origin (e.g. DATASET_EDGE_01, SIM_RUNNER_01, SENS_GW_01)"
+    - name: "source_mode"
+      type: "string"
+      allowed_values: ["recorded", "simulated", "live"]
+      description: "Data provenance modality. Must never be lost or altered."
+    - name: "timestamp"
+      type: "float"
+      description: "Epoch timestamp (seconds since Unix epoch UTC) of sensor measurement"
+  optional_fields:
+    - name: "engine_id"
+      type: "string"
+      default: "AE330_SN_001"
+      description: "Airframe engine serial identifier"
+    - name: "recording_id"
+      type: "string"
+      default: null
+      description: "Identifier of source recording file or test bench session"
+    - name: "sequence_number"
+      type: "integer"
+      default: null
+      description: "Monotonically increasing transmission packet sequence number"
+    - name: "ingestion_timestamp"
+      type: "float"
+      default: null
+      description: "Local wall-clock epoch timestamp recorded when gateway receives packet"
+
+payload:
+  type: "object"
+  description: "Key-value dictionary mapping canonical or aliased sensor channels to numeric values or raw strings"
+  mandatory_channels:
+    - "engine_speed_rpm"
+    - "throttle_pct"
+  optional_channels:
+    - "manifold_pressure_bar"
+    - "fuel_flow_lph"
+    - "coolant_temperature_c"
+    - "oil_temperature_c"
+    - "cylinder_head_temperature_c"
+    - "exhaust_gas_temperature_c"
+    - "oil_pressure_bar"
+    - "ambient_pressure_bar"
+    - "ambient_temperature_c"
+    - "indicated_airspeed_mps"
+
+units:
+  type: "object"
+  description: "Explicit mapping of payload channels to engineering units (prevents ambiguous conversions)"
+  defaults:
+    engine_speed_rpm: "rpm"
+    manifold_pressure_bar: "bar"
+    fuel_flow_lph: "lph"
+    coolant_temperature_c: "celsius"
+    oil_temperature_c: "celsius"
+    cylinder_head_temperature_c: "celsius"
+    exhaust_gas_temperature_c: "celsius"
+    oil_pressure_bar: "bar"
+    throttle_pct: "pct"
+    ambient_pressure_bar: "bar"
+    ambient_temperature_c: "celsius"
+    indicated_airspeed_mps: "mps"
+
+validation_rules:
+  max_packet_size_bytes: 65536 # 64 KB
+  max_allowed_time_reversal_s: 0.050 # 50 ms allowed jitter
+  max_allowed_time_gap_s: 300.0 # 5 minutes maximum gap without explicit session restart
+  disallow_nan: true
+  disallow_inf: true

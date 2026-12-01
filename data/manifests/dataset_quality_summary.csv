@@ -1,0 +1,9 @@
+dataset_id,total_files_audited,sample_rows_audited,overall_missing_pct,sampling_rate_hz,is_timestamp_monotonic,unpopulated_columns_count,data_quality_tier
+ngafid_fleet,402,50000,0.04,1.0,False,0,HIGH
+liu_ice,60,36032,0.0,19.999,True,0,EXCELLENT
+engine_fault_db,3,55999,0.0,0.0,False,0,EXCELLENT
+marine_engine,22,25304,0.0,1.0,True,0,EXCELLENT
+alfa_uav,100,317,0.0,0.0,True,0,HIGH
+3500_default,4,1000,0.0,0.0,False,0,HIGH
+nasa_cmapss,29,20631,0.0,1.0,True,0,EXCELLENT
+root_engine_dataset,7,9060,0.0,1.0,True,0,EXCELLENT

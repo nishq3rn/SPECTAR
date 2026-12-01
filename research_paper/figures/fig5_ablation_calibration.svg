@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248.0 252.0" width="248.0pt" height="252.0pt" style="background:#ffffff;font-family:Helvetica,Arial,sans-serif;">
+<rect x="0.00" y="0.00" width="248.00" height="252.00"  fill="#FFFFFF" fill-opacity="1.00" stroke="none"/>
+<rect x="34.00" y="16.00" width="206.00" height="86.00"  fill="#F8FAFC" fill-opacity="1.00" stroke="#475569" stroke-width="0.60"/>
+<line x1="34.00" y1="92.85" x2="240.00" y2="92.85" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="92.85" x2="34.00" y2="92.85" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="95.05" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">0.60</text>
+<line x1="34.00" y1="74.55" x2="240.00" y2="74.55" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="74.55" x2="34.00" y2="74.55" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="76.75" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">0.70</text>
+<line x1="34.00" y1="56.26" x2="240.00" y2="56.26" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="56.26" x2="34.00" y2="56.26" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="58.46" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">0.80</text>
+<line x1="34.00" y1="37.96" x2="240.00" y2="37.96" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="37.96" x2="34.00" y2="37.96" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="40.16" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">0.90</text>
+<line x1="34.00" y1="19.66" x2="240.00" y2="19.66" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="19.66" x2="34.00" y2="19.66" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="21.86" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">1.00</text>
+<line x1="54.60" y1="102.00" x2="54.60" y2="104.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="54.60" y="111.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">1.Raw</text>
+<text x="54.60" y="118.00" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">(19)</text>
+<line x1="95.80" y1="102.00" x2="95.80" y2="104.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="95.80" y="111.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">2.+Roll</text>
+<text x="95.80" y="118.00" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">(35)</text>
+<line x1="137.00" y1="102.00" x2="137.00" y2="104.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="137.00" y="111.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">3.+Alg</text>
+<text x="137.00" y="118.00" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">(41)</text>
+<line x1="178.20" y1="102.00" x2="178.20" y2="104.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="178.20" y="111.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">4.+EKF</text>
+<text x="178.20" y="118.00" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">(50)</text>
+<line x1="219.40" y1="102.00" x2="219.40" y2="104.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="219.40" y="111.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">5.+Cyl</text>
+<text x="219.40" y="118.00" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">(58)</text>
+<text x="137.00" y="10.00" font-size="7.4" font-weight="bold" fill="#0B3C5D" text-anchor="middle">A. Feature Ablation (Macro-F1 Solid / PR-AUC Dashed)</text>
+<text x="137.00" y="125.00" font-size="6.6" font-weight="bold" fill="#0F172A" text-anchor="middle">Cumulative Feature Stage (AE330 8-Class)</text>
+<text x="9.00" y="59.00" font-size="6.6" font-weight="bold" fill="#0F172A" text-anchor="middle" transform="rotate(-90.0 9.00 59.00)">5-Fold CV Score</text>
+<line x1="54.60" y1="96.69" x2="54.60" y2="56.62" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<line x1="52.10" y1="96.69" x2="57.10" y2="96.69" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<line x1="52.10" y1="56.62" x2="57.10" y2="56.62" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<line x1="95.80" y1="87.45" x2="95.80" y2="68.06" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<line x1="93.30" y1="87.45" x2="98.30" y2="87.45" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<line x1="93.30" y1="68.06" x2="98.30" y2="68.06" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<line x1="137.00" y1="73.44" x2="137.00" y2="65.46" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<line x1="134.50" y1="73.44" x2="139.50" y2="73.44" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<line x1="134.50" y1="65.46" x2="139.50" y2="65.46" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<line x1="178.20" y1="75.65" x2="178.20" y2="57.65" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<line x1="175.70" y1="75.65" x2="180.70" y2="75.65" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<line x1="175.70" y1="57.65" x2="180.70" y2="57.65" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<line x1="219.40" y1="65.06" x2="219.40" y2="50.45" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<line x1="216.90" y1="65.06" x2="221.90" y2="65.06" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<line x1="216.90" y1="50.45" x2="221.90" y2="50.45" stroke="#0072B2" stroke-width="0.80" stroke-opacity="1.00"/>
+<polyline points="54.60,34.87 95.80,35.21 137.00,34.10 178.20,32.25 219.40,28.35" fill="none" stroke="#009E73" stroke-width="1.30" stroke-dasharray="3,2"/>
+<polyline points="54.60,76.66 95.80,77.76 137.00,69.45 178.20,66.65 219.40,57.76" fill="none" stroke="#0072B2" stroke-width="1.40"/>
+<circle cx="54.60" cy="76.66" r="2.40" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.70"/>
+<text x="65.10" y="84.16" font-size="5.2" font-weight="bold" fill="#0072B2" text-anchor="middle">0.689</text>
+<circle cx="95.80" cy="77.76" r="2.40" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.70"/>
+<text x="106.30" y="85.26" font-size="5.2" font-weight="bold" fill="#0072B2" text-anchor="middle">0.682</text>
+<circle cx="137.00" cy="69.45" r="2.40" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.70"/>
+<text x="147.50" y="76.95" font-size="5.2" font-weight="bold" fill="#0072B2" text-anchor="middle">0.728</text>
+<circle cx="178.20" cy="66.65" r="2.40" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.70"/>
+<text x="188.70" y="74.15" font-size="5.2" font-weight="bold" fill="#0072B2" text-anchor="middle">0.743</text>
+<circle cx="219.40" cy="57.76" r="2.40" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.70"/>
+<text x="229.90" y="65.26" font-size="5.2" font-weight="bold" fill="#0072B2" text-anchor="middle">0.792</text>
+<circle cx="54.60" cy="34.87" r="2.20" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<text x="54.60" y="29.87" font-size="5.2" font-weight="bold" fill="#009E73" text-anchor="middle">0.917</text>
+<circle cx="95.80" cy="35.21" r="2.20" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<text x="95.80" y="30.21" font-size="5.2" font-weight="bold" fill="#009E73" text-anchor="middle">0.915</text>
+<circle cx="137.00" cy="34.10" r="2.20" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<text x="137.00" y="29.10" font-size="5.2" font-weight="bold" fill="#009E73" text-anchor="middle">0.921</text>
+<circle cx="178.20" cy="32.25" r="2.20" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<text x="178.20" y="27.25" font-size="5.2" font-weight="bold" fill="#009E73" text-anchor="middle">0.931</text>
+<circle cx="219.40" cy="28.35" r="2.20" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<text x="219.40" y="23.35" font-size="5.2" font-weight="bold" fill="#009E73" text-anchor="middle">0.953</text>
+<rect x="34.00" y="140.00" width="206.00" height="86.00"  fill="#F8FAFC" fill-opacity="1.00" stroke="#475569" stroke-width="0.60"/>
+<line x1="34.00" y1="226.00" x2="240.00" y2="226.00" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="226.00" x2="34.00" y2="226.00" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="228.20" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">0.0</text>
+<line x1="34.00" y1="208.80" x2="240.00" y2="208.80" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="208.80" x2="34.00" y2="208.80" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="211.00" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">0.2</text>
+<line x1="34.00" y1="191.60" x2="240.00" y2="191.60" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="191.60" x2="34.00" y2="191.60" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="193.80" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">0.4</text>
+<line x1="34.00" y1="174.40" x2="240.00" y2="174.40" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="174.40" x2="34.00" y2="174.40" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="176.60" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">0.6</text>
+<line x1="34.00" y1="157.20" x2="240.00" y2="157.20" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="157.20" x2="34.00" y2="157.20" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="159.40" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">0.8</text>
+<line x1="34.00" y1="140.00" x2="240.00" y2="140.00" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="140.00" x2="34.00" y2="140.00" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="142.20" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">1.0</text>
+<line x1="34.00" y1="226.00" x2="34.00" y2="228.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="34.00" y="235.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">0.0</text>
+<line x1="75.20" y1="226.00" x2="75.20" y2="228.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="75.20" y="235.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">0.2</text>
+<line x1="116.40" y1="226.00" x2="116.40" y2="228.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="116.40" y="235.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">0.4</text>
+<line x1="157.60" y1="226.00" x2="157.60" y2="228.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="157.60" y="235.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">0.6</text>
+<line x1="198.80" y1="226.00" x2="198.80" y2="228.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="198.80" y="235.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">0.8</text>
+<line x1="240.00" y1="226.00" x2="240.00" y2="228.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="240.00" y="235.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">1.0</text>
+<text x="137.00" y="134.00" font-size="7.4" font-weight="bold" fill="#0B3C5D" text-anchor="middle">B. Reliability Diagram (Isotonic Cuts ECE 0.114 -&gt; 0.028)</text>
+<text x="137.00" y="244.00" font-size="6.6" font-weight="bold" fill="#0F172A" text-anchor="middle">Predicted Anomaly Probability (Out-of-Fold)</text>
+<text x="9.00" y="183.00" font-size="6.6" font-weight="bold" fill="#0F172A" text-anchor="middle" transform="rotate(-90.0 9.00 183.00)">Empirical Acc.</text>
+<line x1="34.00" y1="226.00" x2="240.00" y2="140.00" stroke="#475569" stroke-width="0.90" stroke-opacity="1.00" stroke-dasharray="4,3"/>
+<polyline points="34.62,213.99 63.38,173.39 86.53,173.01 104.82,183.86 126.62,173.23 148.19,163.05 167.90,167.03 188.66,162.89 209.74,162.77 238.78,146.10" fill="none" stroke="#D55E00" stroke-width="1.30"/>
+<circle cx="34.62" cy="213.99" r="2.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="63.38" cy="173.39" r="2.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="86.53" cy="173.01" r="2.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="104.82" cy="183.86" r="2.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="126.62" cy="173.23" r="2.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="148.19" cy="163.05" r="2.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="167.90" cy="167.03" r="2.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="188.66" cy="162.89" r="2.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="209.74" cy="162.77" r="2.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="238.78" cy="146.10" r="2.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.70"/>
+<polyline points="35.90,224.33 65.31,203.06 85.50,194.23 105.94,192.38 126.29,181.69 147.53,178.41 168.35,180.28 188.69,159.50 209.20,145.01 232.01,140.05" fill="none" stroke="#E69F00" stroke-width="1.30"/>
+<circle cx="35.90" cy="224.33" r="2.00" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="65.31" cy="203.06" r="2.00" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="85.50" cy="194.23" r="2.00" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="105.94" cy="192.38" r="2.00" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="126.29" cy="181.69" r="2.00" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="147.53" cy="178.41" r="2.00" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="168.35" cy="180.28" r="2.00" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="188.69" cy="159.50" r="2.00" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="209.20" cy="145.01" r="2.00" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="232.01" cy="140.05" r="2.00" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.70"/>
+<polyline points="36.45,224.55 64.26,214.93 86.24,203.81 99.57,187.18 123.98,176.47 145.34,182.41 168.17,169.78 184.03,158.03 208.40,150.69 233.88,155.39" fill="none" stroke="#009E73" stroke-width="1.30"/>
+<circle cx="36.45" cy="224.55" r="2.00" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="64.26" cy="214.93" r="2.00" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="86.24" cy="203.81" r="2.00" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="99.57" cy="187.18" r="2.00" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="123.98" cy="176.47" r="2.00" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="145.34" cy="182.41" r="2.00" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="168.17" cy="169.78" r="2.00" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="184.03" cy="158.03" r="2.00" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="208.40" cy="150.69" r="2.00" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<circle cx="233.88" cy="155.39" r="2.00" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<rect x="128.00" y="193.00" width="108.00" height="31.00"  rx="2.0" fill="#FFFFFF" fill-opacity="1.00" stroke="#E2E8F0" stroke-width="0.50"/>
+<circle cx="134.00" cy="200.00" r="2.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.70"/>
+<text x="139.00" y="202.20" font-size="5.1" font-weight="bold" fill="#D55E00" text-anchor="start">HGB Raw (ECE=0.114)</text>
+<circle cx="134.00" cy="209.00" r="2.00" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.70"/>
+<text x="139.00" y="211.20" font-size="5.1" font-weight="bold" fill="#E69F00" text-anchor="start">RF Raw (ECE=0.037)</text>
+<circle cx="134.00" cy="218.00" r="2.00" fill="#009E73" stroke="#FFFFFF" stroke-width="0.70"/>
+<text x="139.00" y="220.20" font-size="5.1" font-weight="bold" fill="#009E73" text-anchor="start">HGB+Iso (ECE=0.028)</text>
+</svg>

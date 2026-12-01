@@ -1,0 +1,30 @@
+# PROJECT SPECTAR - Phase 10 Risk Assessment Configuration
+# Aerospace FMEA criteria, risk matrix rules, and indeterminate threshold logic.
+
+version: "1.0.0"
+
+risk_categories:
+  - category: "LOW"
+    description: "Nominal or minor advisory condition; mission objectives achievable within normal margins."
+    color: "#10B981" # Green
+  - category: "MODERATE"
+    description: "Caution condition or non-critical sensor loss; operational constraints or monitoring required."
+    color: "#F59E0B" # Amber
+  - category: "HIGH"
+    description: "Critical or emergency fault condition; immediate mission abort or precautionary landing recommended."
+    color: "#EF4444" # Red
+  - category: "INDETERMINATE"
+    description: "Insufficient telemetry, uncalibrated operational regime, or missing critical airframe parameters."
+    color: "#6B7280" # Slate Grey
+
+indeterminate_rules:
+  max_allowable_epistemic_uncertainty: 0.50 # Above this, return INDETERMINATE
+  critical_sensor_dropout_threshold: 2     # If 2 or more critical sensors missing, return INDETERMINATE
+  unsupported_domain_handling: "FORCE_INDETERMINATE" # Automotive/marine datasets cannot generate aero mission risk
+
+fmea_severity_scale:
+  1: "Minor / Negligible: No noticeable flight degradation or operational impact."
+  2: "Low / Marginal: Minor telemetry drift; flight crew advisory; mission continued."
+  3: "Moderate / Significant: Performance margin reduced; requires flight envelope restrictions."
+  4: "Critical / Hazardous: Loss of primary engine capability; requires immediate mission abort or divert."
+  5: "Catastrophic: Imminent in-flight engine shutdown or uncontained failure; immediate forced landing."

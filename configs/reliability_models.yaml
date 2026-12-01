@@ -1,0 +1,39 @@
+# PROJECT SPECTAR - Phase 10 Reliability Models Configuration
+# Mathematical specifications and statistical assumptions for survival and failure analysis.
+
+version: "1.0.0"
+
+models:
+  - id: "EXPONENTIAL_DEMO"
+    name: "Constant Failure Rate Exponential Model (Demonstration Only)"
+    type: "EXPONENTIAL"
+    formula: "R(t) = exp(-lambda * t)"
+    status: "DEMONSTRATION_ONLY"
+    validity_scope: "Exploratory sensitivity analysis; NOT certified for flight clearance."
+    assumptions:
+      constant_hazard: true
+      memoryless_property: true
+      zero_aging: true
+    limitations: "Austro AE330 public fleet data lacks empirical MTBF / failure-time records. Constant hazard assumption ignores mechanical wear and thermal fatigue."
+
+  - id: "WEIBULL_DEMO"
+    name: "Two-Parameter Weibull Wearout Model (Demonstration Only)"
+    type: "WEIBULL"
+    formula: "R(t) = exp(-(t / eta)^beta)"
+    status: "DEMONSTRATION_ONLY"
+    validity_scope: "Fatigue and progressive degradation simulation."
+    assumptions:
+      shape_parameter_beta: 2.1 # Wearout regime (beta > 1)
+      scale_parameter_eta_hours: 1800.0 # Time-Between-Overhaul (TBO) proxy
+    limitations: "Parameters derived from general general aviation piston literature, not empirical Austrian AE330 overhaul tear-down dataset."
+
+  - id: "CONDITION_BASED_INDICATOR"
+    name: "Condition-Based Health Degradation Indicator (SPECTAR Verified)"
+    type: "CONDITION_BASED"
+    status: "VERIFIED_PRODUCTION"
+    validity_scope: "Real-time in-flight evaluation based on Phase 9 EHI and degradation velocity."
+    formula: "R_cond(t) = min(1.0, max(0.0, (EHI(t) - EHI_cutoff) / (100.0 - EHI_cutoff)))"
+    assumptions:
+      relies_on_physics_and_ai: true
+      no_time_to_failure_assumptions: true
+    limitations: "Measures instantaneous physical health state rather than statistical survival probability."

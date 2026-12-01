@@ -1,0 +1,17 @@
+{
+  "task_id": "TASK_2_FAULT_DIAGNOSIS",
+  "task_name": "Multi-Class Aero-Piston Engine Fault Diagnosis",
+  "record_count": 13400,
+  "feature_count": 175,
+  "fault_classes": {
+    "NOMINAL": 3000,
+    "INJECTOR_COKING": 1800,
+    "RADIATOR_FOULING": 1800,
+    "INTAKE_RESTRICTION": 1800,
+    "EGT_SENSOR_DRIFT": 1800,
+    "CYLINDER_MISFIRE": 1600,
+    "OIL_PRESSURE_LOSS": 1600
+  },
+  "parquet_path": "data/model_ready/fault_diagnosis/fault_diagnosis_model_ready.parquet",
+  "csv_sample_path": "data/model_ready/fault_diagnosis/fault_diagnosis_model_ready.csv"
+}

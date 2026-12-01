@@ -1,0 +1,10 @@
+scenario_id,scenario_name,description,duration_sec,initial_altitude_m,initial_airspeed_mps,initial_throttle_pct,delta_t_isa_k,has_fault
+SCENARIO_01_NOMINAL_FLIGHT,Nominal MALE UAV Flight Profile,"Nominal multi-phase mission: ground roll, takeoff climb to 3,000 m (9,842 ft), cruise, and descent.",300.0,0.0,15.0,100.0,0.0,False
+SCENARIO_02_HIGH_ALTITUDE_LOITER,High Altitude MALE UAV Loiter,"Long-duration high-altitude endurance loiter at 22,400 ft (6,828 m) in thin air, testing turbocharger capability.",200.0,6828.0,42.0,72.0,0.0,False
+SCENARIO_03_HOT_DAY_ISA30_CLIMB,Hot Day (ISA+30) Sea-Level Climb,"Full-power climb at sea level in +45 °C ambient environment, testing maximum engine and coolant thermal limits.",180.0,0.0,38.0,100.0,30.0,False
+SCENARIO_04_INJECTOR_COKING,Cylinder 3 Injector Nozzle Coking,Progressive 35% reduction in fuel mass delivery to cylinder 3 beginning at t=60s during steady cruise.,180.0,2500.0,48.0,75.0,0.0,True
+SCENARIO_05_CYLINDER_MISFIRE,Cylinder 3 Intermittent/Severe Misfire,"Sudden 90% loss of combustion efficiency in cylinder 3 at t=60s, causing localized EGT drop and vibration spike.",160.0,2000.0,45.0,70.0,0.0,True
+SCENARIO_06_RADIATOR_FOULING,Cooling Radiator Aerodynamic Blockage,60% aerodynamic blockage of radiator cowl at t=50s leading to coolant temperature runaway towards redline.,180.0,1500.0,45.0,85.0,0.0,True
+SCENARIO_07_OIL_PRESSURE_LOSS,Lubrication Relief Valve Failure / Leak,Oil pressure relief valve sticks open at t=50s causing rapid pressure collapse from 5.5 bar to 1.2 bar.,160.0,2000.0,46.0,75.0,0.0,True
+SCENARIO_08_INTAKE_RESTRICTION,Intake Air Cleaner Severe Restriction,"Air cleaner restriction of 0.18 bar delta-P at t=60s, forcing turbocharger to work against vacuum.",180.0,3000.0,48.0,80.0,0.0,True
+SCENARIO_09_EGT_SENSOR_DRIFT,EGT 3 Thermocouple Positive Sensor Drift,Transducer failure: EGT 3 drifts upwards at +0.6 °C/s starting at t=50s while the physical engine remains nominal.,180.0,2500.0,48.0,75.0,0.0,True

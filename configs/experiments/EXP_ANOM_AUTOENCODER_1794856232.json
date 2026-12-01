@@ -1,0 +1,44 @@
+{
+  "experiment_id": "EXP_ANOM_AUTOENCODER_1794856232",
+  "timestamp_utc": "2026-11-16 19:10:32 UTC",
+  "task_name": "ANOMALY_DETECTION",
+  "dataset_id": "synthetic_and_real_aero",
+  "source_domain": "AERO_PISTON",
+  "algorithm": "BottleneckAutoencoderMLP",
+  "feature_count": 243,
+  "training_sample_count": 8720,
+  "validation_sample_count": 0,
+  "test_sample_count": 3250,
+  "random_seed": 42,
+  "hyperparameters": {
+    "hidden_layer_sizes": [
+      32,
+      8,
+      32
+    ],
+    "max_iter": 60,
+    "calibrated_threshold": 23.1311
+  },
+  "metrics": {
+    "f1_score": 0.4858,
+    "precision": 0.3209,
+    "recall": 1.0,
+    "false_positive_rate": 0.6684,
+    "false_negative_rate": 0.0,
+    "roc_auc": 0.4427,
+    "pr_auc": 0.1981,
+    "confusion_matrix": {
+      "true_negatives": 819,
+      "false_positives": 1651,
+      "false_negatives": 0,
+      "true_positives": 780
+    }
+  },
+  "primary_metric_name": "f1_score",
+  "primary_metric_val": 0.4858,
+  "training_duration_s": 0.8613491058349609,
+  "artifact_path": "artifacts/models/validated/SPECTAR_ANOMALY_AUTOENCODER_V1.0.joblib",
+  "artifact_checksum": "acd3e5fef433979e74df6ffabbe81faf6bbcec19273c97aabc3b5c0a8985d406",
+  "split_strategy": "ChronologicalScenarioSplit",
+  "status": "SUCCESS"
+}

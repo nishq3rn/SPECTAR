@@ -1,0 +1,53 @@
+# PROJECT SPECTAR - Mission Profile: Diamond DA42 Reconnaissance Profile
+# General aviation multi-engine test / research flight profile.
+# NOTE: Demonstration configuration for Austro AE330 twin-engine proxy flight.
+
+mission_id: "MISSION_DA42_RECON_002"
+name: "DA42-VI Airborne Reconnaissance & Sensor Calibration"
+platform_id: "DIAMOND_DA42_VI"
+engine_config_id: "CONFIG_AE330_BASELINE"
+version: "1.0.0"
+fuel_capacity_l: 289.0                # Long range auxiliary tanks installed
+fuel_type: "Jet A-1"
+cruise_speed_kmh: 280.0
+total_planned_duration_s: 7200.0     # 2.0 hours total planned mission
+
+segments:
+  - segment_id: "DA42_SEG_01_TAKEOFF"
+    name: "Takeoff Run & Initial Climb"
+    segment_type: "TAKEOFF"
+    expected_duration_s: 180.0
+    expected_engine_speed_rpm: 3880.0
+    expected_power_kw: 132.0
+    expected_fuel_rate_lph: 35.0
+    target_altitude_m: 300.0
+    ambient_temperature_c: 18.0
+    critical_sensors: ["engine_speed_rpm", "oil_pressure_bar", "manifold_pressure_bar"]
+    max_allowable_residuals:
+      oil_pressure_bar: 0.40
+
+  - segment_id: "DA42_SEG_02_CRUISE"
+    name: "En-Route Level Cruise"
+    segment_type: "CRUISE"
+    expected_duration_s: 5400.0
+    expected_engine_speed_rpm: 2350.0
+    expected_power_kw: 90.0
+    expected_fuel_rate_lph: 19.5
+    target_altitude_m: 2500.0
+    ambient_temperature_c: 8.0
+    critical_sensors: ["fuel_flow_lph", "coolant_temperature_c", "oil_pressure_bar"]
+    max_allowable_residuals:
+      fuel_flow_lph: 1.50
+
+  - segment_id: "DA42_SEG_03_LANDING"
+    name: "Base Leg, Final & Rollout"
+    segment_type: "LANDING"
+    expected_duration_s: 600.0
+    expected_engine_speed_rpm: 1900.0
+    expected_power_kw: 40.0
+    expected_fuel_rate_lph: 9.0
+    target_altitude_m: 0.0
+    ambient_temperature_c: 18.0
+    critical_sensors: ["engine_speed_rpm", "oil_pressure_bar"]
+    max_allowable_residuals:
+      oil_pressure_bar: 0.50

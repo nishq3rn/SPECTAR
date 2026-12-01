@@ -1,0 +1,64 @@
+dataset_id,source_column,semantic_name,unit,data_type,physical_meaning,is_realtime_compatible,target_engine_available
+ngafid_fleet,E1 RPM,engine_speed_rpm,RPM,float64,Crankshaft angular velocity (direct drive propeller),1,1
+ngafid_fleet,E1 FFlow,fuel_flow_lph,L/h,float64,Engine fuel volumetric flow rate (converted from GPH),1,1
+ngafid_fleet,E1 OilT,oil_temperature_c,°C,float64,Engine lubrication oil sump temperature (converted from °F),1,1
+ngafid_fleet,E1 OilP,oil_pressure_bar,bar,float64,Lubrication main gallery gauge pressure (converted from PSI),1,1
+ngafid_fleet,E1 CHT1,cht_1_c,°C,float64,Cylinder 1 head metal temperature (converted from °F),1,1
+ngafid_fleet,E1 CHT2,cht_2_c,°C,float64,Cylinder 2 head metal temperature (converted from °F),1,1
+ngafid_fleet,E1 CHT3,cht_3_c,°C,float64,Cylinder 3 head metal temperature (converted from °F),1,1
+ngafid_fleet,E1 CHT4,cht_4_c,°C,float64,Cylinder 4 head metal temperature (converted from °F),1,1
+ngafid_fleet,E1 EGT1,egt_1_c,°C,float64,Cylinder 1 exhaust gas runner temperature (converted from °F),1,1
+ngafid_fleet,E1 EGT2,egt_2_c,°C,float64,Cylinder 2 exhaust gas runner temperature (converted from °F),1,1
+ngafid_fleet,E1 EGT3,egt_3_c,°C,float64,Cylinder 3 exhaust gas runner temperature (converted from °F),1,1
+ngafid_fleet,E1 EGT4,egt_4_c,°C,float64,Cylinder 4 exhaust gas runner temperature (converted from °F),1,1
+ngafid_fleet,AltMSL,altitude_m,m,float64,Barometric pressure altitude above MSL (converted from ft),1,1
+ngafid_fleet,IAS,indicated_airspeed_mps,m/s,float64,Indicated flight airspeed from pitot-static system (converted from knots),1,1
+ngafid_fleet,OAT,ambient_temperature_c,°C,float64,Outside air ambient temperature,1,1
+root_engine_dataset,rpm,engine_speed_rpm,RPM,float64,Crankshaft rotational velocity,1,1
+root_engine_dataset,throttle_percent,throttle_pct,%,float64,Power lever demand percentage,1,1
+root_engine_dataset,engine_load_percent,engine_load_pct,%,float64,Calculated mechanical load percentage,1,1
+root_engine_dataset,cht_c,cht_avg_c,°C,float64,Cylinder head metal temperature,1,1
+root_engine_dataset,egt_c,egt_avg_c,°C,float64,Exhaust gas manifold temperature,1,1
+root_engine_dataset,oil_pressure_bar,oil_pressure_bar,bar,float64,Lubrication gallery pressure,1,1
+root_engine_dataset,oil_temperature_c,oil_temperature_c,°C,float64,Lubrication oil sump temperature,1,1
+root_engine_dataset,fuel_flow_l_h,fuel_flow_lph,L/h,float64,Fuel volumetric consumption rate,1,1
+root_engine_dataset,fuel_pressure_bar,fuel_pressure_bar,bar,float64,Low/high pressure fuel line pressure,1,1
+root_engine_dataset,vibration_g,vibration_g,g,float64,Engine block structural vibration acceleration,1,1
+root_engine_dataset,ambient_temperature_c,ambient_temperature_c,°C,float64,Outside ambient air temperature,1,1
+root_engine_dataset,ambient_pressure_hpa,ambient_pressure_bar,bar,float64,Atmospheric barometric pressure (hPa converted to bar),1,1
+liu_ice,engine_speed,engine_speed_rpm,RPM,float64,Automotive engine crankshaft velocity,1,1
+liu_ice,throttle_position,throttle_pct,%,float64,Throttle plate opening percentage,1,1
+liu_ice,intake_manifold_pressure,manifold_pressure_bar,bar,float64,Intake manifold absolute charge pressure (Pa converted to bar),1,1
+liu_ice,air_mass_flow,mass_air_flow_kg_s,kg/s,float64,Intake air mass flow rate,1,1
+liu_ice,injected_fuel_mass,fuel_mass_per_cycle_mg,mg/cycle,float64,Fuel injection quantity per cylinder per cycle,1,1
+liu_ice,ambient_pressure,ambient_pressure_bar,bar,float64,Atmospheric pressure (Pa converted to bar),1,1
+liu_ice,ambient_temperature,ambient_temperature_c,°C,float64,Ambient testbed temperature (K converted to °C),1,1
+engine_fault_db,RPM,engine_speed_rpm,RPM,float64,Dyno engine speed,1,1
+engine_fault_db,TPS,throttle_pct,%,float64,Throttle position sensor percentage,1,1
+engine_fault_db,MAP,manifold_pressure_bar,bar,float64,Manifold absolute pressure (kPa converted to bar),1,1
+engine_fault_db,Power,brake_power_kw,kW,float64,Dynamometer brake power,1,1
+engine_fault_db,Consumption L/H,fuel_flow_lph,L/h,float64,Volumetric fuel consumption rate,1,1
+engine_fault_db,Lambda,lambda_ratio,ratio,float64,Exhaust gas excess air equivalence ratio,1,1
+marine_engine,Engine Speed,engine_speed_rpm,RPM,float64,Marine diesel crankshaft rotational velocity,1,1
+marine_engine,Charge Air Press.,manifold_pressure_bar,bar,float64,Turbocharged charge air pressure,1,1
+marine_engine,Fuel Flow,fuel_flow_lph,L/h,float64,Fuel volumetric delivery rate,1,1
+marine_engine,No.1 Exh.Gas Temp.,egt_1_c,°C,float64,Cylinder 1 exhaust gas temperature,1,1
+marine_engine,No.2 Exh.Gas Temp.,egt_2_c,°C,float64,Cylinder 2 exhaust gas temperature,1,1
+marine_engine,No.3 Exh.Gas Temp.,egt_3_c,°C,float64,Cylinder 3 exhaust gas temperature,1,1
+marine_engine,Cooling Water Out,coolant_temperature_c,°C,float64,Engine coolant jacket outlet temperature,1,1
+marine_engine,LO Pump Press,oil_pressure_bar,bar,float64,Lubricating oil pump discharge pressure,1,1
+synthetic_ae330,engine_rpm,engine_speed_rpm,RPM,float64,Simulated crankshaft speed (measured),1,1
+synthetic_ae330,engine_rpm_gt,engine_speed_rpm_gt,RPM,float64,Simulated crankshaft speed (ground truth),0,1
+synthetic_ae330,manifold_pressure_bar,manifold_pressure_bar,bar,float64,Simulated manifold absolute pressure (measured),1,1
+synthetic_ae330,manifold_pressure_bar_gt,manifold_pressure_bar_gt,bar,float64,Simulated manifold absolute pressure (ground truth),0,1
+synthetic_ae330,throttle_pct,throttle_pct,%,float64,FADEC throttle lever command,1,1
+synthetic_ae330,fuel_flow_lph,fuel_flow_lph,L/h,float64,Jet A-1 fuel consumption rate (measured),1,1
+synthetic_ae330,fuel_flow_lph_gt,fuel_flow_lph_gt,L/h,float64,Jet A-1 fuel consumption rate (ground truth),0,1
+synthetic_ae330,cht_avg_c,cht_avg_c,°C,float64,Average cylinder head temperature (measured),1,1
+synthetic_ae330,egt_avg_c,egt_avg_c,°C,float64,Average exhaust gas temperature (measured),1,1
+synthetic_ae330,coolant_temp_c,coolant_temperature_c,°C,float64,Engine coolant jacket temperature (measured),1,1
+synthetic_ae330,oil_temperature_c,oil_temperature_c,°C,float64,Engine oil temperature (measured),1,1
+synthetic_ae330,oil_pressure_bar,oil_pressure_bar,bar,float64,Lubrication gallery pressure (measured),1,1
+synthetic_ae330,brake_power_kw,brake_power_kw,kW,float64,Shaft brake mechanical power (measured),1,1
+synthetic_ae330,power_reserve_kw,power_reserve_kw,kW,float64,Surplus climb/maneuver power above level flight,1,1
+synthetic_ae330,vibration_g,vibration_g,g,float64,Simulated structural vibration acceleration,1,1

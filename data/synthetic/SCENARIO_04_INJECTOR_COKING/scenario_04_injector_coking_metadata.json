@@ -1,0 +1,19 @@
+{
+  "scenario_id": "SCENARIO_04_INJECTOR_COKING",
+  "scenario_name": "Cylinder 3 Injector Nozzle Coking",
+  "description": "Progressive 35% reduction in fuel mass delivery to cylinder 3 beginning at t=60s during steady cruise.",
+  "duration_sec": 180.0,
+  "time_step_sec": 0.1,
+  "delta_t_isa_k": 0.0,
+  "has_fault": true,
+  "faults": [
+    {
+      "fault_id": "INJECTOR_3_COKING",
+      "fault_type": "PHYSICAL_ENGINE_FAULT",
+      "target_component": "cylinder_3",
+      "onset_time_sec": 60.0,
+      "progression_type": "LINEAR_RAMP",
+      "target_severity": 1.0
+    }
+  ]
+}

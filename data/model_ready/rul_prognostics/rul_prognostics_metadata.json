@@ -1,0 +1,8 @@
+{
+  "task_id": "TASK_4_RUL_PROGNOSTICS",
+  "task_name": "Remaining Useful Life (RUL) Prognostics",
+  "record_count": 20631,
+  "feature_count": 38,
+  "parquet_path": "data/model_ready/rul_prognostics/rul_prognostics_model_ready.parquet",
+  "csv_sample_path": "data/model_ready/rul_prognostics/rul_prognostics_model_ready.csv"
+}

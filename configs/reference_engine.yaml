@@ -1,0 +1,89 @@
+# PROJECT SPECTAR - Reference Aero-Piston Engine Parameters
+# Engine: Austro Engine E4P / AE330
+# Type Certificate: EASA TCDS E.200 (Issue 12, 18 April 2019)
+# Primary Propulsion Target: MALE UAV / Diamond DA42-VI
+
+engine_metadata:
+  manufacturer: "Austro Engine GmbH"
+  model: "E4P / AE330"
+  certification: "EASA.E.200"
+  certification_issue: "Issue 12, 18-Apr-2019"
+  target_platform: "MALE UAV / General Aviation Piston Multi-Engine"
+  engine_type: "Inline 4-cylinder, 4-stroke, liquid-cooled, DOHC 4-valves/cylinder"
+  fuel_system: "Common Rail Direct Injection (CRDI), high-pressure rail up to 1600 bar"
+  aspiration: "Exhaust gas turbocharger with charge air cooler (intercooler)"
+  engine_control: "Dual-Channel Full Authority Digital Engine Control (FADEC)"
+
+geometry:
+  num_cylinders: 4
+  bore_mm: 83.0
+  bore_m: 0.083
+  stroke_mm: 92.0
+  stroke_m: 0.092
+  displacement_cc: 1991.0
+  displacement_m3: 0.001991
+  compression_ratio: 18.0
+  connecting_rod_length_m: 0.145
+  wrist_pin_offset_m: 0.0008
+
+ratings_and_speeds:
+  takeoff_power_kw: 132.0
+  takeoff_power_w: 132000.0
+  takeoff_power_hp: 177.0
+  takeoff_rpm: 3880.0
+  max_continuous_power_kw: 126.0
+  max_continuous_power_w: 126000.0
+  max_continuous_power_hp: 169.0
+  max_continuous_rpm: 3880.0
+  idle_rpm: 890.0
+  max_overspeed_rpm: 4100.0
+  max_overspeed_duration_s: 20.0
+  gearbox_reduction_ratio: 1.690
+  propeller_takeoff_rpm: 2296.0  # 3880 / 1.69
+  propeller_continuous_rpm: 2100.0
+
+inertia:
+  engine_rotational_inertia_kg_m2: 0.185  # Crankshaft, flywheel, counterweights
+  propeller_inertia_kg_m2: 1.250          # MTV-6-R-C/CF 3-blade constant speed
+  gearbox_ratio: 1.690
+  reflected_propeller_inertia_kg_m2: 0.4377 # 1.250 / (1.690^2)
+  total_effective_inertia_kg_m2: 0.6227     # J_eng + J_prop_reflected
+
+fuel_specifications:
+  primary_fuel: "Jet A-1 (ASTM D1655) / JP-8 (MIL-DTL-83133)"
+  lower_heating_value_mj_kg: 43.1
+  lower_heating_value_j_kg: 43100000.0
+  fuel_density_kg_m3_at_15c: 840.0
+  fuel_thermal_expansion_coeff: -0.00087  # kg/(m3 * K)
+  stoichiometric_air_fuel_ratio: 14.50
+  min_operational_air_fuel_ratio: 18.0   # Lean limit for smoke suppression
+  max_operational_air_fuel_ratio: 80.0   # High-idle / decel cutoff
+
+operational_limits:
+  max_coolant_temp_c: 105.0
+  min_coolant_temp_c: -30.0
+  normal_coolant_temp_min_c: 80.0
+  normal_coolant_temp_max_c: 98.0
+  max_oil_temp_c: 140.0
+  min_oil_temp_takeoff_c: 50.0
+  normal_oil_temp_min_c: 80.0
+  normal_oil_temp_max_c: 110.0
+  max_cht_c: 250.0
+  normal_cht_max_c: 180.0
+  max_egt_c: 850.0
+  normal_egt_c: 720.0
+  min_oil_pressure_idle_bar: 0.9
+  min_oil_pressure_normal_bar: 2.5
+  max_oil_pressure_normal_bar: 6.0
+  max_oil_pressure_cold_bar: 6.5
+  max_manifold_pressure_bar: 3.10
+  normal_takeoff_map_bar: 2.85
+
+thermal_capacitances_and_conductances:
+  cylinder_head_heat_capacity_j_k: 45000.0
+  coolant_jacket_heat_capacity_j_k: 60000.0
+  oil_sump_heat_capacity_j_k: 35000.0
+  head_to_coolant_conductance_w_k: 850.0
+  oil_to_coolant_cooler_conductance_w_k: 320.0
+  radiator_air_heat_transfer_coeff_w_m2_k: 120.0
+  radiator_frontal_area_m2: 0.125

@@ -1,0 +1,8 @@
+dataset_id,processed_file_path,raw_record_count,processed_record_count,column_count,file_size_mb,validation_status
+root_engine_dataset,./data/processed/root_engine_dataset/processed_engine_dataset.parquet,9060,9060,33,0.48,PASSED
+liu_ice,./data/processed/liu_ice/processed_liu_ice.parquet,443288,443288,14,18.23,PASSED
+engine_fault_db,./data/processed/engine_fault_db/processed_engine_fault_db.parquet,55999,55999,26,3.03,PASSED
+marine_engine,./data/processed/marine_engine/processed_marine_engine.parquet,60472,60472,84,24.18,PASSED
+nasa_cmapss,./data/processed/nasa_cmapss/processed_nasa_cmapss.parquet,20631,20631,38,0.73,PASSED
+alfa_uav,./data/processed/alfa_uav/processed_alfa_uav.parquet,252,252,49,0.06,PASSED
+ngafid_fleet,./data/processed/ngafid_fleet/processed_ngafid_fleet.parquet,331945,331945,51,25.84,PASSED

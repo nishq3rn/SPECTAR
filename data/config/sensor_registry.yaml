@@ -1,0 +1,247 @@
+# PROJECT SPECTAR - Phase 8 Sensor Registry & Channel Taxonomy
+# Authoritative definitions for aero-piston UAV sensors, physical plausibility bounds,
+# sampling frequencies, quality rules, and digital twin state mappings.
+version: "1.0.0"
+target_engine: "Austro Engine AE330 / E4P"
+certification_basis: "EASA TCDS E.200 Issue 12"
+
+sensors:
+  # 1. Rotational Speed
+  - sensor_id: "SENS_RPM_01"
+    canonical_name: "engine_speed_rpm"
+    description: "Crankshaft rotational speed from redundant magnetic Hall-effect pickups"
+    category: "ENGINE_SPEED"
+    physical_quantity: "Rotational Velocity"
+    standard_unit: "rpm"
+    acceptable_units: ["rpm", "rad/s", "hz"]
+    sampling_rate_hz: 20.0
+    validity_bounds:
+      min_physical: 0.0
+      max_physical: 4500.0
+      min_operational: 750.0
+      max_operational: 3950.0
+      max_rate_of_change: 1200.0 # rpm/s
+    sensor_location: "Engine flywheel starter ring gear"
+    twin_state_variable: "engine_speed_rpm"
+    is_critical: true
+    aliases: ["rpm", "engine_rpm", "crankshaft_speed", "n_engine", "rotational_speed"]
+
+  # 2. Intake Manifold Absolute Pressure
+  - sensor_id: "SENS_MAP_01"
+    canonical_name: "manifold_pressure_bar"
+    description: "Charge air absolute pressure in intake plenum downstream of intercooler"
+    category: "PRESSURE"
+    physical_quantity: "Absolute Pressure"
+    standard_unit: "bar"
+    acceptable_units: ["bar", "kpa", "pa", "psi", "inHg"]
+    sampling_rate_hz: 10.0
+    validity_bounds:
+      min_physical: 0.10
+      max_physical: 3.50
+      min_operational: 0.85
+      max_operational: 3.15
+      max_rate_of_change: 5.0 # bar/s
+    sensor_location: "Intake manifold collector plenum"
+    twin_state_variable: "manifold_pressure_bar"
+    is_critical: true
+    aliases: ["map", "manifold_pressure", "manifold_air_pressure_bar", "boost_pressure", "p_im"]
+
+  # 3. Fuel Mass / Volumetric Delivery Rate
+  - sensor_id: "SENS_FUEL_01"
+    canonical_name: "fuel_flow_lph"
+    description: "Total volumetric fuel flow consumed by common-rail injectors"
+    category: "FUEL"
+    physical_quantity: "Volumetric Flow Rate"
+    standard_unit: "lph"
+    acceptable_units: ["lph", "kg/s", "gps", "gph", "l/h"]
+    sampling_rate_hz: 5.0
+    validity_bounds:
+      min_physical: 0.0
+      max_physical: 48.0
+      min_operational: 1.5
+      max_operational: 42.0
+      max_rate_of_change: 25.0 # lph/s
+    sensor_location: "High-pressure fuel rail supply line"
+    twin_state_variable: "fuel_flow_lph"
+    is_critical: true
+    aliases: ["fuel_flow", "fuel_flow_l_h", "fuel_flow_rate", "fuel_mass_flow_rate_gps", "ff"]
+
+  # 4. Engine Coolant Temperature
+  - sensor_id: "SENS_COOL_01"
+    canonical_name: "coolant_temperature_c"
+    description: "Liquid coolant jacket outlet temperature"
+    category: "THERMAL"
+    physical_quantity: "Temperature"
+    standard_unit: "celsius"
+    acceptable_units: ["celsius", "kelvin", "fahrenheit", "c", "k", "f"]
+    sampling_rate_hz: 1.0
+    validity_bounds:
+      min_physical: -40.0
+      max_physical: 135.0
+      min_operational: 60.0
+      max_operational: 105.0
+      max_rate_of_change: 4.0 # c/s
+    sensor_location: "Thermostat housing outlet"
+    twin_state_variable: "coolant_temperature_c"
+    is_critical: true
+    aliases: ["coolant_temp", "coolant_temp_c", "engine_coolant_temperature_c", "t_coolant"]
+
+  # 5. Lubricating Oil Temperature
+  - sensor_id: "SENS_OIL_T_01"
+    canonical_name: "oil_temperature_c"
+    description: "Main oil gallery sump lubricant temperature"
+    category: "THERMAL"
+    physical_quantity: "Temperature"
+    standard_unit: "celsius"
+    acceptable_units: ["celsius", "kelvin", "fahrenheit", "c", "k", "f"]
+    sampling_rate_hz: 1.0
+    validity_bounds:
+      min_physical: -40.0
+      max_physical: 160.0
+      min_operational: 50.0
+      max_operational: 140.0
+      max_rate_of_change: 3.0 # c/s
+    sensor_location: "Main oil gallery / filter housing"
+    twin_state_variable: "oil_temperature_c"
+    is_critical: true
+    aliases: ["oil_temp", "oil_temp_c", "engine_oil_temperature_c", "t_oil"]
+
+  # 6. Lubricating Oil Pressure
+  - sensor_id: "SENS_OIL_P_01"
+    canonical_name: "oil_pressure_bar"
+    description: "Engine lubricating oil gallery hydraulic pressure"
+    category: "PRESSURE"
+    physical_quantity: "Gauge Pressure"
+    standard_unit: "bar"
+    acceptable_units: ["bar", "kpa", "pa", "psi"]
+    sampling_rate_hz: 5.0
+    validity_bounds:
+      min_physical: 0.0
+      max_physical: 8.5
+      min_operational: 0.90
+      max_operational: 6.50
+      max_rate_of_change: 4.0 # bar/s
+    sensor_location: "Main engine block oil gallery"
+    twin_state_variable: "oil_pressure_bar"
+    is_critical: true
+    aliases: ["oil_press", "oil_pressure", "engine_oil_pressure_bar", "p_oil"]
+
+  # 7. Cylinder Head Temperature (CHT)
+  - sensor_id: "SENS_CHT_01"
+    canonical_name: "cylinder_head_temperature_c"
+    description: "Cylinder head metal structural temperature (Cylinder 1/peak)"
+    category: "THERMAL"
+    physical_quantity: "Temperature"
+    standard_unit: "celsius"
+    acceptable_units: ["celsius", "kelvin", "fahrenheit", "c", "k", "f"]
+    sampling_rate_hz: 2.0
+    validity_bounds:
+      min_physical: -40.0
+      max_physical: 290.0
+      min_operational: 70.0
+      max_operational: 250.0
+      max_rate_of_change: 8.0 # c/s
+    sensor_location: "Cylinder #1 spark plug / injector base ring"
+    twin_state_variable: "cylinder_head_temperature_c"
+    is_critical: true
+    aliases: ["cht", "cht_c", "cylinder_head_temp_1_c", "t_cht"]
+
+  # 8. Turbine Inlet Exhaust Gas Temperature (EGT)
+  - sensor_id: "SENS_EGT_01"
+    canonical_name: "exhaust_gas_temperature_c"
+    description: "Exhaust manifold turbine inlet gas temperature"
+    category: "THERMAL"
+    physical_quantity: "Temperature"
+    standard_unit: "celsius"
+    acceptable_units: ["celsius", "kelvin", "fahrenheit", "c", "k", "f"]
+    sampling_rate_hz: 5.0
+    validity_bounds:
+      min_physical: -40.0
+      max_physical: 950.0
+      min_operational: 350.0
+      max_operational: 850.0
+      max_rate_of_change: 50.0 # c/s
+    sensor_location: "Exhaust collector pre-turbocharger turbine"
+    twin_state_variable: "exhaust_gas_temperature_c"
+    is_critical: false
+    aliases: ["egt", "egt_c", "exhaust_gas_temperature_1_c", "t_egt"]
+
+  # 9. Throttle Command / Power Lever Angle
+  - sensor_id: "SENS_THROT_01"
+    canonical_name: "throttle_pct"
+    description: "UAV autopilot or pilot power lever angle (0 to 100%)"
+    category: "CONTROL"
+    physical_quantity: "Percentage"
+    standard_unit: "pct"
+    acceptable_units: ["pct", "%", "ratio", "norm"]
+    sampling_rate_hz: 10.0
+    validity_bounds:
+      min_physical: 0.0
+      max_physical: 100.0
+      min_operational: 0.0
+      max_operational: 100.0
+      max_rate_of_change: 150.0 # %/s
+    sensor_location: "Dual-channel electronic throttle lever"
+    twin_state_variable: "throttle_pct"
+    is_critical: true
+    aliases: ["throttle", "throttle_pos", "pla", "power_lever_pct", "commanded_throttle"]
+
+  # 10. Ambient Pressure
+  - sensor_id: "SENS_AMB_P_01"
+    canonical_name: "ambient_pressure_bar"
+    description: "External static atmospheric pressure"
+    category: "ENVIRONMENTAL"
+    physical_quantity: "Pressure"
+    standard_unit: "bar"
+    acceptable_units: ["bar", "kpa", "pa", "mbar", "psi"]
+    sampling_rate_hz: 1.0
+    validity_bounds:
+      min_physical: 0.35
+      max_physical: 1.10
+      min_operational: 0.45
+      max_operational: 1.05
+      max_rate_of_change: 0.20 # bar/s
+    sensor_location: "Air data computer pitot-static mast"
+    twin_state_variable: "ambient_pressure_bar"
+    is_critical: false
+    aliases: ["ambient_pressure", "baro_pressure_bar", "static_pressure", "p_amb"]
+
+  # 11. Ambient Air Temperature
+  - sensor_id: "SENS_AMB_T_01"
+    canonical_name: "ambient_temperature_c"
+    description: "Outside air temperature (OAT)"
+    category: "ENVIRONMENTAL"
+    physical_quantity: "Temperature"
+    standard_unit: "celsius"
+    acceptable_units: ["celsius", "kelvin", "fahrenheit", "c", "k", "f"]
+    sampling_rate_hz: 1.0
+    validity_bounds:
+      min_physical: -55.0
+      max_physical: 60.0
+      min_operational: -40.0
+      max_operational: 50.0
+      max_rate_of_change: 2.0 # c/s
+    sensor_location: "Fuselage external OAT probe"
+    twin_state_variable: "ambient_temperature_c"
+    is_critical: false
+    aliases: ["oat", "ambient_temp", "ambient_temp_c", "outside_air_temp_c", "t_amb"]
+
+  # 12. Indicated Airspeed
+  - sensor_id: "SENS_IAS_01"
+    canonical_name: "indicated_airspeed_mps"
+    description: "UAV forward flight indicated airspeed"
+    category: "FLIGHT"
+    physical_quantity: "Speed"
+    standard_unit: "mps"
+    acceptable_units: ["mps", "m/s", "knots", "kts", "km/h", "mph"]
+    sampling_rate_hz: 5.0
+    validity_bounds:
+      min_physical: 0.0
+      max_physical: 120.0
+      min_operational: 0.0
+      max_operational: 80.0
+      max_rate_of_change: 20.0 # mps/s
+    sensor_location: "Pitot static tube"
+    twin_state_variable: "indicated_airspeed_mps"
+    is_critical: false
+    aliases: ["ias", "airspeed", "indicated_airspeed", "v_ias", "flight_speed_mps"]

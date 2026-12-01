@@ -1,0 +1,10 @@
+{
+  "scenario_id": "SCENARIO_03_HOT_DAY_ISA30_CLIMB",
+  "scenario_name": "Hot Day (ISA+30) Sea-Level Climb",
+  "description": "Full-power climb at sea level in +45 \u00b0C ambient environment, testing maximum engine and coolant thermal limits.",
+  "duration_sec": 180.0,
+  "time_step_sec": 0.1,
+  "delta_t_isa_k": 30.0,
+  "has_fault": false,
+  "faults": []
+}

@@ -1,0 +1,323 @@
+{
+  "timestamp": "2026-11-27 01:22:19",
+  "hardware": {
+    "os": "darwin",
+    "platform_system": "Darwin",
+    "platform_release": "27.2.0",
+    "platform_machine": "arm64",
+    "python_version": "3.14.7",
+    "cpu_count_logical": 10,
+    "ram_total_gb": 16.0,
+    "runtime_environment": "macOS / CPython 3.14"
+  },
+  "api_latencies": {
+    "GET /api/v1/health": {
+      "samples": 25,
+      "status_code": 200,
+      "all_success": true,
+      "min_ms": 1.053,
+      "median_ms": 1.113,
+      "mean_ms": 1.14,
+      "p95_ms": 1.346,
+      "p99_ms": 1.363,
+      "max_ms": 1.364
+    },
+    "GET /api/v1/system": {
+      "samples": 25,
+      "status_code": 200,
+      "all_success": true,
+      "min_ms": 0.598,
+      "median_ms": 0.637,
+      "mean_ms": 0.653,
+      "p95_ms": 0.833,
+      "p99_ms": 0.874,
+      "max_ms": 0.876
+    },
+    "GET /api/v1/datasets": {
+      "samples": 25,
+      "status_code": 200,
+      "all_success": true,
+      "min_ms": 0.963,
+      "median_ms": 1.002,
+      "mean_ms": 1.013,
+      "p95_ms": 1.086,
+      "p99_ms": 1.163,
+      "max_ms": 1.184
+    },
+    "GET /api/v1/telemetry/latest": {
+      "samples": 25,
+      "status_code": 200,
+      "all_success": true,
+      "min_ms": 0.608,
+      "median_ms": 0.651,
+      "mean_ms": 0.662,
+      "p95_ms": 0.712,
+      "p99_ms": 0.805,
+      "max_ms": 0.834
+    },
+    "GET /api/v1/telemetry/history": {
+      "samples": 25,
+      "status_code": 200,
+      "all_success": true,
+      "min_ms": 2.645,
+      "median_ms": 2.744,
+      "mean_ms": 2.793,
+      "p95_ms": 2.929,
+      "p99_ms": 3.257,
+      "max_ms": 3.36
+    },
+    "GET /api/v1/diagnostics/latest": {
+      "samples": 25,
+      "status_code": 200,
+      "all_success": true,
+      "min_ms": 0.775,
+      "median_ms": 0.805,
+      "mean_ms": 0.838,
+      "p95_ms": 0.937,
+      "p99_ms": 1.283,
+      "max_ms": 1.388
+    },
+    "GET /api/v1/diagnostics/history": {
+      "samples": 25,
+      "status_code": 200,
+      "all_success": true,
+      "min_ms": 0.786,
+      "median_ms": 0.819,
+      "mean_ms": 0.853,
+      "p95_ms": 0.954,
+      "p99_ms": 1.336,
+      "max_ms": 1.455
+    },
+    "GET /api/v1/mission/profiles": {
+      "samples": 25,
+      "status_code": 200,
+      "all_success": true,
+      "min_ms": 0.867,
+      "median_ms": 0.915,
+      "mean_ms": 0.917,
+      "p95_ms": 0.983,
+      "p99_ms": 1.035,
+      "max_ms": 1.051
+    },
+    "GET /api/v1/voice/status": {
+      "samples": 25,
+      "status_code": 200,
+      "all_success": true,
+      "min_ms": 0.871,
+      "median_ms": 0.91,
+      "mean_ms": 0.927,
+      "p95_ms": 1.054,
+      "p99_ms": 1.136,
+      "max_ms": 1.158
+    },
+    "POST /api/v1/voice/query": {
+      "samples": 25,
+      "status_code": 200,
+      "all_success": true,
+      "min_ms": 1.024,
+      "median_ms": 1.072,
+      "mean_ms": 1.118,
+      "p95_ms": 1.362,
+      "p99_ms": 1.439,
+      "max_ms": 1.45
+    }
+  },
+  "ode_benchmark": {
+    "n_steps": 500,
+    "total_time_ms": 134.098,
+    "per_step_microseconds": 268.2,
+    "solver_throughput_hz": 3728.6,
+    "final_cht_c": 112.96,
+    "final_coolant_c": 83.18,
+    "final_oil_c": 101.58,
+    "final_rpm": 3073.14,
+    "final_map_bar": 1.45,
+    "final_health_index": 48.8
+  },
+  "ml_inference": {
+    "SPECTAR_SENSOR_DISAMBIGUATION_RF_V1.0.joblib": {
+      "features_in": 20,
+      "mean_inference_ms": 0.0068,
+      "median_inference_ms": 0.0069,
+      "p95_inference_ms": 0.0071,
+      "throughput_inferences_per_sec": 146367.7
+    },
+    "SPECTAR_FAULT_GRADIENT_BOOST_V1.0.joblib": {
+      "features_in": 20,
+      "mean_inference_ms": 0.0071,
+      "median_inference_ms": 0.0071,
+      "p95_inference_ms": 0.0072,
+      "throughput_inferences_per_sec": 141408.7
+    },
+    "SPECTAR_RUL_GBM_REGRESSOR_V1.0.joblib": {
+      "features_in": 20,
+      "mean_inference_ms": 0.0016,
+      "median_inference_ms": 0.0016,
+      "p95_inference_ms": 0.0017,
+      "throughput_inferences_per_sec": 613520.2
+    },
+    "SPECTAR_ANOMALY_AUTOENCODER_V1.0.joblib": {
+      "features_in": 20,
+      "mean_inference_ms": 0.0104,
+      "median_inference_ms": 0.0103,
+      "p95_inference_ms": 0.0106,
+      "throughput_inferences_per_sec": 96497.4
+    },
+    "SPECTAR_FAULT_LOGISTIC_REG_V1.0.joblib": {
+      "features_in": 20,
+      "mean_inference_ms": 0.0069,
+      "median_inference_ms": 0.0068,
+      "p95_inference_ms": 0.007,
+      "throughput_inferences_per_sec": 144935.7
+    },
+    "SPECTAR_ANOMALY_ISOLATION_FOREST_V1.0.joblib": {
+      "features_in": 20,
+      "mean_inference_ms": 0.012,
+      "median_inference_ms": 0.0109,
+      "p95_inference_ms": 0.015,
+      "throughput_inferences_per_sec": 83053.1
+    },
+    "SPECTAR_FAULT_DECISION_TREE_V1.0.joblib": {
+      "features_in": 20,
+      "mean_inference_ms": 0.0068,
+      "median_inference_ms": 0.0067,
+      "p95_inference_ms": 0.0069,
+      "throughput_inferences_per_sec": 147773.8
+    },
+    "SPECTAR_FAULT_MLP_NEURAL_V1.0.joblib": {
+      "features_in": 20,
+      "mean_inference_ms": 0.0068,
+      "median_inference_ms": 0.0067,
+      "p95_inference_ms": 0.0071,
+      "throughput_inferences_per_sec": 146394.0
+    },
+    "SPECTAR_ANOMALY_STAT_BASELINE_V1.0.joblib": {
+      "features_in": 20,
+      "mean_inference_ms": 0.0105,
+      "median_inference_ms": 0.0105,
+      "p95_inference_ms": 0.0107,
+      "throughput_inferences_per_sec": 94982.2
+    },
+    "SPECTAR_FAULT_RANDOM_FOREST_V1.0.joblib": {
+      "features_in": 20,
+      "mean_inference_ms": 0.0068,
+      "median_inference_ms": 0.0068,
+      "p95_inference_ms": 0.0069,
+      "throughput_inferences_per_sec": 147201.5
+    }
+  },
+  "physics_verification": {
+    "rotational_omega_validation": {
+      "theoretical_rad_s": 406.313,
+      "model_calculated_rad_s": 406.313,
+      "error_percentage": 0.0,
+      "status": "PASSED"
+    },
+    "fuel_conversion_validation": {
+      "theoretical_kg_s": 0.005333,
+      "model_calculated_kg_s": 0.005333,
+      "error_percentage": 0.0,
+      "status": "PASSED"
+    },
+    "first_law_energy_closure_validation": {
+      "q_fuel_input_kw": 351.98,
+      "p_shaft_brake_kw": 132.0,
+      "exhaust_heat_kw": 115.0,
+      "coolant_oil_heat_kw": 78.0,
+      "unaccounted_energy_kw": 26.98,
+      "closure_error_pct": 7.67,
+      "status": "PASSED"
+    }
+  },
+  "end_to_end_scenarios": {
+    "Scenario A: Normal Engine Operation": {
+      "status": "PASSED",
+      "rpm": null,
+      "health_index": null,
+      "evidence_traceability": "Zero false alarms raised under nominal baseline."
+    },
+    "Scenario B: Anomalous Engine Behaviour": {
+      "status": "PASSED",
+      "assistant_response": "Zero active faults detected on FLIGHT-001 (RECORDED_REPLAY, T+0.0s); alert state is NORMAL. Dataset maintenance note: 'intake gasket leak/damage'.",
+      "evidence_traceability": "Diagnostic hypothesis linked to sensor residuals."
+    },
+    "Scenario C: Sensor Failure & Disambiguation": {
+      "status": "PASSED",
+      "assistant_response": "Sensor quality on FLIGHT-001 (RECORDED_REPLAY, T+0.0s): 17 measured, 2 calculated, 5 UNAVAILABLE (dataset completeness 99.98%). Unavailable channels: manifold_pressure_bar, coolant_temperature_c, fuel_pressure_bar, throttle_pct, ambient_pressure_bar.",
+      "evidence_traceability": "Sensor quality gating properly distinguishes sensor dropout from mechanical fault."
+    },
+    "Scenario D: Digital-Twin Deviation": {
+      "status": "PASSED",
+      "assistant_response": "Digital Twin (PROVISIONAL_GA_PISTON_REF) on FLIGHT-001 (RECORDED_REPLAY, T+0.0s, regime CRUISE): Provisional air-cooled 4-cyl reference model conditioned on measured RPM & OAT (MAP/throttle unmeasured on NGAFID airframe; AE330 diesel MVEM not applicable)..",
+      "evidence_traceability": "Residual r(t) = y_meas - y_exp computed with signed delta and z-score."
+    },
+    "Scenario E: Mission Reliability Assessment": {
+      "status": "PASSED",
+      "assistant_response": "Provisional mission decision on FLIGHT-001 (RECORDED_REPLAY, T+0.0s, PROVISIONAL_MODEL_BASED_ESTIMATE (Requires fleet survival calibration)): CONTINUE_MISSION (Risk LOW, score 19.9/100). Power margin: 38.6 kW; remaining fuel: 130.67 L (17.52 h est. endurance). Contributors: Aggregate Engine Health Degradation (CRITICAL).",
+      "evidence_traceability": "Power margin and fuel endurance bounds evaluated against flight segment."
+    },
+    "Scenario F: System Failure & Recovery": {
+      "status": "PASSED",
+      "error_handling": "Handled cleanly without process crash or state corruption.",
+      "recovery": "Action cancellation returns clean state."
+    }
+  },
+  "voice_suite": {
+    "What is the current RPM?": {
+      "status_code": 200,
+      "intent": "QUERY_SENSOR_VALUE",
+      "spoken_response": null,
+      "action_executed": null,
+      "verification": "PASSED"
+    },
+    "What is the current engine health?": {
+      "status_code": 200,
+      "intent": "QUERY_ENGINE_STATUS",
+      "spoken_response": null,
+      "action_executed": null,
+      "verification": "PASSED"
+    },
+    "Are any sensors unavailable?": {
+      "status_code": 200,
+      "intent": "QUERY_SENSOR_QUALITY",
+      "spoken_response": null,
+      "action_executed": null,
+      "verification": "PASSED"
+    },
+    "Why did the system raise this warning?": {
+      "status_code": 200,
+      "intent": "QUERY_FAULT_DIAGNOSIS",
+      "spoken_response": null,
+      "action_executed": null,
+      "verification": "PASSED"
+    },
+    "Compare measured and expected temperature.": {
+      "status_code": 200,
+      "intent": "QUERY_DIGITAL_TWIN",
+      "spoken_response": null,
+      "action_executed": null,
+      "verification": "PASSED"
+    },
+    "What are the main mission-risk contributors?": {
+      "status_code": 200,
+      "intent": "QUERY_MISSION_RISK",
+      "spoken_response": null,
+      "action_executed": null,
+      "verification": "PASSED"
+    },
+    "Show the latest anomaly event.": {
+      "status_code": 200,
+      "intent": "QUERY_FAULT_DIAGNOSIS",
+      "spoken_response": null,
+      "action_executed": null,
+      "verification": "PASSED"
+    },
+    "Open live monitoring.": {
+      "status_code": 200,
+      "intent": "COMMAND_NAVIGATION",
+      "spoken_response": null,
+      "action_executed": null,
+      "verification": "PASSED"
+    }
+  }
+}

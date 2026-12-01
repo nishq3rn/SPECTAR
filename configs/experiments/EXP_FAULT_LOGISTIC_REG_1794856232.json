@@ -1,0 +1,150 @@
+{
+  "experiment_id": "EXP_FAULT_LOGISTIC_REG_1794856232",
+  "timestamp_utc": "2026-11-16 19:10:32 UTC",
+  "task_name": "FAULT_CLASSIFICATION",
+  "dataset_id": "synthetic_ae330",
+  "source_domain": "AERO_PISTON",
+  "algorithm": "LogisticRegression",
+  "feature_count": 162,
+  "training_sample_count": 10050,
+  "validation_sample_count": 0,
+  "test_sample_count": 3350,
+  "random_seed": 42,
+  "hyperparameters": {
+    "C": 1.0,
+    "class_weight": "balanced"
+  },
+  "metrics": {
+    "accuracy": 0.8299,
+    "balanced_accuracy": 0.8914,
+    "macro_f1": 0.853,
+    "weighted_f1": 0.8131,
+    "macro_precision": 0.9161,
+    "macro_recall": 0.8914,
+    "confusion_matrix": [
+      [
+        400,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        450,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        450,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        450,
+        0,
+        0,
+        0
+      ],
+      [
+        570,
+        0,
+        0,
+        0,
+        180,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        400,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        450
+      ]
+    ],
+    "classes": [
+      "CYLINDER_MISFIRE",
+      "EGT_SENSOR_DRIFT",
+      "INJECTOR_COKING",
+      "INTAKE_RESTRICTION",
+      "NOMINAL",
+      "OIL_PRESSURE_LOSS",
+      "RADIATOR_FOULING"
+    ],
+    "per_class_metrics": {
+      "CYLINDER_MISFIRE": {
+        "precision": 0.4124,
+        "recall": 1.0,
+        "f1_score": 0.5839,
+        "support": 400
+      },
+      "EGT_SENSOR_DRIFT": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 450
+      },
+      "INJECTOR_COKING": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 450
+      },
+      "INTAKE_RESTRICTION": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 450
+      },
+      "NOMINAL": {
+        "precision": 1.0,
+        "recall": 0.24,
+        "f1_score": 0.3871,
+        "support": 750
+      },
+      "OIL_PRESSURE_LOSS": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 400
+      },
+      "RADIATOR_FOULING": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 450
+      }
+    }
+  },
+  "primary_metric_name": "macro_f1",
+  "primary_metric_val": 0.853,
+  "training_duration_s": 0.1721510887145996,
+  "artifact_path": "artifacts/models/validated/SPECTAR_FAULT_LOGISTIC_REG_V1.0.joblib",
+  "artifact_checksum": "62356b9df46f0ec0d2b41aa7562d39da97f30ab551ba91a2b3f4efed4c3f3b5d",
+  "split_strategy": "ChronologicalScenarioSplit",
+  "status": "SUCCESS"
+}

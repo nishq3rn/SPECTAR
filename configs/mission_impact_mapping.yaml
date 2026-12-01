@@ -1,0 +1,75 @@
+# PROJECT SPECTAR - Phase 10 Engine-Health-to-Mission Impact Mapping
+# Defines causal relationships between diagnostic evidence and mission operational consequences.
+
+version: "1.0.0"
+
+impact_mappings:
+  - mapping_id: "IMPACT_OIL_PRESS_LOSS"
+    fault_code: "FAULT_OIL_PRESS_LOSS"
+    subsystem: "LUBRICATION"
+    affected_segments: ["ALL_SEGMENTS"]
+    mission_impact_type: "IMMEDIATE_ABORT_REQUIRED"
+    operational_constraint: "Immediate in-flight power reduction; declare pan-pan / mayday; execute forced landing or return-to-base."
+    engineering_rationale: "Hydrodynamic journal bearing film collapses when delivery index < 2.0 bar/kRPM. Catastrophic engine seizure occurs within 60-120 seconds."
+    severity_level: "EMERGENCY"
+    uncertainty_multiplier: 0.10
+
+  - mapping_id: "IMPACT_RAD_FOULING"
+    fault_code: "FAULT_RAD_FOULING"
+    subsystem: "COOLING"
+    affected_segments: ["CLIMB", "TAKEOFF"]
+    mission_impact_type: "SUSTAINED_LOAD_RESTRICTION"
+    operational_constraint: "Prohibit high-power prolonged climb; step-climb with cooling level-offs; increase airspeed to boost ram air."
+    engineering_rationale: "Radiator fouling degrades heat transfer (UA). Under high power climb, coolant temperature breaches 105 C boiling limit."
+    severity_level: "WARNING"
+    uncertainty_multiplier: 0.20
+
+  - mapping_id: "IMPACT_COOLANT_LEAK"
+    fault_code: "FAULT_COOLANT_LEAK"
+    subsystem: "COOLING"
+    affected_segments: ["ALL_SEGMENTS"]
+    mission_impact_type: "IMMEDIATE_ABORT_REQUIRED"
+    operational_constraint: "Immediate precautionary descent; throttle to minimum continuous; divert to nearest suitable recovery airfield."
+    engineering_rationale: "Rapid fluid mass depletion leads to steam pocket formation and uncooled cylinder head thermal runaway."
+    severity_level: "CRITICAL"
+    uncertainty_multiplier: 0.15
+
+  - mapping_id: "IMPACT_INTAKE_RESTRICTION"
+    fault_code: "FAULT_INTAKE_RESTRICTION"
+    subsystem: "INDUCTION"
+    affected_segments: ["TAKEOFF", "CLIMB"]
+    mission_impact_type: "POWER_MARGIN_DEFICIT"
+    operational_constraint: "Maximum takeoff power unobtainable; derate payload capacity or extend runway requirement; engage alternate air door."
+    engineering_rationale: "Negative intake manifold pressure residual limits peak mass airflow (dot_m_air), truncating max available brake power."
+    severity_level: "CAUTION"
+    uncertainty_multiplier: 0.25
+
+  - mapping_id: "IMPACT_INJECTOR_COKING"
+    fault_code: "FAULT_INJECTOR_COKING"
+    subsystem: "FUEL"
+    affected_segments: ["CRUISE", "LOITER"]
+    mission_impact_type: "FUEL_CONSUMPTION_UNCERTAINTY"
+    operational_constraint: "Monitor fuel consumption rate closely; re-calculate point of no return (PNR); increase mission fuel reserve margin by 15%."
+    engineering_rationale: "Distorted injector spray pattern degrades combustion efficiency and increases Brake Specific Fuel Consumption (BSFC)."
+    severity_level: "WARNING"
+    uncertainty_multiplier: 0.30
+
+  - mapping_id: "IMPACT_GOVERNOR_HUNTING"
+    fault_code: "FAULT_GOVERNOR_HUNTING"
+    subsystem: "MECHANICAL"
+    affected_segments: ["CRUISE", "LOITER"]
+    mission_impact_type: "PRECISION_STATION_KEEPING_CONSTRAINT"
+    operational_constraint: "Avoid resonant governor RPM bands; adjust cruise pitch lever setpoint; sensor payload stabilization may be degraded."
+    engineering_rationale: "Propeller governor hydraulic oscillation (1-3 Hz) introduces oscillatory thrust ripple and aircraft pitch perturbation."
+    severity_level: "CAUTION"
+    uncertainty_multiplier: 0.20
+
+  - mapping_id: "IMPACT_SENSOR_DROPOUT"
+    fault_code: "FAULT_SENSOR_DROPOUT_OR_STUCK"
+    subsystem: "INSTRUMENTATION"
+    affected_segments: ["ALL_SEGMENTS"]
+    mission_impact_type: "CONFIDENCE_DEGRADATION"
+    operational_constraint: "Switch to analytical observer estimates; degrade diagnostic confidence; restrict flight in severe icing or night IMC."
+    engineering_rationale: "Telemetry channel loss increases epistemic uncertainty and restricts automated FADEC health monitoring fidelity."
+    severity_level: "CAUTION"
+    uncertainty_multiplier: 0.40

@@ -1,0 +1,19 @@
+{
+  "scenario_id": "SCENARIO_08_INTAKE_RESTRICTION",
+  "scenario_name": "Intake Air Cleaner Severe Restriction",
+  "description": "Air cleaner restriction of 0.18 bar delta-P at t=60s, forcing turbocharger to work against vacuum.",
+  "duration_sec": 180.0,
+  "time_step_sec": 0.1,
+  "delta_t_isa_k": 0.0,
+  "has_fault": true,
+  "faults": [
+    {
+      "fault_id": "INTAKE_RESTRICTION",
+      "fault_type": "PHYSICAL_ENGINE_FAULT",
+      "target_component": "intake_filter",
+      "onset_time_sec": 60.0,
+      "progression_type": "LINEAR_RAMP",
+      "target_severity": 1.0
+    }
+  ]
+}

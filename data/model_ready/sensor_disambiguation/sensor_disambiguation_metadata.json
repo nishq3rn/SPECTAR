@@ -1,0 +1,13 @@
+{
+  "task_id": "TASK_3_SENSOR_DISAMBIGUATION",
+  "task_name": "Sensor Error vs Physical Degradation Disambiguation",
+  "record_count": 6600,
+  "feature_count": 175,
+  "origin_counts": {
+    "NOMINAL": 3000,
+    "PHYSICAL_PLANT_FAULT": 1800,
+    "SENSOR_FAULT": 1800
+  },
+  "parquet_path": "data/model_ready/sensor_disambiguation/sensor_disambiguation_model_ready.parquet",
+  "csv_sample_path": "data/model_ready/sensor_disambiguation/sensor_disambiguation_model_ready.csv"
+}

@@ -1,0 +1,38 @@
+{
+  "experiment_id": "EXP_ANOM_STAT_1794856231",
+  "timestamp_utc": "2026-11-16 19:10:31 UTC",
+  "task_name": "ANOMALY_DETECTION",
+  "dataset_id": "synthetic_and_real_aero",
+  "source_domain": "AERO_PISTON",
+  "algorithm": "StatisticalRobustZScore",
+  "feature_count": 243,
+  "training_sample_count": 8720,
+  "validation_sample_count": 0,
+  "test_sample_count": 3250,
+  "random_seed": 42,
+  "hyperparameters": {
+    "calibrated_threshold": 12.6844
+  },
+  "metrics": {
+    "f1_score": 0.4118,
+    "precision": 0.2593,
+    "recall": 1.0,
+    "false_positive_rate": 0.902,
+    "false_negative_rate": 0.0,
+    "roc_auc": 0.3202,
+    "pr_auc": 0.1704,
+    "confusion_matrix": {
+      "true_negatives": 242,
+      "false_positives": 2228,
+      "false_negatives": 0,
+      "true_positives": 780
+    }
+  },
+  "primary_metric_name": "f1_score",
+  "primary_metric_val": 0.4118,
+  "training_duration_s": 0.03142404556274414,
+  "artifact_path": "artifacts/models/validated/SPECTAR_ANOMALY_STAT_BASELINE_V1.0.joblib",
+  "artifact_checksum": "17b89c99f6a6d66f0311643846cb7ddaef87a393467a0487a76a251590d5e0a3",
+  "split_strategy": "ChronologicalScenarioSplit",
+  "status": "SUCCESS"
+}

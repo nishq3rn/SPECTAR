@@ -1,0 +1,10 @@
+{
+  "scenario_id": "SCENARIO_01_NOMINAL_FLIGHT",
+  "scenario_name": "Nominal MALE UAV Flight Profile",
+  "description": "Nominal multi-phase mission: ground roll, takeoff climb to 3,000 m (9,842 ft), cruise, and descent.",
+  "duration_sec": 300.0,
+  "time_step_sec": 0.1,
+  "delta_t_isa_k": 0.0,
+  "has_fault": false,
+  "faults": []
+}

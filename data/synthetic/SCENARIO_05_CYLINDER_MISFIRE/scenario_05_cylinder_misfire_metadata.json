@@ -1,0 +1,19 @@
+{
+  "scenario_id": "SCENARIO_05_CYLINDER_MISFIRE",
+  "scenario_name": "Cylinder 3 Intermittent/Severe Misfire",
+  "description": "Sudden 90% loss of combustion efficiency in cylinder 3 at t=60s, causing localized EGT drop and vibration spike.",
+  "duration_sec": 160.0,
+  "time_step_sec": 0.1,
+  "delta_t_isa_k": 0.0,
+  "has_fault": true,
+  "faults": [
+    {
+      "fault_id": "CYLINDER_3_MISFIRE",
+      "fault_type": "PHYSICAL_ENGINE_FAULT",
+      "target_component": "cylinder_3",
+      "onset_time_sec": 60.0,
+      "progression_type": "STEP",
+      "target_severity": 1.0
+    }
+  ]
+}

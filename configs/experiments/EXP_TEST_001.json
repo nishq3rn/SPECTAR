@@ -1,0 +1,26 @@
+{
+  "experiment_id": "EXP_TEST_001",
+  "timestamp_utc": "2026-11-17 00:00:00 UTC",
+  "task_name": "FAULT_CLASSIFICATION",
+  "dataset_id": "synthetic_ae330",
+  "source_domain": "AERO_PISTON",
+  "algorithm": "RandomForestClassifier",
+  "feature_count": 15,
+  "training_sample_count": 100,
+  "validation_sample_count": 20,
+  "test_sample_count": 30,
+  "random_seed": 42,
+  "hyperparameters": {
+    "n_estimators": 50
+  },
+  "metrics": {
+    "macro_f1": 0.88
+  },
+  "primary_metric_name": "macro_f1",
+  "primary_metric_val": 0.88,
+  "training_duration_s": 1.23,
+  "artifact_path": "artifacts/test.joblib",
+  "artifact_checksum": "abc123",
+  "split_strategy": "GroupKFold",
+  "status": "SUCCESS"
+}

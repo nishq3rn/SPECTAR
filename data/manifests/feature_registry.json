@@ -1,0 +1,574 @@
+{
+  "FEAT_STAT_ROLL_MEAN_10": {
+    "name": "rolling_mean_10",
+    "category": "STATISTICAL",
+    "description": "Causal rolling mean over 10 samples to filter high-frequency sensor flutter",
+    "inputs": [
+      "<any_numeric_channel>"
+    ],
+    "semantic_inputs": [
+      "<any_semantic_input>"
+    ],
+    "formula": "mean(x[k-9:k])",
+    "unit": "Same as input channel",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_STAT_ROLL_STD_10": {
+    "name": "rolling_std_10",
+    "category": "STATISTICAL",
+    "description": "Causal rolling standard deviation over 10 samples measuring signal dispersion",
+    "inputs": [
+      "<any_numeric_channel>"
+    ],
+    "semantic_inputs": [
+      "<any_semantic_input>"
+    ],
+    "formula": "sqrt(1/(N-1) * sum((x_i - x_bar)^2))",
+    "unit": "Same as input channel",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_STAT_ROLL_RANGE_10": {
+    "name": "rolling_range_10",
+    "category": "STATISTICAL",
+    "description": "Peak-to-peak amplitude range over 10 samples",
+    "inputs": [
+      "<any_numeric_channel>"
+    ],
+    "semantic_inputs": [
+      "<any_semantic_input>"
+    ],
+    "formula": "max(x[k-9:k]) - min(x[k-9:k])",
+    "unit": "Same as input channel",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_STAT_ROLL_CV_10": {
+    "name": "rolling_cv_10",
+    "category": "STATISTICAL",
+    "description": "Dimensionless coefficient of variation (relative dispersion)",
+    "inputs": [
+      "<any_numeric_channel>"
+    ],
+    "semantic_inputs": [
+      "<any_semantic_input>"
+    ],
+    "formula": "std(x) / abs(mean(x))",
+    "unit": "ratio",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_TEMP_FIRST_DIFF": {
+    "name": "first_difference",
+    "category": "TEMPORAL",
+    "description": "First backward difference delta x = x[k] - x[k-1]",
+    "inputs": [
+      "<any_numeric_channel>"
+    ],
+    "semantic_inputs": [
+      "<any_semantic_input>"
+    ],
+    "formula": "x[k] - x[k-1]",
+    "unit": "Same as input channel",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_TEMP_RATE_OF_CHANGE": {
+    "name": "rate_of_change",
+    "category": "TEMPORAL",
+    "description": "Causal time derivative dx/dt",
+    "inputs": [
+      "<channel>",
+      "timestamp"
+    ],
+    "semantic_inputs": [
+      "<channel>",
+      "time_sec"
+    ],
+    "formula": "(x[k] - x[k-1]) / dt",
+    "unit": "unit/sec",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_TEMP_LINEAR_TREND_10": {
+    "name": "rolling_linear_trend_10",
+    "category": "TEMPORAL",
+    "description": "Linear regression slope over past 10 samples",
+    "inputs": [
+      "<any_numeric_channel>"
+    ],
+    "semantic_inputs": [
+      "<any_semantic_input>"
+    ],
+    "formula": "cov(k, x) / var(k)",
+    "unit": "unit/sample",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_THERM_CHT_SPREAD": {
+    "name": "cht_spread_c",
+    "category": "THERMAL",
+    "description": "Multi-cylinder head temperature dispersion",
+    "inputs": [
+      "E1 CHT1..4",
+      "cht_1..4_c"
+    ],
+    "semantic_inputs": [
+      "cht_1_c",
+      "cht_2_c",
+      "cht_3_c",
+      "cht_4_c"
+    ],
+    "formula": "max(CHT_1..4) - min(CHT_1..4)",
+    "unit": "\u00b0C",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_THERM_EGT_SPREAD": {
+    "name": "egt_spread_c",
+    "category": "THERMAL",
+    "description": "Multi-cylinder exhaust gas temperature dispersion",
+    "inputs": [
+      "E1 EGT1..4",
+      "egt_1..4_c"
+    ],
+    "semantic_inputs": [
+      "egt_1_c",
+      "egt_2_c",
+      "egt_3_c",
+      "egt_4_c"
+    ],
+    "formula": "max(EGT_1..4) - min(EGT_1..4)",
+    "unit": "\u00b0C",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_THERM_EGT_TO_CHT_RATIO": {
+    "name": "egt_to_cht_ratio",
+    "category": "THERMAL",
+    "description": "Ratio of exhaust gas temperature to cylinder head temperature",
+    "inputs": [
+      "egt_avg_c",
+      "cht_avg_c"
+    ],
+    "semantic_inputs": [
+      "egt_avg_c",
+      "cht_avg_c"
+    ],
+    "formula": "T_egt / T_cht",
+    "unit": "ratio",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_THERM_OIL_COOLANT_DIFF": {
+    "name": "oil_to_coolant_diff_c",
+    "category": "THERMAL",
+    "description": "Temperature differential between oil sump and coolant jacket",
+    "inputs": [
+      "oil_temperature_c",
+      "coolant_temperature_c"
+    ],
+    "semantic_inputs": [
+      "oil_temperature_c",
+      "coolant_temperature_c"
+    ],
+    "formula": "T_oil - T_cool",
+    "unit": "\u00b0C",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_THERM_COOLANT_AMBIENT_LIFT": {
+    "name": "coolant_to_ambient_lift_c",
+    "category": "THERMAL",
+    "description": "Radiator heat rejection temperature driving potential",
+    "inputs": [
+      "coolant_temperature_c",
+      "ambient_temperature_c"
+    ],
+    "semantic_inputs": [
+      "coolant_temperature_c",
+      "ambient_temperature_c"
+    ],
+    "formula": "T_cool - T_amb",
+    "unit": "\u00b0C",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_MECH_RPM_STABILITY": {
+    "name": "rpm_stability_cv_10",
+    "category": "MECHANICAL",
+    "description": "Crankshaft angular velocity stability coefficient",
+    "inputs": [
+      "engine_speed_rpm",
+      "E1 RPM",
+      "rpm"
+    ],
+    "semantic_inputs": [
+      "engine_speed_rpm"
+    ],
+    "formula": "std(RPM_10) / mean(RPM_10)",
+    "unit": "ratio",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_MECH_ROTATIONAL_ACCEL": {
+    "name": "rotational_accel_rad_s2",
+    "category": "MECHANICAL",
+    "description": "Crankshaft angular acceleration d(omega)/dt",
+    "inputs": [
+      "engine_speed_rpm",
+      "time_sec"
+    ],
+    "semantic_inputs": [
+      "engine_speed_rpm",
+      "time_sec"
+    ],
+    "formula": "d(omega)/dt",
+    "unit": "rad/s^2",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_MECH_VIBRATION_RMS": {
+    "name": "vibration_rms_10",
+    "category": "MECHANICAL",
+    "description": "Rolling root-mean-square structural vibration amplitude",
+    "inputs": [
+      "vibration_g"
+    ],
+    "semantic_inputs": [
+      "vibration_g"
+    ],
+    "formula": "sqrt(mean(v^2))",
+    "unit": "g",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_PRES_BOOST_RATIO": {
+    "name": "boost_pressure_ratio",
+    "category": "PRESSURE",
+    "description": "Turbocharger compressor pressure ratio P_im / P_amb",
+    "inputs": [
+      "manifold_pressure_bar",
+      "ambient_pressure_bar"
+    ],
+    "semantic_inputs": [
+      "manifold_pressure_bar",
+      "ambient_pressure_bar"
+    ],
+    "formula": "P_im / P_amb",
+    "unit": "ratio",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_PRES_OIL_PRESSURE_TO_RPM": {
+    "name": "oil_pressure_to_rpm_ratio",
+    "category": "PRESSURE",
+    "description": "Normalized lubrication gallery pressure delivery index",
+    "inputs": [
+      "oil_pressure_bar",
+      "engine_speed_rpm"
+    ],
+    "semantic_inputs": [
+      "oil_pressure_bar",
+      "engine_speed_rpm"
+    ],
+    "formula": "P_oil / (RPM / 1000)",
+    "unit": "bar/kRPM",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_FUEL_FLOW_PER_KRPM": {
+    "name": "fuel_per_krpm",
+    "category": "FUEL",
+    "description": "Fuel delivery volume normalized by engine rotational speed",
+    "inputs": [
+      "fuel_flow_lph",
+      "engine_speed_rpm"
+    ],
+    "semantic_inputs": [
+      "fuel_flow_lph",
+      "engine_speed_rpm"
+    ],
+    "formula": "(Fuel_Lph) / (RPM / 1000)",
+    "unit": "L/(h*kRPM)",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_COND_REGIME": {
+    "name": "operating_regime",
+    "category": "OPERATING_CONDITION",
+    "description": "Discrete engine operational flight phase (IDLE, CLIMB, CRUISE, LOITER, DESCENT, TAKEOFF)",
+    "inputs": [
+      "engine_speed_rpm",
+      "throttle_pct"
+    ],
+    "semantic_inputs": [
+      "engine_speed_rpm",
+      "throttle_pct"
+    ],
+    "formula": "RegimeDecisionTree(RPM, Throttle, RoC)",
+    "unit": "categorical",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_COND_CHT_RESIDUAL": {
+    "name": "cht_avg_c_cond_residual",
+    "category": "OPERATING_CONDITION",
+    "description": "Cylinder head temperature deviation from expected regime baseline",
+    "inputs": [
+      "cht_avg_c",
+      "operating_regime"
+    ],
+    "semantic_inputs": [
+      "cht_avg_c",
+      "operating_regime"
+    ],
+    "formula": "T_cht - Baseline(Regime)",
+    "unit": "\u00b0C",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_COND_OIL_P_RESIDUAL": {
+    "name": "oil_pressure_bar_cond_residual",
+    "category": "OPERATING_CONDITION",
+    "description": "Oil pressure deviation from expected regime baseline",
+    "inputs": [
+      "oil_pressure_bar",
+      "operating_regime"
+    ],
+    "semantic_inputs": [
+      "oil_pressure_bar",
+      "operating_regime"
+    ],
+    "formula": "P_oil - Baseline(Regime)",
+    "unit": "bar",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_CROSS_MAP_TO_THROTTLE": {
+    "name": "map_to_throttle_ratio",
+    "category": "CROSS_SENSOR",
+    "description": "Intake manifold pressure normalized by throttle lever demand",
+    "inputs": [
+      "manifold_pressure_bar",
+      "throttle_pct"
+    ],
+    "semantic_inputs": [
+      "manifold_pressure_bar",
+      "throttle_pct"
+    ],
+    "formula": "P_im / (Throttle / 100)",
+    "unit": "bar/ratio",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_CROSS_FUEL_TO_MAP": {
+    "name": "fuel_to_map_ratio",
+    "category": "CROSS_SENSOR",
+    "description": "Fuel flow rate normalized by manifold boost pressure",
+    "inputs": [
+      "fuel_flow_lph",
+      "manifold_pressure_bar"
+    ],
+    "semantic_inputs": [
+      "fuel_flow_lph",
+      "manifold_pressure_bar"
+    ],
+    "formula": "Fuel_Flow / P_im",
+    "unit": "L/(h*bar)",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": false,
+    "domains": [
+      "ALL"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_REF_RPM_RESIDUAL": {
+    "name": "rpm_model_residual",
+    "category": "REFERENCE_MODEL",
+    "description": "Engine speed deviation from Austro AE330 governor prediction",
+    "inputs": [
+      "engine_speed_rpm",
+      "throttle_pct"
+    ],
+    "semantic_inputs": [
+      "engine_speed_rpm",
+      "throttle_pct"
+    ],
+    "formula": "RPM_measured - RPM_AE330(Throttle)",
+    "unit": "RPM",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": true,
+    "domains": [
+      "synthetic_ae330",
+      "ngafid_fleet",
+      "root_engine_dataset"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_REF_MAP_RESIDUAL": {
+    "name": "map_model_residual",
+    "category": "REFERENCE_MODEL",
+    "description": "Manifold pressure deviation from Austro AE330 turbo model prediction",
+    "inputs": [
+      "manifold_pressure_bar",
+      "throttle_pct",
+      "engine_speed_rpm"
+    ],
+    "semantic_inputs": [
+      "manifold_pressure_bar",
+      "throttle_pct",
+      "engine_speed_rpm"
+    ],
+    "formula": "MAP_measured - MAP_AE330(Throttle, RPM, Alt)",
+    "unit": "bar",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": true,
+    "domains": [
+      "synthetic_ae330",
+      "ngafid_fleet",
+      "root_engine_dataset"
+    ],
+    "complexity": "O(1)"
+  },
+  "FEAT_REF_OIL_P_RESIDUAL": {
+    "name": "oil_pressure_model_residual",
+    "category": "REFERENCE_MODEL",
+    "description": "Oil pressure deviation from Austro AE330 Hagen-Poiseuille hydraulic model",
+    "inputs": [
+      "oil_pressure_bar",
+      "engine_speed_rpm",
+      "oil_temperature_c"
+    ],
+    "semantic_inputs": [
+      "oil_pressure_bar",
+      "engine_speed_rpm",
+      "oil_temperature_c"
+    ],
+    "formula": "P_oil_measured - P_oil_AE330(RPM, T_oil)",
+    "unit": "bar",
+    "is_causal": true,
+    "is_realtime": true,
+    "requires_ref_model": true,
+    "domains": [
+      "synthetic_ae330",
+      "ngafid_fleet",
+      "root_engine_dataset"
+    ],
+    "complexity": "O(1)"
+  }
+}

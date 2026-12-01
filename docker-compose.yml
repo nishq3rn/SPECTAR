@@ -1,0 +1,54 @@
+# ==============================================================================
+# PROJECT SPECTAR - Unified Docker Compose Orchestration Manifest
+# System: AI-Enabled Real-Time Digital Twin System for Health Monitoring,
+#         Fault Prediction and Mission Reliability of Aero-Piston Engines in MALE UAVs
+# ==============================================================================
+
+version: '3.8'
+
+services:
+  spectar-gateway:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: spectar-propulsion-gateway
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - SPECTAR_ENV=production
+      - SPECTAR_DEBUG=false
+      - SPECTAR_API_HOST=0.0.0.0
+      - SPECTAR_API_PORT=8000
+      - SPECTAR_API_PREFIX=/api/v1
+      - SPECTAR_TARGET_ENGINE=AUSTRO_E4P_AE330
+      - SPECTAR_TARGET_ENGINE_CERT=EASA.E.200 Issue 12
+      - SPECTAR_SQLITE_PATH=/app/data/spectar.db
+      - SPECTAR_LOG_DIR=/app/logs
+      - SPECTAR_LOG_LEVEL=INFO
+      - SPECTAR_STRUCTURED_JSON_LOGGING=true
+    volumes:
+      # Persist SQLite operational database and backup snapshots across container restarts
+      - spectar-data:/app/data
+      # Persist structured audit and flight diagnostic logs
+      - spectar-logs:/app/logs
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    deploy:
+      resources:
+        limits:
+          cpus: '2.0'
+          memory: 1024M
+        reservations:
+          cpus: '0.5'
+          memory: 256M
+
+volumes:
+  spectar-data:
+    name: spectar_operational_data
+  spectar-logs:
+    name: spectar_flight_logs

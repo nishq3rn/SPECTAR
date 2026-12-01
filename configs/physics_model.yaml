@@ -1,0 +1,56 @@
+# PROJECT SPECTAR - Physics-Based Engine Model Configuration
+# High-fidelity Mean Value Engine Model (MVEM) & Real-Time Observer Core
+
+solver:
+  default_integrator: "RK4"             # "RK4" (Runge-Kutta 4th order) or "EULER_SEMI_IMPLICIT"
+  default_time_step_s: 0.05             # 20.0 Hz internal physics sub-cycling
+  max_allowable_step_s: 0.50            # Telemetry gap threshold triggering sub-cycling
+  min_allowable_step_s: 0.001           # Smallest numerical step
+  sub_cycle_threshold_s: 0.10           # Telemetry intervals > 0.1s are sub-cycled at default_time_step_s
+  max_sub_cycles: 50                    # Safety clamp to prevent infinite loops during large telemetry gaps
+
+atmosphere:
+  standard_sea_level_pressure_pa: 101325.0
+  standard_sea_level_temp_k: 288.15
+  temperature_lapse_rate_k_per_m: 0.0065
+  specific_gas_constant_j_kg_k: 287.05
+  gravitational_acceleration_m_s2: 9.80665
+  troposphere_ceiling_m: 11000.0
+
+friction_model:
+  correlation_type: "MILLINGTON_HARTLES" # Millington & Hartles diesel FMEP correlation
+  c0_base_fmep_bar: 0.40                # Base hydrodynamic and boundary friction
+  c1_pmax_factor: 0.0055                # Cylinder peak firing pressure load factor
+  c2_piston_speed_factor: 0.085         # Linear piston speed friction factor
+  c3_piston_speed_sq_factor: 0.012      # Quadratic piston ring viscous drag factor
+  pumping_ratio_k: 0.85                 # PMEP differential scaling factor
+
+intake_and_compressor:
+  manifold_volume_m3: 0.0035            # Intake manifold + charge cooler volume
+  compressor_time_constant_s: 0.25      # Turbocharger rotational spool inertia lag
+  volumetric_efficiency_base: 0.88      # Baseline 4-valve diesel volumetric efficiency
+  intercooler_effectiveness: 0.82       # Air-to-air heat rejection efficiency
+  intercooler_pressure_drop_bar: 0.04   # Baseline pressure drop across charge cooler
+
+thermal_network:
+  oil_pump_delivery_lpm_per_1000rpm: 12.0 # Lubrication gear pump displacement rate
+  oil_relief_valve_crack_pressure_bar: 5.5 # Internal pressure relief threshold
+  oil_viscosity_ref_cst_at_40c: 68.0     # AeroShell Oil Diesel Ultra (SAE 5W-30)
+  oil_viscosity_ref_cst_at_100c: 11.8
+
+residual_thresholds:
+  rpm_warning_delta: 150.0              # RPM mismatch threshold
+  rpm_critical_delta: 350.0
+  map_warning_delta_bar: 0.20           # Boost / MAP mismatch threshold
+  map_critical_delta_bar: 0.45
+  coolant_temp_warning_delta_c: 12.0    # Coolant mismatch threshold
+  coolant_temp_critical_delta_c: 25.0
+  oil_press_warning_delta_bar: 0.60     # Oil pressure mismatch threshold
+  oil_press_critical_delta_bar: 1.20
+  egt_spread_warning_delta_c: 65.0      # Multi-cylinder EGT dispersion threshold
+  egt_spread_critical_delta_c: 120.0
+
+uncertainty_weights:
+  sensor_measurement_variance: 0.02
+  model_simplification_variance: 0.03
+  environmental_input_variance: 0.01

@@ -1,0 +1,41 @@
+{
+  "dataset_id": "alfa_uav",
+  "dataset_name": "ALFA Autonomous UAV Failure Dataset",
+  "evidentiary_tier": "TIER_1_REAL_FLIGHT_EVIDENCE",
+  "timestamp_column": "time_sec",
+  "timestamp_unit": "seconds",
+  "nominal_sampling_rate_hz": 10.0,
+  "grouping_key": "flight_sequence_id",
+  "monitored_channels": {
+    "linear_accel_x": {"standard_name": "linear_accel_x_m_s2", "original_unit": "m/s^2", "target_unit": "m/s^2", "conversion": "none"},
+    "linear_accel_y": {"standard_name": "linear_accel_y_m_s2", "original_unit": "m/s^2", "target_unit": "m/s^2", "conversion": "none"},
+    "linear_accel_z": {"standard_name": "linear_accel_z_m_s2", "original_unit": "m/s^2", "target_unit": "m/s^2", "conversion": "none"},
+    "angular_vel_x": {"standard_name": "angular_vel_roll_rad_s", "original_unit": "rad/s", "target_unit": "rad/s", "conversion": "none"},
+    "angular_vel_y": {"standard_name": "angular_vel_pitch_rad_s", "original_unit": "rad/s", "target_unit": "rad/s", "conversion": "none"},
+    "angular_vel_z": {"standard_name": "angular_vel_yaw_rad_s", "original_unit": "rad/s", "target_unit": "rad/s", "conversion": "none"},
+    "gps_vel_x": {"standard_name": "vel_north_m_s", "original_unit": "m/s", "target_unit": "m/s", "conversion": "none"},
+    "gps_vel_y": {"standard_name": "vel_east_m_s", "original_unit": "m/s", "target_unit": "m/s", "conversion": "none"},
+    "gps_vel_z": {"standard_name": "vel_down_m_s", "original_unit": "m/s", "target_unit": "m/s", "conversion": "none"}
+  },
+  "plausibility_bounds": {
+    "linear_accel_z_m_s2": {"min": -40.0, "max": 40.0, "hard_max": 60.0},
+    "angular_vel_pitch_rad_s": {"min": -6.0, "max": 6.0, "hard_max": 10.0}
+  },
+  "derived_features": [
+    "total_imu_accel_norm_g",
+    "airspeed_magnitude_m_s",
+    "sink_rate_m_s"
+  ],
+  "missingness_policy": {
+    "max_interpolation_gap_seconds": 1.0,
+    "interpolation_method": "forward_fill",
+    "create_indicator_columns": false
+  },
+  "split_policy": {
+    "strategy": "grouped_flight_sequence",
+    "train_ratio": 0.70,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+    "random_seed": 42
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "task_id": "TASK_1_ANOMALY_DETECTION",
+  "task_name": "Unsupervised Engine Anomaly Detection",
+  "record_count": 13000,
+  "feature_count": 267,
+  "sources": [
+    "SCENARIO_01",
+    "root_engine_dataset",
+    "ngafid_fleet"
+  ],
+  "parquet_path": "data/model_ready/anomaly_detection/anomaly_detection_model_ready.parquet",
+  "csv_sample_path": "data/model_ready/anomaly_detection/anomaly_detection_model_ready.csv"
+}

@@ -1,0 +1,14 @@
+dataset_id,channel,outlier_count,outlier_pct,min_val,max_val
+root_engine_dataset,engine_rpm,0,0.0,0.0,2707.8
+root_engine_dataset,cht_c,0,0.0,14.19,203.36
+root_engine_dataset,egt_c,0,0.0,14.99,833.29
+root_engine_dataset,oil_pressure_bar,0,0.0,0.0,6.252
+engine_fault_db,engine_rpm,0,0.0,1066.452,5013.402
+marine_engine,cyl_1_pmax_bar,0,0.0,63.69,118.939
+marine_engine,engine_rpm,0,0.0,261.56,403.75
+nasa_cmapss,t24_c,20631,100.0,83.0778,84.9222
+nasa_cmapss,p30_bar,0,0.0,37.9108,38.339
+alfa_uav,imu_accel_norm_g,0,0.0,0.2776,2.0611
+ngafid_fleet,engine_rpm,0,0.0,0.0,2866.9
+ngafid_fleet,cht_1_c,13,0.004,-9.1111,232.4944
+ngafid_fleet,oil_pressure_bar,4013,1.209,-0.0758,7.2236

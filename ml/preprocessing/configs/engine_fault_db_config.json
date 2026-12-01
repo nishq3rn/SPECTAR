@@ -1,0 +1,45 @@
+{
+  "dataset_id": "engine_fault_db",
+  "dataset_name": "EngineFaultDB Laboratory Spark-Ignition Benchmark",
+  "evidentiary_tier": "TIER_2_GROUND_TEST_BENCH",
+  "timestamp_column": null,
+  "timestamp_unit": null,
+  "nominal_sampling_rate_hz": null,
+  "grouping_key": "record_id",
+  "monitored_channels": {
+    "RPM": {"standard_name": "engine_rpm", "original_unit": "RPM", "target_unit": "RPM", "conversion": "none"},
+    "MAP": {"standard_name": "manifold_pressure_kpa", "original_unit": "V", "target_unit": "kPa", "conversion": "(x - 0.4) / 4.0 * 100.0 + 20.0"},
+    "TPS": {"standard_name": "throttle_percent", "original_unit": "V", "target_unit": "%", "conversion": "(x - 0.5) / 4.0 * 100.0"},
+    "Power": {"standard_name": "brake_power_kw", "original_unit": "kW", "target_unit": "kW", "conversion": "none"},
+    "Force": {"standard_name": "brake_force_n", "original_unit": "N", "target_unit": "N", "conversion": "none"},
+    "Consumption L/H": {"standard_name": "fuel_flow_l_h", "original_unit": "L/h", "target_unit": "L/h", "conversion": "none"},
+    "Lambda": {"standard_name": "exhaust_lambda", "original_unit": "ratio", "target_unit": "ratio", "conversion": "none"},
+    "AFR": {"standard_name": "air_fuel_ratio", "original_unit": "ratio", "target_unit": "ratio", "conversion": "none"},
+    "CO": {"standard_name": "co_emissions_pct", "original_unit": "%", "target_unit": "%", "conversion": "none"},
+    "HC": {"standard_name": "hc_emissions_ppm", "original_unit": "ppm", "target_unit": "ppm", "conversion": "none"},
+    "CO2": {"standard_name": "co2_emissions_pct", "original_unit": "%", "target_unit": "%", "conversion": "none"},
+    "O2": {"standard_name": "o2_emissions_pct", "original_unit": "%", "target_unit": "%", "conversion": "none"}
+  },
+  "plausibility_bounds": {
+    "engine_rpm": {"min": 800.0, "max": 5500.0, "hard_max": 6000.0},
+    "manifold_pressure_kpa": {"min": 15.0, "max": 115.0, "hard_max": 130.0},
+    "throttle_percent": {"min": 0.0, "max": 100.0, "hard_max": 105.0},
+    "exhaust_lambda": {"min": 0.60, "max": 1.40, "hard_max": 1.60}
+  },
+  "derived_features": [
+    "lambda_deviation_from_stoich"
+  ],
+  "missingness_policy": {
+    "max_interpolation_gap_seconds": 0.0,
+    "interpolation_method": "none",
+    "create_indicator_columns": false
+  },
+  "split_policy": {
+    "strategy": "stratified_class_split",
+    "target_column": "Fault",
+    "train_ratio": 0.70,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+    "random_seed": 42
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "scenario_id": "SCENARIO_02_HIGH_ALTITUDE_LOITER",
+  "scenario_name": "High Altitude MALE UAV Loiter",
+  "description": "Long-duration high-altitude endurance loiter at 22,400 ft (6,828 m) in thin air, testing turbocharger capability.",
+  "duration_sec": 200.0,
+  "time_step_sec": 0.1,
+  "delta_t_isa_k": 0.0,
+  "has_fault": false,
+  "faults": []
+}

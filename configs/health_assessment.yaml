@@ -1,0 +1,49 @@
+# PROJECT SPECTAR - Phase 9 Engine Health Assessment Configuration
+# Multi-dimensional Engine Health Index (EHI), Subsystem Weights, and Degradation Velocity.
+
+version: "1.0.0"
+
+engine_health_index:
+  scale: [0.0, 100.0]
+  nominal_baseline: 100.0
+  critical_cutoff: 40.0
+  warning_cutoff: 70.0
+  advisory_cutoff: 85.0
+
+subsystem_weights:
+  lubrication: 0.30       # Oil pressure / lubrication is single most critical for catastrophic engine seizure
+  thermal: 0.25           # Liquid cooling and cylinder head thermal management
+  fuel_air: 0.20          # Common rail injection and turbocharger manifold pressure
+  mechanical: 0.15        # Dynamic balance, governor stability, valvetrain
+  instrumentation: 0.10   # Sensor channel validity, data continuity
+
+penalty_factors:
+  sensor_degradation_penalty: 5.0    # Per degraded sensor
+  sensor_critical_loss_penalty: 15.0 # Per failed critical sensor (RPM, MAP, Oil Press)
+  suspected_fault_penalty: 12.0      # Per suspected fault hypothesis
+  evaluating_fault_penalty: 25.0     # Per evaluating fault hypothesis
+  emergency_fault_penalty: 50.0      # Per active emergency fault (e.g. oil loss)
+  residual_z_score_multiplier: 2.5   # Penalty per unit z-score residual above 2.0
+
+degradation_velocity:
+  window_short_seconds: 10.0
+  window_medium_seconds: 60.0
+  window_long_seconds: 300.0
+  rapid_degradation_rate_per_min: -5.0 # EHI points drop per minute deemed rapid degradation
+
+health_states:
+  - state: "NORMAL"
+    min_score: 85.0
+    description: "All engine subsystems operating within certified EASA TCDS envelopes with minimal residuals."
+  - state: "ADVISORY"
+    min_score: 70.0
+    description: "Minor observable residuals or single non-critical sensor degradation. Mission continuation safe."
+  - state: "DEGRADED"
+    min_score: 55.0
+    description: "Noticeable thermodynamic or hydraulic degradation. Active hypothesis under evaluation. Monitor closely."
+  - state: "ANOMALOUS"
+    min_score: 40.0
+    description: "Substantial multi-source abnormal convergence. Operating margins eroded. Divert or mission abort recommended."
+  - state: "CRITICAL"
+    min_score: 0.0
+    description: "Imminent mechanical or thermodynamic failure. Emergency power management and immediate landing required."

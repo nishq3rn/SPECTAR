@@ -1,0 +1,21 @@
+Filename			Fault time >=
+wltp_fiml_4mm		118.50
+wltp_fiml_6mm		117.55
+wltp_f_pic_085		121.70
+wltp_f_pic_090		122.40
+wltp_f_pic_095		120.65
+wltp_f_pic_105 		121.85
+wltp_f_pic_110		122.75
+wltp_f_pic_115		121.65
+wltp_f_pim_085		121.55
+wltp_f_pim_090		190.00
+wltp_f_pim_095		126.35
+wltp_f_pim_105		121.90
+wltp_f_pim_110		124.40
+wltp_f_pim_115		122.20
+wltp_f_waf_085		130.25
+wltp_f_waf_090		121.34
+wltp_f_waf_095		122.01
+wltp_f_waf_105		121.71
+wltp_f_waf_110		121.11
+wltp_f_waf_115		120.81

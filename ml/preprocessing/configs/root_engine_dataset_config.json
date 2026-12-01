@@ -1,0 +1,47 @@
+{
+  "dataset_id": "root_engine_dataset",
+  "dataset_name": "SPECTAR Calibrated Aero-Piston Flight Scenarios",
+  "evidentiary_tier": "TIER_3_SIMULATION_EVIDENCE",
+  "timestamp_column": "timestamp",
+  "timestamp_unit": "seconds",
+  "nominal_sampling_rate_hz": 1.0,
+  "grouping_key": "scenario",
+  "monitored_channels": {
+    "rpm": {"standard_name": "engine_rpm", "original_unit": "RPM", "target_unit": "RPM", "conversion": "none"},
+    "throttle_percent": {"standard_name": "throttle_percent", "original_unit": "%", "target_unit": "%", "conversion": "none"},
+    "engine_load_percent": {"standard_name": "engine_load_percent", "original_unit": "%", "target_unit": "%", "conversion": "none"},
+    "cht_c": {"standard_name": "cht_c", "original_unit": "degC", "target_unit": "degC", "conversion": "none"},
+    "egt_c": {"standard_name": "egt_c", "original_unit": "degC", "target_unit": "degC", "conversion": "none"},
+    "oil_pressure_bar": {"standard_name": "oil_pressure_bar", "original_unit": "bar", "target_unit": "bar", "conversion": "none"},
+    "oil_temperature_c": {"standard_name": "oil_temperature_c", "original_unit": "degC", "target_unit": "degC", "conversion": "none"},
+    "fuel_flow_l_h": {"standard_name": "fuel_flow_l_h", "original_unit": "L/h", "target_unit": "L/h", "conversion": "none"},
+    "manifold_pressure_kpa": {"standard_name": "manifold_pressure_kpa", "original_unit": "kPa", "target_unit": "kPa", "conversion": "none"},
+    "vibration_g": {"standard_name": "vibration_g", "original_unit": "g", "target_unit": "g", "conversion": "none"},
+    "fuel_pressure_bar": {"standard_name": "fuel_pressure_bar", "original_unit": "bar", "target_unit": "bar", "conversion": "none"},
+    "ambient_temp_c": {"standard_name": "ambient_temp_c", "original_unit": "degC", "target_unit": "degC", "conversion": "none"},
+    "ambient_pressure_kpa": {"standard_name": "ambient_pressure_kpa", "original_unit": "kPa", "target_unit": "kPa", "conversion": "none"}
+  },
+  "plausibility_bounds": {
+    "engine_rpm": {"min": 0.0, "max": 4000.0, "hard_max": 4200.0},
+    "cht_c": {"min": 0.0, "max": 250.0, "hard_max": 270.0},
+    "egt_c": {"min": 0.0, "max": 950.0, "hard_max": 1000.0},
+    "oil_pressure_bar": {"min": 0.0, "max": 8.0, "hard_max": 9.0},
+    "oil_temperature_c": {"min": 0.0, "max": 140.0, "hard_max": 150.0}
+  },
+  "derived_features": [
+    "manifold_pressure_bar",
+    "ambient_pressure_bar"
+  ],
+  "missingness_policy": {
+    "max_interpolation_gap_seconds": 0.0,
+    "interpolation_method": "none",
+    "create_indicator_columns": false
+  },
+  "split_policy": {
+    "strategy": "stratified_scenario",
+    "train_ratio": 0.70,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+    "random_seed": 42
+  }
+}

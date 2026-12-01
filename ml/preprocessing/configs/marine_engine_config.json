@@ -1,0 +1,46 @@
+{
+  "dataset_id": "marine_engine",
+  "dataset_name": "Marine Diesel Engine Fault Dataset",
+  "evidentiary_tier": "TIER_2_GROUND_TEST_BENCH",
+  "timestamp_column": "Time",
+  "timestamp_unit": "seconds",
+  "nominal_sampling_rate_hz": 1.0,
+  "grouping_key": "scenario_file",
+  "monitored_channels": {
+    "Engine Speed": {"standard_name": "engine_rpm", "original_unit": "rpm", "target_unit": "RPM", "conversion": "none"},
+    "Max. In-Cylinder Press. No.1": {"standard_name": "p_max_cyl1_bar", "original_unit": "MPa", "target_unit": "bar", "conversion": "x * 10.0"},
+    "Max. In-Cylinder Press. No.2": {"standard_name": "p_max_cyl2_bar", "original_unit": "MPa", "target_unit": "bar", "conversion": "x * 10.0"},
+    "Max. In-Cylinder Press. No.3": {"standard_name": "p_max_cyl3_bar", "original_unit": "MPa", "target_unit": "bar", "conversion": "x * 10.0"},
+    "Compressor Filter Loss": {"standard_name": "filter_loss_pa", "original_unit": "Pa", "target_unit": "Pa", "conversion": "none"},
+    "Charge Air Press.": {"standard_name": "boost_pressure_bar", "original_unit": "kgf/cm2", "target_unit": "bar", "conversion": "x * 0.980665"},
+    "Fuel Flow": {"standard_name": "fuel_flow_l_h", "original_unit": "m3/h", "target_unit": "L/h", "conversion": "x * 1000.0"},
+    "No.1 Exh.Gas Temp.": {"standard_name": "egt_cyl1_c", "original_unit": "degC", "target_unit": "degC", "conversion": "none"},
+    "No.2 Exh.Gas Temp.": {"standard_name": "egt_cyl2_c", "original_unit": "degC", "target_unit": "degC", "conversion": "none"},
+    "No.3 Exh.Gas Temp.": {"standard_name": "egt_cyl3_c", "original_unit": "degC", "target_unit": "degC", "conversion": "none"},
+    "LO Temp. Engine In": {"standard_name": "oil_temp_in_c", "original_unit": "degC", "target_unit": "degC", "conversion": "none"},
+    "LO Temp. Engine Out": {"standard_name": "oil_temp_out_c", "original_unit": "degC", "target_unit": "degC", "conversion": "none"}
+  },
+  "plausibility_bounds": {
+    "engine_rpm": {"min": 300.0, "max": 1200.0, "hard_max": 1500.0},
+    "p_max_cyl1_bar": {"min": 30.0, "max": 180.0, "hard_max": 200.0},
+    "p_max_cyl2_bar": {"min": 30.0, "max": 180.0, "hard_max": 200.0},
+    "p_max_cyl3_bar": {"min": 30.0, "max": 180.0, "hard_max": 200.0},
+    "boost_pressure_bar": {"min": 0.5, "max": 4.0, "hard_max": 5.0}
+  },
+  "derived_features": [
+    "p_max_cylinder_spread_bar",
+    "egt_marine_spread_c"
+  ],
+  "missingness_policy": {
+    "max_interpolation_gap_seconds": 2.0,
+    "interpolation_method": "linear",
+    "create_indicator_columns": false
+  },
+  "split_policy": {
+    "strategy": "grouped_scenario_file",
+    "train_ratio": 0.70,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+    "random_seed": 42
+  }
+}

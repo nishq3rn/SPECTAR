@@ -1,0 +1,67 @@
+parameter_name,symbol,category,unit,value_or_range,provenance_type,confidence_level,source_reference,validation_method
+bore,B,Verified Engine Specification,m,0.083,VERIFIED,CERTIFIED,EASA TCDS E.200 / OM640 block,Manufacturer CMM / Bore micrometer
+stroke,S,Verified Engine Specification,m,0.092,VERIFIED,CERTIFIED,EASA TCDS E.200 / OM640 block,Crank throw measurement
+num_cylinders,N_cyl,Verified Engine Specification,count,4,VERIFIED,CERTIFIED,EASA TCDS E.200,Engine architecture count
+displacement_volume,V_d,Verified Engine Specification,m^3,1.991e-3,VERIFIED,CERTIFIED,EASA TCDS E.200 (1991 cm3),Calculated from bore and stroke
+compression_ratio,CR,Verified Engine Specification,ratio,18.0,VERIFIED,CERTIFIED,Austro Engine E4P Operation Manual,Combustion chamber volume ratio
+gearbox_ratio,i_gb,Verified Engine Specification,ratio,1.69,VERIFIED,CERTIFIED,EASA TCDS E.200,Gear tooth ratio (prop to crank)
+takeoff_power,P_to,Verified Engine Specification,kW,132.0,VERIFIED,CERTIFIED,EASA TCDS E.200 (177 hp / 180 metric hp),Dynamometer certification test
+takeoff_speed,N_to,Verified Engine Specification,RPM,3880.0,VERIFIED,CERTIFIED,EASA TCDS E.200,Optical tachometer calibration
+max_continuous_power,P_mc,Verified Engine Specification,kW,126.0,VERIFIED,CERTIFIED,EASA TCDS E.200 (169 hp),Dynamometer endurance test
+max_continuous_speed,N_mc,Verified Engine Specification,RPM,3880.0,VERIFIED,CERTIFIED,EASA TCDS E.200,Optical tachometer calibration
+idle_speed,N_idle,Verified Engine Specification,RPM,890.0,VERIFIED,CERTIFIED,Austro Engine E4P Maintenance Manual,FADEC idle set-point
+oil_pressure_redline_max,P_oil_max,Verified Engine Specification,bar,6.5,VERIFIED,CERTIFIED,EASA TCDS E.200 (6.5 bar),Pressure transducer calibration
+oil_pressure_redline_min,P_oil_min,Verified Engine Specification,bar,2.5,VERIFIED,CERTIFIED,EASA TCDS E.200 (2.5 bar at continuous),Pressure transducer calibration
+oil_temperature_redline_max,T_oil_max,Verified Engine Specification,°C,139.0,VERIFIED,CERTIFIED,EASA TCDS E.200 (139 °C),Thermocouple calibration
+coolant_temperature_max,T_cool_max,Verified Engine Specification,°C,100.0,VERIFIED,CERTIFIED,EASA TCDS E.200 (100 °C),Thermocouple calibration
+fuel_spec,Fuel,Verified Engine Specification,string,Jet A-1 / Jet A,VERIFIED,CERTIFIED,ASTM D1655 / EASA TCDS E.200,Fuel laboratory assay
+fuel_lhv,q_lhv,Verified Engine Specification,J/kg,43.1e6,VERIFIED,PUBLISHED,ASTM D1655 Specification (43.1 MJ/kg),Bomb calorimeter test
+fuel_stoich_afr,AFR_st,Verified Engine Specification,ratio,14.7,VERIFIED,PUBLISHED,Standard Kerosene Combustion Stoichiometry,Chemical reaction equation
+fuel_density,rho_fuel,Verified Engine Specification,kg/m^3,800.0,VERIFIED,PUBLISHED,ASTM D1655 nominal at 15 °C (775-840),Hydrometer measurement
+propeller_diameter,D_prop,Verified Aircraft Specification,m,1.90,VERIFIED,PUBLISHED,MT-Propeller MTV-6-R-C-F / Diamond DA42,Manufacturer specification
+aircraft_mass,M_ac,Verified Aircraft Specification,kg,1800.0,VERIFIED,PUBLISHED,MALE UAV / DA42 MPP MTOW,Weight and balance scale
+wing_area,S_wing,Verified Aircraft Specification,m^2,16.29,VERIFIED,PUBLISHED,MALE UAV / DA42 Wing Geometry,Aerodynamic planform area
+parasite_drag_coefficient,CD0,Verified Aircraft Specification,ratio,0.024,ESTIMATED,MEDIUM,MALE UAV clean configuration estimate,Wind tunnel / CFD sweep
+oswald_efficiency_factor,e_oswald,Verified Aircraft Specification,ratio,0.82,ESTIMATED,MEDIUM,Typical high-aspect-ratio composite wing,Aerodynamic estimation
+aspect_ratio,AR,Verified Aircraft Specification,ratio,10.0,VERIFIED,PUBLISHED,MALE UAV / DA42 wing aspect ratio,Span squared divided by area
+altitude,h,Environmental Input,m,0 to 10000,MEASURED,HIGH,Barometric pressure altitude / GPS,Pitot-static system
+ambient_temperature,T_amb,Environmental Input,°C,-30 to +45,MEASURED,HIGH,Total air temperature probe,Resistance thermometer
+ambient_pressure,P_amb,Environmental Input,bar,0.25 to 1.05,MEASURED,HIGH,Static port barometric transducer,Barometric sensor
+flight_mach,M,Environmental Input,ratio,0.0 to 0.45,DERIVED,HIGH,Airspeed and local speed of sound,Flight dynamics formula
+indicated_airspeed,IAS,Measured Telemetry Input,m/s,0 to 80,MEASURED,HIGH,Dynamic pressure pitot sensor,Pitot tube calibration
+throttle_command,u_th,Measured Telemetry Input,ratio,0.0 to 1.0,MEASURED,HIGH,Power lever position sensor / FADEC,Potentiometer / Hall sensor
+indicated_torque,T_ind,Derived Parameter,N.m,0 to 450,DERIVED,HIGH,Combustion pressure work per cycle,Thermodynamic MVEM integration
+friction_mean_effective_pressure,FMEP,Derived Parameter,bar,0.7 to 2.5,DERIVED,MEDIUM,Heywood quadratic FMEP: c1*N^2 + c2*N + c3,Motoring dyno calibration
+intake_manifold_pressure,P_im,Derived Parameter,bar,0.9 to 3.15,DERIVED,HIGH,Compressor pressure ratio minus IC drop,Manifold gas dynamics
+intake_manifold_temperature,T_im,Derived Parameter,°C,20 to 85,DERIVED,HIGH,Compressor discharge minus IC cooling,Heat exchanger effectiveness
+mass_air_flow,m_dot_air,Derived Parameter,kg/s,0.015 to 0.180,DERIVED,HIGH,Speed-density equation: rho_im * V_d * N * eta_vol / 2,Speed-density mass flow
+volumetric_efficiency,eta_vol,Derived Parameter,ratio,0.75 to 0.98,DERIVED,HIGH,Parametric model: c1*sqrt(P_im) + c2*sqrt(w) + c3,Wahlstrom & Eriksson 2011
+excess_air_ratio,lambda,Derived Parameter,ratio,1.35 to 2.80,DERIVED,HIGH,Air mass flow divided by (stoich_afr * fuel mass),Combustion mass balance
+brake_torque,T_brake,Derived Parameter,N.m,0 to 330,DERIVED,HIGH,T_ind minus T_fric minus T_pump,Shaft dyno equilibrium
+brake_power,P_brake,Derived Parameter,kW,0 to 132,DERIVED,HIGH,T_brake * omega_crank,Shaft work integration
+exhaust_temperature,T_egt,Derived Parameter,°C,400 to 850,DERIVED,HIGH,Thermal enthalpy balance at cylinder blowdown,Lumped thermal capacitance
+cylinder_head_temperature,T_cht,Derived Parameter,°C,120 to 250,DERIVED,HIGH,Metal heat transfer from combustion to coolant,Lumped thermal capacitance
+oil_temperature,T_oil,Derived Parameter,°C,60 to 135,DERIVED,HIGH,Bearing friction dissipation minus oil cooler,Heat balance equation
+oil_pressure,P_oil,Derived Parameter,bar,1.0 to 6.5,DERIVED,HIGH,Positive displacement pump with viscosity curve,Hydrodynamic flow equation
+intake_manifold_volume,V_im,Assumed Simulation Parameter,m^3,3.0e-3,ESTIMATED,MEDIUM,Plenum and charge pipe volume,Physical measurement of OM640 duct
+exhaust_manifold_volume,V_em,Assumed Simulation Parameter,m^3,1.0e-3,ESTIMATED,MEDIUM,Runner volume ahead of turbine,Physical measurement of OM640 manifold
+crankshaft_inertia,J_crank,Assumed Simulation Parameter,kg.m^2,0.18,ESTIMATED,MEDIUM,"Flywheel, crank, rods, and pistons",CAD mass moment of inertia
+propeller_inertia,J_prop,Assumed Simulation Parameter,kg.m^2,0.85,ESTIMATED,MEDIUM,MT-Propeller 3-blade composite disc,Manufacturer mass moment
+turbocharger_inertia,J_tc,Assumed Simulation Parameter,kg.m^2,1.2e-5,ESTIMATED,MEDIUM,Compressor and turbine wheel rotating assembly,Turbocharger spec sheet
+head_metal_mass,M_head,Assumed Simulation Parameter,kg,18.0,ESTIMATED,MEDIUM,Aluminium alloy cylinder head mass,Part catalog weight
+oil_thermal_mass,M_oil,Assumed Simulation Parameter,kg,6.0,ESTIMATED,HIGH,6.0 Litres oil sump capacity (EASA TCDS E.200),Austro Engine manual
+coolant_thermal_mass,M_cool,Assumed Simulation Parameter,kg,7.5,ESTIMATED,HIGH,Liquid cooling system volume,Austro Engine manual
+fmep_c1,c_fr_1,Assumed Simulation Parameter,bar/RPM^2,0.07822,ESTIMATED,MEDIUM,Heywood small diesel friction coefficient,Fitted to 2.2 bar at 3880 RPM
+fmep_c2,c_fr_2,Assumed Simulation Parameter,bar/RPM,0.12178,ESTIMATED,MEDIUM,Heywood small diesel friction coefficient,Fitted to 2.2 bar at 3880 RPM
+fmep_c3,c_fr_3,Assumed Simulation Parameter,bar,0.55,ESTIMATED,MEDIUM,Heywood small diesel friction coefficient,Fitted to 0.75 bar at 1000 RPM
+c_vol_1,c_vol_1,Assumed Simulation Parameter,dimless,6.0e-5,ESTIMATED,MEDIUM,Wahlstrom volumetric efficiency fit,Fitted to AE330 rating point
+c_vol_2,c_vol_2,Assumed Simulation Parameter,dimless,-0.0125,ESTIMATED,MEDIUM,Wahlstrom volumetric efficiency fit,Fitted to AE330 rating point
+c_vol_3,c_vol_3,Assumed Simulation Parameter,dimless,1.1400,ESTIMATED,MEDIUM,Wahlstrom volumetric efficiency fit,Fitted to AE330 rating point
+fault_injector_coking,inj_scale,Fault Injection Parameter,ratio,0.50 to 1.00,FAULT_CONTROLLED,HIGH,Relative fuel mass scale per cylinder,Controlled fault injection
+fault_misfire,comb_eff,Fault Injection Parameter,ratio,0.00 to 1.00,FAULT_CONTROLLED,HIGH,Combustion efficiency multiplier per cylinder,Controlled fault injection
+fault_radiator_fouling,rad_eff,Fault Injection Parameter,ratio,0.30 to 1.00,FAULT_CONTROLLED,HIGH,Coolant radiator heat dissipation scale,Controlled fault injection
+fault_oil_leak,oil_relief,Fault Injection Parameter,ratio,0.20 to 1.00,FAULT_CONTROLLED,HIGH,Lubrication gallery pressure reduction factor,Controlled fault injection
+fault_intake_restriction,dp_filter,Fault Injection Parameter,bar,0.00 to 0.25,FAULT_CONTROLLED,HIGH,Additional intake air filter pressure loss,Controlled fault injection
+fault_sensor_bias,s_bias,Fault Injection Parameter,delta,various,FAULT_CONTROLLED,HIGH,Additive transducer offset on CHT/EGT/MAP,Controlled fault injection
+fault_sensor_drift,s_drift,Fault Injection Parameter,rate,various,FAULT_CONTROLLED,HIGH,Time-ramp transducer drift rate (unit/s),Controlled fault injection
+fault_sensor_dropout,s_drop,Fault Injection Parameter,bool,0 or 1,FAULT_CONTROLLED,HIGH,Signal loss / open circuit to NaN,Controlled fault injection

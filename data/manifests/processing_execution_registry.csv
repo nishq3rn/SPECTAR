@@ -1,0 +1,8 @@
+dataset_id,status,retention_pct,overall_missing_pct
+root_engine_dataset,SUCCESS,100.0,0.0
+liu_ice,SUCCESS,100.0,0.0
+engine_fault_db,SUCCESS,100.0,0.0
+marine_engine,SUCCESS,100.0,2.9131939850950297
+nasa_cmapss,SUCCESS,100.0,0.0
+alfa_uav,SUCCESS,100.0,0.0
+ngafid_fleet,SUCCESS,100.0,0.9906377710221898

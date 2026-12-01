@@ -1,0 +1,39 @@
+# PROJECT SPECTAR - Phase 9 Multi-Source Evidence Fusion Configuration
+# Rules and parameters for merging Sensor Quality, Physics Residuals, and AI Model outputs.
+
+version: "1.0.0"
+
+fusion_strategy: "EVIDENTIAL_REASONING_HYBRID" # Options: DEMPSTER_SHAFER, WEIGHTED_BAYESIAN, EVIDENTIAL_REASONING_HYBRID
+
+source_weights:
+  SENSOR_QUALITY_GATING: 0.30
+  PHYSICS_OBSERVER_RESIDUAL: 0.40
+  AI_FAULT_CLASSIFIER: 0.20
+  AI_ANOMALY_DETECTOR: 0.10
+
+uncertainty_parameters:
+  max_epistemic_penalty: 0.40       # Maximum confidence deduction when uncalibrated domain or missing sensors
+  sensor_dropout_penalty: 0.25      # Penalty per failed critical sensor
+  uncalibrated_domain_penalty: 0.50 # Applied if domain is automotive, marine, etc.
+  signal_noise_aleatoric_factor: 0.10
+
+correlation_matrix:
+  # Cross-source correlation factors to discount redundant information (prevent double-counting)
+  physics_vs_ai_classifier: 0.45
+  physics_vs_ai_anomaly: 0.35
+  ai_classifier_vs_anomaly: 0.60
+  coolant_temp_vs_oil_temp: 0.70
+
+confidence_thresholds:
+  suspected_minimum: 0.35           # Below this, evidence is considered noise and dismissed
+  evaluating_minimum: 0.55          # Placed under active evaluation and temporal tracking
+  confirmed_by_evidence: 0.85       # High confidence multi-source convergence
+  confirmed_by_ground_truth: 1.00   # Verified by external ground truth or teardown inspection
+
+domain_guardrails:
+  aero_piston_domains: ["AERO_PISTON", "AERO_PISTON_SYNTHETIC", "PISTON_ENGINE_TESTBED", "GENERAL_AVIATION_FLEET"]
+  unsupported_cross_domain_actions:
+    block_automotive_aero_claims: true
+    block_marine_diesel_aero_claims: true
+    block_turbofan_aero_claims: true
+    block_electric_uav_aero_claims: true

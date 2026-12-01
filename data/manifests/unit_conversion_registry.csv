@@ -1,0 +1,33 @@
+dataset_id,channel,formula,target_unit
+root_engine_dataset,rpm,direct_identity,standard
+root_engine_dataset,cht_c,direct_identity,standard
+root_engine_dataset,egt_c,direct_identity,standard
+root_engine_dataset,oil_pressure_bar,direct_identity,standard
+root_engine_dataset,oil_temperature_c,direct_identity,standard
+root_engine_dataset,fuel_flow_l_h,direct_identity,standard
+root_engine_dataset,vibration_g,direct_identity,standard
+engine_fault_db,TPS,(TPS / 5.0) * 100,%
+engine_fault_db,MAP,(MAP / 5.0) * 1.0,bar
+engine_fault_db,RPM,direct_identity,standard
+engine_fault_db,Power,direct_identity,standard
+engine_fault_db,Force,direct_identity,standard
+engine_fault_db,Fault,direct_identity,standard
+marine_engine,Max. In-Cylinder Press. No.1,col * 10.0,bar
+marine_engine,Max. In-Cylinder Press. No.2,col * 10.0,bar
+marine_engine,Max. In-Cylinder Press. No.3,col * 10.0,bar
+nasa_cmapss,s2,(x - 491.67) * 5/9,°C
+nasa_cmapss,s3,(x - 491.67) * 5/9,°C
+nasa_cmapss,s4,(x - 491.67) * 5/9,°C
+nasa_cmapss,s7,x * 0.0689476,bar
+alfa_uav,field.linear_acceleration.xyz,sqrt(ax^2+ay^2+az^2)/9.80665,g
+ngafid_fleet,E1 CHT1,(x - 32) * 5/9,°C
+ngafid_fleet,E1 EGT1,(x - 32) * 5/9,°C
+ngafid_fleet,E1 CHT2,(x - 32) * 5/9,°C
+ngafid_fleet,E1 EGT2,(x - 32) * 5/9,°C
+ngafid_fleet,E1 CHT3,(x - 32) * 5/9,°C
+ngafid_fleet,E1 EGT3,(x - 32) * 5/9,°C
+ngafid_fleet,E1 CHT4,(x - 32) * 5/9,°C
+ngafid_fleet,E1 EGT4,(x - 32) * 5/9,°C
+ngafid_fleet,E1 OilP,x * 0.0689476,bar
+ngafid_fleet,E1 OilT,(x - 32) * 5/9,°C
+ngafid_fleet,E1 FFlow,x * 3.78541,L/h

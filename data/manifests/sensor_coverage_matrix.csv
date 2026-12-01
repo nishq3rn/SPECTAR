@@ -1,0 +1,18 @@
+parameter,ngafid_column,liu_ice_column,efdb_column,marine_column,alfa_column,cmapss_column,spectar_coverage_class
+Engine Speed (RPM),E1 RPM (A),engine_speed (B),RPM (B),Engine Speed (B),field.twist.linear (C),Sensor 9 / 14 (D),A - Directly available in real aviation data
+Throttle Demand (%),Derived via RPM/Alt (A),throttle_position (B),TPS (B),Load Program (B),mavros-setpoint (C),TRA setting (D),B - Available in real non-aviation engine data
+Manifold Absolute Pressure (MAP),Absent in C172 / Present in SR22 (A),intake_manifold_pressure (B),MAP (B),Charge Air Press. (B),Absent (E),Total Pressure P30 (D),B - Available in real non-aviation engine data
+Cylinder Head Temp (CHT),E1 CHT1..4 (A),Absent (E),Absent (E),Cooling Water Out (B),Absent (E),Absent (E),A - Directly available in real aviation data
+Exhaust Gas Temp (EGT),E1 EGT1..4 (A),Absent (E),Absent (E),No.1..3 Exh.Gas Temp (B),Absent (E),T50 Total Temp (D),A - Directly available in real aviation data
+Oil Temperature,E1 OilT (A),Absent (E),Absent (E),LO Temp Engine In/Out (B),Absent (E),Oil Sump Temp (D),A - Directly available in real aviation data
+Oil Pressure,E1 OilP (A),Absent (E),Absent (E),LO Pump Press (B),Absent (E),Static Press P15 (D),A - Directly available in real aviation data
+Fuel Flow Rate,E1 FFlow (A),injected_fuel_mass (B),Consumption L/H (B),Fuel Flow (B),Battery Current Proxy (C),Fuel flow Wf (D),A - Directly available in real aviation data
+Fuel Delivery Pressure,Absent (E),Absent (E),Absent (E),Fuel transfer pump (B),Absent (E),Fuel pump press (D),B - Available in real non-aviation engine data
+Engine Vibration,NormAc G-load Proxy (A),Absent (E),Absent (E),Absent (E),IMU Accel/Gyro (C),Absent (E),C - Available in UAV-level data but not engine-specific
+Propeller RPM,E1 RPM Direct Drive (A),Absent (E),Absent (E),Shaft RPM (B),Absent (E),Fan Speed N1 (D),A - Directly available in real aviation data
+Pressure Altitude,AltMSL (A),Absent (E),Absent (E),Absent (E),Altitude GPS/Baro (C),Altitude Setting (D),A - Directly available in real aviation data
+Indicated Airspeed (IAS),IAS (A),Absent (E),Speed Proxy (B),Absent (E),Airspeed Pitot (C),Mach number (D),A - Directly available in real aviation data
+Outside Air Temp (OAT),OAT (A),ambient_temperature (B),Absent (E),Engine room Temp (B),IMU temperature (C),Total Temp T2 (D),A - Directly available in real aviation data
+Ambient Barometric Pressure,Baro Altimeter (A),ambient_pressure (B),Absent (E),Atmospheric Press (B),imu-atm_pressure (C),Total Press P2 (D),A - Directly available in real aviation data
+Engine Load / Torque,Derived via FFlow/RPM (A),throttle/wastegate (B),Power / Force (B),Water Brake Weight (B),Motor Command (C),Power Setting (D),B - Available in real non-aviation engine data
+Cylinder Dispersion (Multi-channel),CHT1-4 & EGT1-4 (A),Absent (E),Absent (E),Cyl 1-3 In-Cylinder P (B),Absent (E),Absent (E),A - Directly available in real aviation data

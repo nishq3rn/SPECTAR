@@ -1,0 +1,8 @@
+dataset_id,dataset_name,evidentiary_tier,nominal_sampling_rate_hz,grouping_key,timestamp_column
+root_engine_dataset,SPECTAR Calibrated Aero-Piston Flight Scenarios,TIER_3_SIMULATION_EVIDENCE,1.0,scenario,timestamp
+liu_ice,Linkoping University IC Engine Benchmark,TIER_2_GROUND_TEST_BENCH,20.0,cycle_run_id,time
+engine_fault_db,EngineFaultDB Laboratory Spark-Ignition Benchmark,TIER_2_GROUND_TEST_BENCH,,record_id,
+marine_engine,Marine Diesel Engine Fault Dataset,TIER_2_GROUND_TEST_BENCH,1.0,scenario_file,Time
+nasa_cmapss,NASA C-MAPSS Turbofan Degradation Simulation,TIER_3_SIMULATION_EVIDENCE,1.0,unit_number,time_cycles
+alfa_uav,ALFA Autonomous UAV Failure Dataset,TIER_1_REAL_FLIGHT_EVIDENCE,10.0,flight_sequence_id,time_sec
+ngafid_fleet,NGAFID General Aviation Maintenance Archive,TIER_1_REAL_FLIGHT_EVIDENCE,1.0,Master Index,timestep

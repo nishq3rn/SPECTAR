@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248.0 164.0" width="248.0pt" height="164.0pt" style="background:#ffffff;font-family:Helvetica,Arial,sans-serif;">
+<rect x="0.00" y="0.00" width="248.00" height="164.00"  fill="#FFFFFF" fill-opacity="1.00" stroke="none"/>
+<text x="124.00" y="11.00" font-size="7.6" font-weight="bold" fill="#0B3C5D" text-anchor="middle">AE330 Coupled 3-Node Lumped Thermal Network Model</text>
+<rect x="6.00" y="26.00" width="54.00" height="42.00"  rx="2.5" fill="#FEF3C7" fill-opacity="1.00" stroke="#E69F00" stroke-width="0.80"/>
+<text x="33.00" y="37.00" font-size="6.0" font-weight="bold" fill="#0F172A" text-anchor="middle">Combustion</text>
+<text x="33.00" y="46.00" font-size="5.2" font-weight="normal" fill="#0F172A" text-anchor="middle">Q_fuel = m_f*LHV</text>
+<text x="33.00" y="55.00" font-size="5.0" font-weight="normal" fill="#475569" text-anchor="middle">k_c(P_b)*(T_egt</text>
+<text x="33.00" y="62.00" font-size="5.0" font-weight="normal" fill="#475569" text-anchor="middle">- T_cht)</text>
+<rect x="6.00" y="84.00" width="54.00" height="30.00"  rx="2.0" fill="#F1F5F9" fill-opacity="1.00" stroke="#475569" stroke-width="0.70"/>
+<text x="33.00" y="95.00" font-size="5.6" font-weight="bold" fill="#0F172A" text-anchor="middle">P_b &amp; Q_exh</text>
+<text x="33.00" y="105.00" font-size="5.0" font-weight="normal" fill="#475569" text-anchor="middle">Work + Exhaust</text>
+<line x1="33.00" y1="68.00" x2="33.00" y2="84.00" stroke="#475569" stroke-width="1.05" stroke-opacity="1.00"/>
+<polygon points="33.00,84.00 31.14,80.46 34.86,80.46" fill="#475569" fill-opacity="1.00" stroke="none"/>
+<rect x="70.00" y="24.00" width="58.00" height="46.00"  rx="3.0" fill="#FEE2E2" fill-opacity="1.00" stroke="#D55E00" stroke-width="0.90"/>
+<text x="99.00" y="35.00" font-size="6.2" font-weight="bold" fill="#D55E00" text-anchor="middle">Node 1: CHT</text>
+<text x="99.00" y="45.00" font-size="5.2" font-weight="normal" fill="#0F172A" text-anchor="middle">C_cht * dT_cht/dt</text>
+<text x="99.00" y="54.00" font-size="5.0" font-weight="normal" fill="#475569" text-anchor="middle">Sensors: CHT_1..4</text>
+<text x="99.00" y="63.00" font-size="4.9" font-weight="normal" fill="#475569" text-anchor="middle">(M_head * c_p)</text>
+<line x1="60.00" y1="47.00" x2="70.00" y2="47.00" stroke="#E69F00" stroke-width="1.05" stroke-opacity="1.00"/>
+<polygon points="70.00,47.00 66.46,48.86 66.46,45.14" fill="#E69F00" fill-opacity="1.00" stroke="none"/>
+<line x1="128.00" y1="47.00" x2="170.00" y2="47.00" stroke="#0F172A" stroke-width="1.05" stroke-opacity="1.00"/>
+<polygon points="170.00,47.00 166.46,48.86 166.46,45.14" fill="#0F172A" fill-opacity="1.00" stroke="none"/>
+<text x="149.00" y="41.00" font-size="4.8" font-weight="bold" fill="#D55E00" text-anchor="middle">k_hc*(1-d_lk)</text>
+<rect x="170.00" y="24.00" width="72.00" height="46.00"  rx="3.0" fill="#E0F2FE" fill-opacity="1.00" stroke="#0072B2" stroke-width="0.90"/>
+<text x="206.00" y="35.00" font-size="6.2" font-weight="bold" fill="#0072B2" text-anchor="middle">Node 2: Coolant</text>
+<text x="206.00" y="45.00" font-size="5.0" font-weight="normal" fill="#0F172A" text-anchor="middle">C_cool*(1-d_lk)*dT/dt</text>
+<text x="206.00" y="54.00" font-size="5.0" font-weight="bold" fill="#D55E00" text-anchor="middle">May be UNAVAILABLE</text>
+<text x="206.00" y="63.00" font-size="4.9" font-weight="normal" fill="#475569" text-anchor="middle">(Masked in Sparse H)</text>
+<rect x="166.00" y="94.00" width="74.00" height="38.00"  rx="2.5" fill="#DCFCE7" fill-opacity="1.00" stroke="#009E73" stroke-width="0.80"/>
+<text x="203.00" y="105.00" font-size="5.7" font-weight="bold" fill="#009E73" text-anchor="middle">Radiator + Thermostat</text>
+<text x="203.00" y="114.00" font-size="5.1" font-weight="normal" fill="#0F172A" text-anchor="middle">phi_th(T_c)*(1-d_foul)</text>
+<text x="203.00" y="123.00" font-size="4.9" font-weight="normal" fill="#475569" text-anchor="middle">* m_ram*cp*(T_c-T_amb)</text>
+<line x1="203.00" y1="70.00" x2="203.00" y2="94.00" stroke="#0072B2" stroke-width="1.05" stroke-opacity="1.00"/>
+<polygon points="203.00,94.00 201.14,90.46 204.86,90.46" fill="#0072B2" fill-opacity="1.00" stroke="none"/>
+<text x="222.00" y="84.00" font-size="5.3" font-weight="bold" fill="#009E73" text-anchor="start">Q_rad</text>
+<rect x="76.00" y="94.00" width="66.00" height="42.00"  rx="3.0" fill="#FCE7F3" fill-opacity="1.00" stroke="#CC79A7" stroke-width="0.90"/>
+<text x="109.00" y="105.00" font-size="6.1" font-weight="bold" fill="#CC79A7" text-anchor="middle">Node 3: Oil Sump</text>
+<text x="109.00" y="114.00" font-size="5.3" font-weight="normal" fill="#0F172A" text-anchor="middle">C_oil * dT_oil/dt</text>
+<text x="109.00" y="123.00" font-size="5.0" font-weight="normal" fill="#475569" text-anchor="middle">k_fo*P_fric input</text>
+<text x="109.00" y="131.00" font-size="4.9" font-weight="normal" fill="#475569" text-anchor="middle">Probe: T_oil, P_oil</text>
+<line x1="142.00" y1="112.00" x2="180.00" y2="70.00" stroke="#CC79A7" stroke-width="1.05" stroke-opacity="1.00"/>
+<polygon points="180.00,70.00 179.00,73.87 176.25,71.38" fill="#CC79A7" fill-opacity="1.00" stroke="none"/>
+<text x="153.00" y="86.00" font-size="5.2" font-weight="bold" fill="#CC79A7" text-anchor="start">k_oc</text>
+<rect x="6.00" y="141.00" width="234.00" height="17.00"  rx="2.0" fill="#F8FAFC" fill-opacity="1.00" stroke="#E2E8F0" stroke-width="0.60"/>
+<text x="123.00" y="152.00" font-size="5.3" font-weight="normal" fill="#0F172A" text-anchor="middle">Fault Couplings: d_lk = COOLANT_LEAK (0..0.80) | d_foul = RADIATOR_FOULING (0..0.65)</text>
+</svg>

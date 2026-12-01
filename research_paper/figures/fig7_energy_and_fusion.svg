@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248.0 252.0" width="248.0pt" height="252.0pt" style="background:#ffffff;font-family:Helvetica,Arial,sans-serif;">
+<rect x="0.00" y="0.00" width="248.00" height="252.00"  fill="#FFFFFF" fill-opacity="1.00" stroke="none"/>
+<rect x="34.00" y="16.00" width="206.00" height="86.00"  fill="#F8FAFC" fill-opacity="1.00" stroke="#475569" stroke-width="0.60"/>
+<line x1="34.00" y1="102.00" x2="240.00" y2="102.00" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="102.00" x2="34.00" y2="102.00" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="104.20" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">0</text>
+<line x1="34.00" y1="82.80" x2="240.00" y2="82.80" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="82.80" x2="34.00" y2="82.80" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="85.00" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">25</text>
+<line x1="34.00" y1="63.61" x2="240.00" y2="63.61" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="63.61" x2="34.00" y2="63.61" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="65.81" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">50</text>
+<line x1="34.00" y1="44.41" x2="240.00" y2="44.41" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="44.41" x2="34.00" y2="44.41" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="46.61" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">75</text>
+<line x1="34.00" y1="25.21" x2="240.00" y2="25.21" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="25.21" x2="34.00" y2="25.21" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="27.41" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">100</text>
+<line x1="59.75" y1="102.00" x2="59.75" y2="104.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="59.75" y="111.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">Takeoff</text>
+<text x="59.75" y="118.00" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">112s</text>
+<line x1="111.25" y1="102.00" x2="111.25" y2="104.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="111.25" y="111.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">Cruise</text>
+<text x="111.25" y="118.00" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">112s</text>
+<line x1="162.75" y1="102.00" x2="162.75" y2="104.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="162.75" y="111.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">Climb</text>
+<text x="162.75" y="118.00" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">112s</text>
+<line x1="214.25" y1="102.00" x2="214.25" y2="104.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="214.25" y="111.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">Cruise</text>
+<text x="214.25" y="118.00" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">600s</text>
+<text x="137.00" y="10.00" font-size="7.4" font-weight="bold" fill="#0B3C5D" text-anchor="middle">A. True First-Law ODE Energy Closure Balance</text>
+<text x="137.00" y="125.00" font-size="6.6" font-weight="bold" fill="#0F172A" text-anchor="middle">Operating Point (Navy=P_b Blue=Q_rad Orn=Exh Grn=Stor Red=Err)</text>
+<text x="9.00" y="59.00" font-size="6.6" font-weight="bold" fill="#0F172A" text-anchor="middle" transform="rotate(-90.0 9.00 59.00)">% Q_fuel</text>
+<rect x="47.75" y="77.58" width="24.00" height="24.42"  fill="#0B3C5D" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="47.75" y="72.18" width="24.00" height="5.39"  fill="#0072B2" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="47.75" y="45.31" width="24.00" height="26.88"  fill="#E69F00" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="47.75" y="30.43" width="24.00" height="14.88"  fill="#009E73" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="47.75" y="25.21" width="24.00" height="5.22"  fill="#D55E00" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<text x="59.75" y="22.71" font-size="5.2" font-weight="bold" fill="#D55E00" text-anchor="middle">6.8%</text>
+<rect x="99.25" y="80.98" width="24.00" height="21.02"  fill="#0B3C5D" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="99.25" y="73.88" width="24.00" height="7.10"  fill="#0072B2" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="99.25" y="47.01" width="24.00" height="26.88"  fill="#E69F00" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="99.25" y="34.38" width="24.00" height="12.63"  fill="#009E73" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="99.25" y="25.21" width="24.00" height="9.17"  fill="#D55E00" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<text x="111.25" y="22.71" font-size="5.2" font-weight="bold" fill="#D55E00" text-anchor="middle">11.9%</text>
+<rect x="150.75" y="80.98" width="24.00" height="21.02"  fill="#0B3C5D" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="150.75" y="74.92" width="24.00" height="6.05"  fill="#0072B2" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="150.75" y="48.05" width="24.00" height="26.88"  fill="#E69F00" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="150.75" y="34.38" width="24.00" height="13.67"  fill="#009E73" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="150.75" y="25.21" width="24.00" height="9.17"  fill="#D55E00" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<text x="162.75" y="22.71" font-size="5.2" font-weight="bold" fill="#D55E00" text-anchor="middle">11.9%</text>
+<rect x="202.25" y="80.98" width="24.00" height="21.02"  fill="#0B3C5D" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="202.25" y="71.12" width="24.00" height="9.87"  fill="#0072B2" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="202.25" y="44.24" width="24.00" height="26.88"  fill="#E69F00" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="202.25" y="34.38" width="24.00" height="9.86"  fill="#009E73" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<rect x="202.25" y="25.21" width="24.00" height="9.17"  fill="#D55E00" fill-opacity="1.00" stroke="#FFFFFF" stroke-width="0.40"/>
+<text x="214.25" y="22.71" font-size="5.2" font-weight="bold" fill="#D55E00" text-anchor="middle">11.9%</text>
+<rect x="34.00" y="138.00" width="206.00" height="86.00"  fill="#F8FAFC" fill-opacity="1.00" stroke="#475569" stroke-width="0.60"/>
+<line x1="34.00" y1="224.00" x2="240.00" y2="224.00" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="224.00" x2="34.00" y2="224.00" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="226.20" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">0.00</text>
+<line x1="34.00" y1="205.30" x2="240.00" y2="205.30" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="205.30" x2="34.00" y2="205.30" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="207.50" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">0.25</text>
+<line x1="34.00" y1="186.61" x2="240.00" y2="186.61" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="186.61" x2="34.00" y2="186.61" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="188.81" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">0.50</text>
+<line x1="34.00" y1="167.91" x2="240.00" y2="167.91" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="167.91" x2="34.00" y2="167.91" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="170.11" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">0.75</text>
+<line x1="34.00" y1="149.22" x2="240.00" y2="149.22" stroke="#E2E8F0" stroke-width="0.60" stroke-opacity="1.00"/>
+<line x1="31.00" y1="149.22" x2="34.00" y2="149.22" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="29.50" y="151.42" font-size="6.2" font-weight="normal" fill="#475569" text-anchor="end">1.00</text>
+<line x1="68.33" y1="224.00" x2="68.33" y2="226.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="68.33" y="233.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">Unanimous</text>
+<text x="68.33" y="240.00" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">Fault</text>
+<line x1="137.00" y1="224.00" x2="137.00" y2="226.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="137.00" y="233.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">Sensor</text>
+<text x="137.00" y="240.00" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">Conflict</text>
+<line x1="205.67" y1="224.00" x2="205.67" y2="226.50" stroke="#475569" stroke-width="0.60" stroke-opacity="1.00"/>
+<text x="205.67" y="233.20" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">Sparse</text>
+<text x="205.67" y="240.00" font-size="6.0" font-weight="normal" fill="#475569" text-anchor="middle">Missing</text>
+<text x="137.00" y="132.00" font-size="7.4" font-weight="bold" fill="#0B3C5D" text-anchor="middle">B. Evidential Fusion Under Conflict (K=0.697) &amp; Sparsity</text>
+<text x="137.00" y="247.00" font-size="6.6" font-weight="bold" fill="#0F172A" text-anchor="middle">Scenario (Navy=DS Blue=Bayes Green=Cons Red=Conflict K)</text>
+<text x="9.00" y="181.00" font-size="6.6" font-weight="bold" fill="#0F172A" text-anchor="middle" transform="rotate(-90.0 9.00 181.00)">Belief / K</text>
+<rect x="48.33" y="150.02" width="9.00" height="73.98"  fill="#0B3C5D" fill-opacity="1.00" stroke="none"/>
+<text x="52.83" y="147.52" font-size="4.9" font-weight="bold" fill="#0B3C5D" text-anchor="middle">0.99</text>
+<rect x="58.83" y="153.86" width="9.00" height="70.14"  fill="#0072B2" fill-opacity="1.00" stroke="none"/>
+<text x="63.33" y="151.36" font-size="4.9" font-weight="bold" fill="#0072B2" text-anchor="middle">0.94</text>
+<rect x="69.33" y="165.47" width="9.00" height="58.53"  fill="#009E73" fill-opacity="1.00" stroke="none"/>
+<text x="73.83" y="162.97" font-size="4.9" font-weight="bold" fill="#009E73" text-anchor="middle">0.78</text>
+<rect x="79.83" y="223.25" width="9.00" height="0.75"  fill="#D55E00" fill-opacity="1.00" stroke="none"/>
+<rect x="117.00" y="212.33" width="9.00" height="11.67"  fill="#0B3C5D" fill-opacity="1.00" stroke="none"/>
+<text x="121.50" y="209.83" font-size="4.9" font-weight="bold" fill="#0B3C5D" text-anchor="middle">0.16</text>
+<rect x="127.50" y="223.25" width="9.00" height="0.75"  fill="#0072B2" fill-opacity="1.00" stroke="none"/>
+<text x="132.00" y="220.75" font-size="4.9" font-weight="bold" fill="#0072B2" text-anchor="middle">0.01</text>
+<rect x="138.00" y="223.25" width="9.00" height="0.75"  fill="#009E73" fill-opacity="1.00" stroke="none"/>
+<rect x="148.50" y="171.85" width="9.00" height="52.15"  fill="#D55E00" fill-opacity="1.00" stroke="none"/>
+<text x="153.00" y="169.35" font-size="4.9" font-weight="bold" fill="#D55E00" text-anchor="middle">0.70</text>
+<rect x="185.67" y="181.90" width="9.00" height="42.10"  fill="#0B3C5D" fill-opacity="1.00" stroke="none"/>
+<text x="190.17" y="179.40" font-size="4.9" font-weight="bold" fill="#0B3C5D" text-anchor="middle">0.56</text>
+<rect x="196.17" y="209.62" width="9.00" height="14.38"  fill="#0072B2" fill-opacity="1.00" stroke="none"/>
+<text x="200.67" y="207.12" font-size="4.9" font-weight="bold" fill="#0072B2" text-anchor="middle">0.19</text>
+<rect x="206.67" y="177.67" width="9.00" height="46.33"  fill="#009E73" fill-opacity="1.00" stroke="none"/>
+<text x="211.17" y="175.17" font-size="4.9" font-weight="bold" fill="#009E73" text-anchor="middle">0.62</text>
+<rect x="217.17" y="223.25" width="9.00" height="0.75"  fill="#D55E00" fill-opacity="1.00" stroke="none"/>
+</svg>

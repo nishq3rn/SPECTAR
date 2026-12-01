@@ -1,0 +1,99 @@
+dataset_id,file_name,original_column_name,semantic_alias,data_type,verified_unit,min,max,mean,null_pct,is_constant,physical_meaning
+ngafid_fleet,part.*.parquet,volt1,volt1,float64,unknown,22.6,28.3,27.8862,0.02,False,Aircraft sensor reading: volt1
+ngafid_fleet,part.*.parquet,volt2,volt2,float64,unknown,22.7,28.3,27.8939,0.02,False,Aircraft sensor reading: volt2
+ngafid_fleet,part.*.parquet,amp1,amp1,float64,unknown,-19.9,27.9,0.7705,0.02,False,Aircraft sensor reading: amp1
+ngafid_fleet,part.*.parquet,amp2,amp2,float64,unknown,-1.7,1.0,0.0798,0.02,False,Aircraft sensor reading: amp2
+ngafid_fleet,part.*.parquet,FQtyL,fqtyl,float64,unknown,9.02,24.0,18.3604,0.01,False,Aircraft sensor reading: FQtyL
+ngafid_fleet,part.*.parquet,FQtyR,fqtyr,float64,unknown,7.81,24.0,20.0393,0.01,False,Aircraft sensor reading: FQtyR
+ngafid_fleet,part.*.parquet,E1 FFlow,e1_fflow,float64,GPH,0.0,16.12,6.5548,0.02,False,Aircraft sensor reading: E1 FFlow
+ngafid_fleet,part.*.parquet,E1 OilT,e1_oilt,float64,°F,58.53,182.56,139.1107,0.02,False,Aircraft sensor reading: E1 OilT
+ngafid_fleet,part.*.parquet,E1 OilP,e1_oilp,float64,PSI,-0.07,80.2,64.5275,0.02,False,Aircraft sensor reading: E1 OilP
+ngafid_fleet,part.*.parquet,E1 RPM,e1_rpm,float64,RPM,0.0,2689.7,1882.9163,0.02,False,Aircraft sensor reading: E1 RPM
+ngafid_fleet,part.*.parquet,E1 CHT1,e1_cht1,float64,°F,57.25,392.6,295.0819,0.02,False,Aircraft sensor reading: E1 CHT1
+ngafid_fleet,part.*.parquet,E1 CHT2,e1_cht2,float64,°F,57.28,399.07,290.3899,0.03,False,Aircraft sensor reading: E1 CHT2
+ngafid_fleet,part.*.parquet,E1 CHT3,e1_cht3,float64,°F,66.71,398.05,304.4107,0.03,False,Aircraft sensor reading: E1 CHT3
+ngafid_fleet,part.*.parquet,E1 CHT4,e1_cht4,float64,°F,53.27,416.75,305.1588,0.03,False,Aircraft sensor reading: E1 CHT4
+ngafid_fleet,part.*.parquet,E1 EGT1,e1_egt1,float64,°F,60.05,1521.34,1210.0249,0.03,False,Aircraft sensor reading: E1 EGT1
+ngafid_fleet,part.*.parquet,E1 EGT2,e1_egt2,float64,°F,50.07,1542.36,1266.1281,0.03,False,Aircraft sensor reading: E1 EGT2
+ngafid_fleet,part.*.parquet,E1 EGT3,e1_egt3,float64,°F,59.95,1529.24,1257.6851,0.03,False,Aircraft sensor reading: E1 EGT3
+ngafid_fleet,part.*.parquet,E1 EGT4,e1_egt4,float64,°F,52.54,1578.51,1263.0702,0.03,False,Aircraft sensor reading: E1 EGT4
+ngafid_fleet,part.*.parquet,OAT,oat,float64,°C,-19.2,29.5,1.562,0.02,False,Aircraft sensor reading: OAT
+ngafid_fleet,part.*.parquet,IAS,ias,float64,knots,-1.04,130.86,70.4128,0.01,False,Aircraft sensor reading: IAS
+ngafid_fleet,part.*.parquet,VSpd,vspd,float64,unknown,-2669.43,3301.78,-3.9141,0.02,False,Aircraft sensor reading: VSpd
+ngafid_fleet,part.*.parquet,NormAc,normac,float64,unknown,-1.53,0.86,0.0036,0.21,False,Aircraft sensor reading: NormAc
+ngafid_fleet,part.*.parquet,AltMSL,altmsl,float64,ft,811.5,6784.3,2434.8565,0.31,False,Aircraft sensor reading: AltMSL
+ngafid_fleet,part.*.parquet,timestep,timestep,int64,unknown,0.0,9958.0,3332.3732,0.0,False,Aircraft sensor reading: timestep
+ngafid_fleet,part.*.parquet,cluster,cluster,str,unknown,,,,0.0,True,Aircraft sensor reading: cluster
+liu_ice,wltp_*.csv / ftp75_*.csv,time,time,float64,sec,0.0,1801.6429,900.8196,0.0,False,Engine dynamometer measurement: time
+liu_ice,wltp_*.csv / ftp75_*.csv,Intercooler_pressure,intercooler_pressure,float64,Pa,96025.1617,163906.0364,104147.8364,0.0,False,Engine dynamometer measurement: Intercooler_pressure
+liu_ice,wltp_*.csv / ftp75_*.csv,intercooler_temperature,intercooler_temperature,float64,K,297.525,301.275,299.0833,0.0,False,Engine dynamometer measurement: intercooler_temperature
+liu_ice,wltp_*.csv / ftp75_*.csv,intake_manifold_pressure,intake_manifold_pressure,float64,Pa,19793.4418,163335.495,46187.2906,0.0,False,Engine dynamometer measurement: intake_manifold_pressure
+liu_ice,wltp_*.csv / ftp75_*.csv,air_mass_flow,air_mass_flow,float64,kg/s,0.0018,0.0583,0.0099,0.0,False,Engine dynamometer measurement: air_mass_flow
+liu_ice,wltp_*.csv / ftp75_*.csv,engine_speed,engine_speed,float64,rad/s,80.1473,330.781,177.9967,0.0,False,Engine dynamometer measurement: engine_speed
+liu_ice,wltp_*.csv / ftp75_*.csv,throttle_position,throttle_position,float64,%,0.3686,100.0474,8.3805,0.0,False,Engine dynamometer measurement: throttle_position
+liu_ice,wltp_*.csv / ftp75_*.csv,wastegate_position,wastegate_position,float64,ratio (0-1),0.0,0.6592,0.5057,0.0,False,Engine dynamometer measurement: wastegate_position
+liu_ice,wltp_*.csv / ftp75_*.csv,injected_fuel_mass,injected_fuel_mass,float64,kg/cycle,0.0004,0.0048,0.0009,0.0,False,Engine dynamometer measurement: injected_fuel_mass
+liu_ice,wltp_*.csv / ftp75_*.csv,ambient_pressure,ambient_pressure,float64,Pa,101157.2266,101303.7109,101232.7027,0.0,False,Engine dynamometer measurement: ambient_pressure
+liu_ice,wltp_*.csv / ftp75_*.csv,ambient_temperature,ambient_temperature,float64,K,298.2872,301.6324,299.7731,0.0,False,Engine dynamometer measurement: ambient_temperature
+engine_fault_db,EngineFaultDB_Final.csv,Fault,fault,int64,categorical_id,0.0,3.0,1.4822,0.0,False,Automotive bench variable: Fault
+engine_fault_db,EngineFaultDB_Final.csv,MAP,map,float64,kPa / V,0.453,4.547,1.8325,0.0,False,Automotive bench variable: MAP
+engine_fault_db,EngineFaultDB_Final.csv,TPS,tps,float64,V,0.382,4.048,1.3953,0.0,False,Automotive bench variable: TPS
+engine_fault_db,EngineFaultDB_Final.csv,Force,force,float64,N,2.58,1537.118,286.6917,0.0,False,Automotive bench variable: Force
+engine_fault_db,EngineFaultDB_Final.csv,Power,power,float64,kW,0.465,33.946,5.6571,0.0,False,Automotive bench variable: Power
+engine_fault_db,EngineFaultDB_Final.csv,RPM,rpm,float64,RPM,1066.452,5013.402,2398.0538,0.0,False,Automotive bench variable: RPM
+engine_fault_db,EngineFaultDB_Final.csv,Consumption L/H,consumption_l/h,float64,L/h,1.917,14.81,4.4976,0.0,False,Automotive bench variable: Consumption L/H
+engine_fault_db,EngineFaultDB_Final.csv,Consumption L/100KM,consumption_l/100km,float64,L/100km,5.187,20.043,8.9398,0.0,False,Automotive bench variable: Consumption L/100KM
+engine_fault_db,EngineFaultDB_Final.csv,Speed,speed,float64,km/h,22.757,107.539,51.6887,0.0,False,Automotive bench variable: Speed
+engine_fault_db,EngineFaultDB_Final.csv,CO,co,float64,%,0.421,10.132,1.9324,0.0,False,Automotive bench variable: CO
+engine_fault_db,EngineFaultDB_Final.csv,HC,hc,float64,ppm,1.787,975.657,188.4461,0.0,False,Automotive bench variable: HC
+engine_fault_db,EngineFaultDB_Final.csv,CO2,co2,float64,%,8.649,15.129,13.0352,0.0,False,Automotive bench variable: CO2
+engine_fault_db,EngineFaultDB_Final.csv,O2,o2,float64,%,0.203,1.151,0.5859,0.0,False,Automotive bench variable: O2
+engine_fault_db,EngineFaultDB_Final.csv,Lambda,lambda,float64,ratio,0.695,1.149,0.9639,0.0,False,Automotive bench variable: Lambda
+engine_fault_db,EngineFaultDB_Final.csv,AFR,afr,float64,ratio,10.21,16.893,14.1694,0.0,False,Automotive bench variable: AFR
+marine_engine,Reference_Data.csv / Scenario_*.csv,Time,time,object,sec,,,,0.0,False,Marine diesel transducer: Time
+marine_engine,Reference_Data.csv / Scenario_*.csv,Engine Speed,engine_speed,object,rpm,,,,0.0,False,Marine diesel transducer: Engine Speed
+marine_engine,Reference_Data.csv / Scenario_*.csv,Max. In-Cylinder Press. No.1,max_in-cylinder_press_no1,object,MPa,,,,0.0,False,Marine diesel transducer: Max. In-Cylinder Press. No.1
+marine_engine,Reference_Data.csv / Scenario_*.csv,Min. In-Cylinder Press. No.1,min_in-cylinder_press_no1,object,MPa,,,,0.0,False,Marine diesel transducer: Min. In-Cylinder Press. No.1
+marine_engine,Reference_Data.csv / Scenario_*.csv,Max. In-Cylinder Press. No.2,max_in-cylinder_press_no2,object,MPa,,,,0.0,False,Marine diesel transducer: Max. In-Cylinder Press. No.2
+marine_engine,Reference_Data.csv / Scenario_*.csv,Min. In-Cylinder Press. No.2,min_in-cylinder_press_no2,object,MPa,,,,0.0,False,Marine diesel transducer: Min. In-Cylinder Press. No.2
+marine_engine,Reference_Data.csv / Scenario_*.csv,Max. In-Cylinder Press. No.3,max_in-cylinder_press_no3,object,MPa,,,,0.0,False,Marine diesel transducer: Max. In-Cylinder Press. No.3
+marine_engine,Reference_Data.csv / Scenario_*.csv,Min. In-Cylinder Press. No.3,min_in-cylinder_press_no3,object,MPa,,,,0.0,False,Marine diesel transducer: Min. In-Cylinder Press. No.3
+marine_engine,Reference_Data.csv / Scenario_*.csv,Compressor Filter Loss,compressor_filter_loss,object,unknown,,,,0.0,False,Marine diesel transducer: Compressor Filter Loss
+marine_engine,Reference_Data.csv / Scenario_*.csv,Charge Air Press.,charge_air_press,object,unknown,,,,0.0,False,Marine diesel transducer: Charge Air Press.
+marine_engine,Reference_Data.csv / Scenario_*.csv,Water Brake Weight,water_brake_weight,object,unknown,,,,0.0,False,Marine diesel transducer: Water Brake Weight
+marine_engine,Reference_Data.csv / Scenario_*.csv,Fuel Flow,fuel_flow,object,unknown,,,,0.0,False,Marine diesel transducer: Fuel Flow
+marine_engine,Reference_Data.csv / Scenario_*.csv,No.1 Exh.Gas Temp.,no1_exhgas_temp,object,°C,,,,0.0,False,Marine diesel transducer: No.1 Exh.Gas Temp.
+marine_engine,Reference_Data.csv / Scenario_*.csv,No.2 Exh.Gas Temp.,no2_exhgas_temp,object,°C,,,,0.0,False,Marine diesel transducer: No.2 Exh.Gas Temp.
+marine_engine,Reference_Data.csv / Scenario_*.csv,No.3 Exh.Gas Temp.,no3_exhgas_temp,object,°C,,,,0.0,False,Marine diesel transducer: No.3 Exh.Gas Temp.
+marine_engine,Reference_Data.csv / Scenario_*.csv,Exh.Gas Temp. Turbine In,exhgas_temp_turbine_in,object,°C,,,,0.0,False,Marine diesel transducer: Exh.Gas Temp. Turbine In
+marine_engine,Reference_Data.csv / Scenario_*.csv,Exh.Gas Temp. Turbine Out,exhgas_temp_turbine_out,object,°C,,,,0.0,False,Marine diesel transducer: Exh.Gas Temp. Turbine Out
+marine_engine,Reference_Data.csv / Scenario_*.csv,Cooling Water Temp. Engine In,cooling_water_temp_engine_in,object,°C,,,,0.0,False,Marine diesel transducer: Cooling Water Temp. Engine In
+marine_engine,Reference_Data.csv / Scenario_*.csv,Cooling Water Temp. Engine Out I,cooling_water_temp_engine_out_i,object,°C,,,,0.0,False,Marine diesel transducer: Cooling Water Temp. Engine Out I
+marine_engine,Reference_Data.csv / Scenario_*.csv,Cooling Water Temp. Engine Out II,cooling_water_temp_engine_out_ii,object,°C,,,,0.0,False,Marine diesel transducer: Cooling Water Temp. Engine Out II
+alfa_uav,carbonZ_*-mavros-imu-data.csv,%time,time,int64,nanoseconds,1.5366817989181952e+18,1.536681923036037e+18,1.5366818604979384e+18,0.0,False,UAV autopilot telemetry: %time
+alfa_uav,carbonZ_*-mavros-imu-data.csv,field.header.seq,field_header_seq,int64,rad/s or m/s^2,2387.0,2703.0,2545.0,0.0,False,UAV autopilot telemetry: field.header.seq
+alfa_uav,carbonZ_*-mavros-imu-data.csv,field.header.stamp,field_header_stamp,int64,rad/s or m/s^2,1.5366817989179566e+18,1.5366819230356255e+18,1.5366818604970532e+18,0.0,False,UAV autopilot telemetry: field.header.stamp
+alfa_uav,carbonZ_*-mavros-imu-data.csv,field.header.frame_id,field_header_frame_id,str,rad/s or m/s^2,,,,0.0,True,UAV autopilot telemetry: field.header.frame_id
+alfa_uav,carbonZ_*-mavros-imu-data.csv,field.orientation.x,field_orientation_x,float64,rad/s or m/s^2,-0.3506,0.224,-0.0473,0.0,False,UAV autopilot telemetry: field.orientation.x
+alfa_uav,carbonZ_*-mavros-imu-data.csv,field.orientation.y,field_orientation_y,float64,rad/s or m/s^2,-0.3866,0.2768,-0.0601,0.0,False,UAV autopilot telemetry: field.orientation.y
+alfa_uav,carbonZ_*-mavros-imu-data.csv,field.orientation.z,field_orientation_z,float64,rad/s or m/s^2,-0.9999,0.6981,-0.4174,0.0,False,UAV autopilot telemetry: field.orientation.z
+alfa_uav,carbonZ_*-mavros-imu-data.csv,field.orientation.w,field_orientation_w,float64,rad/s or m/s^2,-0.9999,0.7044,-0.4574,0.0,False,UAV autopilot telemetry: field.orientation.w
+alfa_uav,carbonZ_*-mavros-imu-data.csv,field.orientation_covariance0,field_orientation_covariance0,float64,rad/s or m/s^2,1.0,1.0,1.0,0.0,True,UAV autopilot telemetry: field.orientation_covariance0
+alfa_uav,carbonZ_*-mavros-imu-data.csv,field.orientation_covariance1,field_orientation_covariance1,float64,rad/s or m/s^2,0.0,0.0,0.0,0.0,True,UAV autopilot telemetry: field.orientation_covariance1
+root_engine_dataset,engine_dataset.csv,timestamp,timestamp,str,unknown,,,,0.0,False,Calibrated Austro AE330 parameter: timestamp
+root_engine_dataset,engine_dataset.csv,rpm,rpm,float64,RPM,0.0,2707.8,1738.7727,0.0,False,Calibrated Austro AE330 parameter: rpm
+root_engine_dataset,engine_dataset.csv,throttle_percent,throttle_percent,float64,%,0.0,100.0,53.7793,0.0,False,Calibrated Austro AE330 parameter: throttle_percent
+root_engine_dataset,engine_dataset.csv,engine_load_percent,engine_load_percent,float64,%,0.0,100.0,52.2053,0.0,False,Calibrated Austro AE330 parameter: engine_load_percent
+root_engine_dataset,engine_dataset.csv,cht_c,cht_c,float64,°C,14.19,203.36,146.0378,0.0,False,Calibrated Austro AE330 parameter: cht_c
+root_engine_dataset,engine_dataset.csv,egt_c,egt_c,float64,°C,14.99,833.29,590.8852,0.0,False,Calibrated Austro AE330 parameter: egt_c
+root_engine_dataset,engine_dataset.csv,oil_pressure_bar,oil_pressure_bar,float64,bar,0.0,6.252,3.939,0.0,False,Calibrated Austro AE330 parameter: oil_pressure_bar
+root_engine_dataset,engine_dataset.csv,oil_temperature_c,oil_temperature_c,float64,°C,14.91,94.51,69.4948,0.0,False,Calibrated Austro AE330 parameter: oil_temperature_c
+root_engine_dataset,engine_dataset.csv,fuel_flow_l_h,fuel_flow_l_h,float64,L/h,0.11,50.29,28.4702,0.0,False,Calibrated Austro AE330 parameter: fuel_flow_l_h
+root_engine_dataset,engine_dataset.csv,fuel_pressure_bar,fuel_pressure_bar,float64,bar,0.005,0.473,0.3957,0.0,False,Calibrated Austro AE330 parameter: fuel_pressure_bar
+root_engine_dataset,engine_dataset.csv,vibration_g,vibration_g,float64,g,0.0107,0.8576,0.1666,0.0,False,Calibrated Austro AE330 parameter: vibration_g
+root_engine_dataset,engine_dataset.csv,voltage_v,voltage_v,float64,unknown,9.79,14.32,14.0316,0.0,False,Calibrated Austro AE330 parameter: voltage_v
+root_engine_dataset,engine_dataset.csv,ambient_temperature_c,ambient_temperature_c,float64,°C,5.06,15.81,9.0374,0.0,False,Calibrated Austro AE330 parameter: ambient_temperature_c
+root_engine_dataset,engine_dataset.csv,ambient_pressure_hpa,ambient_pressure_hpa,float64,unknown,845.25,1013.93,908.984,0.0,False,Calibrated Austro AE330 parameter: ambient_pressure_hpa
+root_engine_dataset,engine_dataset.csv,operating_condition,operating_condition,str,°C,,,,0.0,False,Calibrated Austro AE330 parameter: operating_condition
+root_engine_dataset,engine_dataset.csv,fault_type,fault_type,str,unknown,,,,0.0,False,Calibrated Austro AE330 parameter: fault_type
+root_engine_dataset,engine_dataset.csv,fault_severity,fault_severity,float64,unknown,0.0,1.0,0.3799,0.0,False,Calibrated Austro AE330 parameter: fault_severity

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248.0 162.0" width="248.0pt" height="162.0pt" style="background:#ffffff;font-family:Helvetica,Arial,sans-serif;">
+<rect x="0.00" y="0.00" width="248.00" height="162.00"  fill="#FFFFFF" fill-opacity="1.00" stroke="none"/>
+<text x="124.00" y="11.00" font-size="7.6" font-weight="bold" fill="#0B3C5D" text-anchor="middle">Availability-Gated 3-Node EKF &amp; Huber-Joseph Loop</text>
+<rect x="6.00" y="22.00" width="54.00" height="48.00"  rx="2.5" fill="#F1F5F9" fill-opacity="1.00" stroke="#475569" stroke-width="0.75"/>
+<text x="33.00" y="33.00" font-size="5.7" font-weight="bold" fill="#0F172A" text-anchor="middle">Flight Inputs u_t</text>
+<text x="33.00" y="42.00" font-size="5.0" font-weight="normal" fill="#475569" text-anchor="middle">RPM, FuelFlow</text>
+<text x="33.00" y="50.00" font-size="5.0" font-weight="normal" fill="#475569" text-anchor="middle">T_amb, P_amb</text>
+<text x="33.00" y="58.00" font-size="5.0" font-weight="normal" fill="#475569" text-anchor="middle">IAS, EGT_avg</text>
+<rect x="72.00" y="22.00" width="74.00" height="48.00"  rx="2.5" fill="#E0F2FE" fill-opacity="1.00" stroke="#0072B2" stroke-width="0.85"/>
+<text x="109.00" y="32.00" font-size="5.8" font-weight="bold" fill="#0B3C5D" text-anchor="middle">Heun ODE Predict</text>
+<text x="109.00" y="42.00" font-size="5.1" font-weight="normal" fill="#0F172A" text-anchor="middle">x_{t|t-1} (n_sub &gt;= 5)</text>
+<text x="109.00" y="51.00" font-size="5.0" font-weight="normal" fill="#0F172A" text-anchor="middle">Jacobian F_t = I+dt*df/dx</text>
+<text x="109.00" y="60.00" font-size="5.0" font-weight="normal" fill="#475569" text-anchor="middle">P_{t|t-1} = F P F^T + Q</text>
+<line x1="60.00" y1="46.00" x2="72.00" y2="46.00" stroke="#0B3C5D" stroke-width="1.05" stroke-opacity="1.00"/>
+<polygon points="72.00,46.00 68.46,47.86 68.46,44.14" fill="#0B3C5D" fill-opacity="1.00" stroke="none"/>
+<rect x="160.00" y="22.00" width="82.00" height="48.00"  rx="2.5" fill="#DCFCE7" fill-opacity="1.00" stroke="#009E73" stroke-width="0.85"/>
+<text x="201.00" y="32.00" font-size="5.8" font-weight="bold" fill="#009E73" text-anchor="middle">Mask Matrix H_t(M_t)</text>
+<text x="201.00" y="42.00" font-size="5.0" font-weight="normal" fill="#0F172A" text-anchor="middle">Select ACTIVE probes:</text>
+<text x="201.00" y="51.00" font-size="5.0" font-weight="normal" fill="#0F172A" text-anchor="middle">Full: [CHT, Cool, Oil]</text>
+<text x="201.00" y="60.00" font-size="5.0" font-weight="bold" fill="#D55E00" text-anchor="middle">Sparse: Drop Cool row!</text>
+<line x1="146.00" y1="46.00" x2="160.00" y2="46.00" stroke="#0B3C5D" stroke-width="1.05" stroke-opacity="1.00"/>
+<polygon points="160.00,46.00 156.46,47.86 156.46,44.14" fill="#0B3C5D" fill-opacity="1.00" stroke="none"/>
+<rect x="144.00" y="86.00" width="98.00" height="44.00"  rx="2.5" fill="#FEF3C7" fill-opacity="1.00" stroke="#E69F00" stroke-width="0.85"/>
+<text x="193.00" y="96.00" font-size="5.7" font-weight="bold" fill="#0F172A" text-anchor="middle">Normalized Innovation &amp; Gate</text>
+<text x="193.00" y="106.00" font-size="5.1" font-weight="normal" fill="#0F172A" text-anchor="middle">z_i = (y_i - H x_pred) / sqrt(S_ii)</text>
+<text x="193.00" y="115.00" font-size="5.1" font-weight="bold" fill="#D55E00" text-anchor="middle">g_i = min(1.0, 1.8 / |z_i|) [Huber]</text>
+<text x="193.00" y="124.00" font-size="4.9" font-weight="normal" fill="#475569" text-anchor="middle">K_eff = K * diag(g)  [No Fault Absorb]</text>
+<line x1="201.00" y1="70.00" x2="201.00" y2="86.00" stroke="#009E73" stroke-width="1.05" stroke-opacity="1.00"/>
+<polygon points="201.00,86.00 199.14,82.46 202.86,82.46" fill="#009E73" fill-opacity="1.00" stroke="none"/>
+<rect x="6.00" y="86.00" width="122.00" height="44.00"  rx="2.5" fill="#FCE7F3" fill-opacity="1.00" stroke="#CC79A7" stroke-width="0.85"/>
+<text x="67.00" y="96.00" font-size="5.8" font-weight="bold" fill="#CC79A7" text-anchor="middle">Joseph Update &amp; Persistence</text>
+<text x="67.00" y="106.00" font-size="4.8" font-weight="normal" fill="#0F172A" text-anchor="middle">P = (I-K_eff H)P(I-K_eff H)^T + K_eff R K_eff^T</text>
+<text x="67.00" y="115.00" font-size="5.0" font-weight="normal" fill="#0B3C5D" text-anchor="middle">Retains P[1,0], P[1,2] Cross-Coupling</text>
+<text x="67.00" y="124.00" font-size="5.0" font-weight="normal" fill="#475569" text-anchor="middle">3-Frame |z| &gt;= 3.0 -&gt; Alert / DS Fusion</text>
+<line x1="144.00" y1="108.00" x2="128.00" y2="108.00" stroke="#E69F00" stroke-width="1.05" stroke-opacity="1.00"/>
+<polygon points="128.00,108.00 131.54,106.14 131.54,109.86" fill="#E69F00" fill-opacity="1.00" stroke="none"/>
+<polyline points="67.00,86.00 67.00,77.00 109.00,77.00" fill="none" stroke="#0B3C5D" stroke-width="1.00"/>
+<line x1="109.00" y1="77.00" x2="109.00" y2="70.00" stroke="#0B3C5D" stroke-width="1.05" stroke-opacity="1.00"/>
+<polygon points="109.00,70.00 110.86,73.54 107.14,73.54" fill="#0B3C5D" fill-opacity="1.00" stroke="none"/>
+<text x="88.00" y="75.00" font-size="5.0" font-weight="bold" fill="#0B3C5D" text-anchor="middle">x_{t|t}, P_{t|t}</text>
+<rect x="6.00" y="137.00" width="236.00" height="18.00"  rx="2.0" fill="#F8FAFC" fill-opacity="1.00" stroke="#E2E8F0" stroke-width="0.60"/>
+<text x="124.00" y="149.00" font-size="5.2" font-weight="bold" fill="#0B3C5D" text-anchor="middle">Verified Timing: 99.1 us/step (10.09 kHz CPU) | 0.00% Nominal FAR | 0.9350 All-Fault ROC-AUC</text>
+</svg>

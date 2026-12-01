@@ -1,0 +1,19 @@
+{
+  "scenario_id": "SCENARIO_07_OIL_PRESSURE_LOSS",
+  "scenario_name": "Lubrication Relief Valve Failure / Leak",
+  "description": "Oil pressure relief valve sticks open at t=50s causing rapid pressure collapse from 5.5 bar to 1.2 bar.",
+  "duration_sec": 160.0,
+  "time_step_sec": 0.1,
+  "delta_t_isa_k": 0.0,
+  "has_fault": true,
+  "faults": [
+    {
+      "fault_id": "OIL_PRESSURE_LOSS",
+      "fault_type": "PHYSICAL_ENGINE_FAULT",
+      "target_component": "lubrication",
+      "onset_time_sec": 50.0,
+      "progression_type": "STEP",
+      "target_severity": 1.0
+    }
+  ]
+}

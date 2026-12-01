@@ -1,0 +1,8 @@
+dataset_id,excluded_rows,exclusion_reason
+root_engine_dataset,0,NONE_AUDITED_RETENTION
+liu_ice,0,NONE_AUDITED_RETENTION
+engine_fault_db,0,NONE_AUDITED_RETENTION
+marine_engine,0,NONE_AUDITED_RETENTION
+nasa_cmapss,0,NONE_AUDITED_RETENTION
+alfa_uav,0,NONE_AUDITED_RETENTION
+ngafid_fleet,0,NONE_AUDITED_RETENTION

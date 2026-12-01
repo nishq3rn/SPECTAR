@@ -1,0 +1,60 @@
+{
+  "dataset_id": "ngafid_fleet",
+  "dataset_name": "NGAFID General Aviation Maintenance Archive",
+  "evidentiary_tier": "TIER_1_REAL_FLIGHT_EVIDENCE",
+  "timestamp_column": "timestep",
+  "timestamp_unit": "seconds",
+  "nominal_sampling_rate_hz": 1.0,
+  "grouping_key": "Master Index",
+  "monitored_channels": {
+    "E1 RPM": {"standard_name": "engine_rpm", "original_unit": "RPM", "target_unit": "RPM", "conversion": "none"},
+    "E1 FFlow": {"standard_name": "fuel_flow_l_h", "original_unit": "GPH", "target_unit": "L/h", "conversion": "x * 3.78541"},
+    "E1 OilP": {"standard_name": "oil_pressure_bar", "original_unit": "PSI", "target_unit": "bar", "conversion": "x * 0.0689476"},
+    "E1 OilT": {"standard_name": "oil_temperature_c", "original_unit": "degF", "target_unit": "degC", "conversion": "(x - 32) * 5 / 9"},
+    "E1 CHT1": {"standard_name": "cht_cyl1_c", "original_unit": "degF", "target_unit": "degC", "conversion": "(x - 32) * 5 / 9"},
+    "E1 CHT2": {"standard_name": "cht_cyl2_c", "original_unit": "degF", "target_unit": "degC", "conversion": "(x - 32) * 5 / 9"},
+    "E1 CHT3": {"standard_name": "cht_cyl3_c", "original_unit": "degF", "target_unit": "degC", "conversion": "(x - 32) * 5 / 9"},
+    "E1 CHT4": {"standard_name": "cht_cyl4_c", "original_unit": "degF", "target_unit": "degC", "conversion": "(x - 32) * 5 / 9"},
+    "E1 EGT1": {"standard_name": "egt_cyl1_c", "original_unit": "degF", "target_unit": "degC", "conversion": "(x - 32) * 5 / 9"},
+    "E1 EGT2": {"standard_name": "egt_cyl2_c", "original_unit": "degF", "target_unit": "degC", "conversion": "(x - 32) * 5 / 9"},
+    "E1 EGT3": {"standard_name": "egt_cyl3_c", "original_unit": "degF", "target_unit": "degC", "conversion": "(x - 32) * 5 / 9"},
+    "E1 EGT4": {"standard_name": "egt_cyl4_c", "original_unit": "degF", "target_unit": "degC", "conversion": "(x - 32) * 5 / 9"},
+    "OAT": {"standard_name": "ambient_temp_c", "original_unit": "degC", "target_unit": "degC", "conversion": "none"},
+    "IAS": {"standard_name": "indicated_airspeed_kt", "original_unit": "knots", "target_unit": "knots", "conversion": "none"},
+    "AltMSL": {"standard_name": "altitude_msl_ft", "original_unit": "ft", "target_unit": "ft", "conversion": "none"},
+    "NormAc": {"standard_name": "normal_accel_g", "original_unit": "g", "target_unit": "g", "conversion": "none"}
+  },
+  "plausibility_bounds": {
+    "engine_rpm": {"min": 0.0, "max": 3200.0, "hard_max": 3500.0},
+    "fuel_flow_l_h": {"min": 0.0, "max": 120.0, "hard_max": 150.0},
+    "oil_pressure_bar": {"min": 0.0, "max": 8.0, "hard_max": 10.0},
+    "oil_temperature_c": {"min": -20.0, "max": 135.0, "hard_max": 150.0},
+    "cht_cyl1_c": {"min": -20.0, "max": 245.0, "hard_max": 260.0},
+    "cht_cyl2_c": {"min": -20.0, "max": 245.0, "hard_max": 260.0},
+    "cht_cyl3_c": {"min": -20.0, "max": 245.0, "hard_max": 260.0},
+    "cht_cyl4_c": {"min": -20.0, "max": 245.0, "hard_max": 260.0},
+    "egt_cyl1_c": {"min": -20.0, "max": 950.0, "hard_max": 1050.0},
+    "egt_cyl2_c": {"min": -20.0, "max": 950.0, "hard_max": 1050.0},
+    "egt_cyl3_c": {"min": -20.0, "max": 950.0, "hard_max": 1050.0},
+    "egt_cyl4_c": {"min": -20.0, "max": 950.0, "hard_max": 1050.0}
+  },
+  "derived_features": [
+    "cht_dispersion_spread_c",
+    "egt_dispersion_spread_c",
+    "cht_max_c",
+    "egt_max_c",
+    "flight_phase_segment"
+  ],
+  "missingness_policy": {
+    "max_interpolation_gap_seconds": 3.0,
+    "interpolation_method": "linear",
+    "create_indicator_columns": true
+  },
+  "split_policy": {
+    "strategy": "grouped_flight_id",
+    "train_ratio": 0.70,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+    "random_seed": 42
+  }
+}
